@@ -1,0 +1,180 @@
+{
+  "common": {
+    "skipToContent": "Asosiy qismga o'tish",
+    "loading": "Yuklanmoqda…",
+    "retry": "Qayta urinish",
+    "close": "Yopish",
+    "free": "Bepul",
+    "openMap": "Xarita",
+    "viewOnMap": "Xaritada ko'rish",
+    "opensNewTab": "yangi oynada ochiladi",
+    "sampleData": "Namuna ma'lumot — AI tez orada",
+    "level": "Daraja",
+    "type": "Turi"
+  },
+  "nav": {
+    "label": "Asosiy bo'limlar",
+    "home": "Safaro — bosh sahifa",
+    "plan": "Reja",
+    "map": "Xarita",
+    "translate": "Tarjimon",
+    "food": "Ovqat",
+    "stay": "Yashash"
+  },
+  "header": {
+    "language": "Interfeys tili",
+    "currency": "Valyuta",
+    "darkMode": "Qorong'i rejimni yoqish",
+    "lightMode": "Yorug' rejimni yoqish"
+  },
+  "currency": {
+    "sum": "so'm",
+    "loading": "Kurs yuklanmoqda…",
+    "approximate": "taxminiy kurs",
+    "source": "O'zbekiston Markaziy banki,",
+    "date": "{date} holatiga",
+    "names": {
+      "USD": "AQSh dollari (USD)",
+      "UZS": "O'zbek so'mi (UZS)",
+      "KRW": "Koreya voni (KRW)"
+    }
+  },
+  "footer": {
+    "disclaimer": "Narxlar taxminiy. Narx va ish vaqtini joyida tekshiring"
+  },
+  "home": {
+    "title": "O'zbekistonni oson kashf eting",
+    "subtitle": "Marshrut, xarita, tarjimon, ovqat va yashash joylari — hammasi bir joyda.",
+    "cta": "Sayohat rejasini tuzish",
+    "planDesc": "Kunma-kun marshrut va byudjet",
+    "mapDesc": "Shaharlar va diqqatga sazovor joylar",
+    "translateDesc": "Tayyor iboralar va ovozli kiritish",
+    "foodDesc": "Qayerda ovqatlanish mumkin",
+    "stayDesc": "Mehmonxona va mehmon uylari"
+  },
+  "links": {
+    "title": "Foydali havolalar",
+    "taxi": "Yandex Go",
+    "taxiDesc": "Shahar ichida taksi chaqirish",
+    "flights": "Aviasales",
+    "flightsDesc": "Arzon aviachiptalarni qidirish"
+  },
+  "interests": {
+    "history": "Tarix",
+    "culture": "Madaniyat",
+    "nature": "Tabiat",
+    "food": "Taom",
+    "adventure": "Sarguzasht"
+  },
+  "plan": {
+    "title": "Sayohat rejasi",
+    "subtitle": "Bir necha savolga javob bering — kunma-kun marshrut tayyor bo'ladi.",
+    "formTitle": "Reja parametrlari",
+    "traveler": "Siz kimsiz?",
+    "travelerForeign": "Chet ellik turist",
+    "travelerLocal": "O'zbekiston fuqarosi",
+    "city": "Shahar",
+    "days": "Necha kun?",
+    "daysCount": "{n} kun",
+    "budget": "Byudjet",
+    "audioLang": "Audio gid tili",
+    "interests": "Qiziqishlaringiz",
+    "generate": "Marshrut yaratish",
+    "generating": "Marshrut tuzilmoqda…",
+    "mockBadge": "Namuna reja — AI tez orada",
+    "variant": "Reja varianti",
+    "tiers": {
+      "economy": "Ekonom",
+      "premium": "Qimmatroq"
+    },
+    "daysLabel": "Kunlar",
+    "day": "{n}-kun",
+    "listen": "Tinglash",
+    "costs": "Xarajatlar",
+    "nights": "{n} tun yashash",
+    "cost": {
+      "stay": "Yashash",
+      "food": "Ovqat",
+      "transport": "Transport",
+      "tickets": "Kirish chiptalari",
+      "reserve": "Zaxira"
+    },
+    "total": "Jami",
+    "fits": "Reja byudjetingizga ({budget}) sig'adi. Yana {left} qoladi.",
+    "over": "Reja byudjetingizdan ({budget}) {over} ga oshib ketadi.",
+    "copy": "Rejani nusxalash",
+    "copied": "Nusxalandi!",
+    "share": "Ulashish",
+    "savedNote": "Oxirgi reja shu qurilmada saqlanadi."
+  },
+  "map": {
+    "title": "Xarita",
+    "subtitle": "Shaharni tanlang — asosiy joylar xaritada chiqadi.",
+    "chooseCity": "Shaharni tanlang",
+    "hint": "Xaritadagi shahar belgisini yoki yuqoridagi shahar nomini bosing.",
+    "cityMarker": "Shahar",
+    "placeMarker": "Joy",
+    "planCity": "Shu shahar uchun reja tuzish",
+    "openGoogle": "Google Maps'da ochish",
+    "audio": "Audio gid",
+    "entry": "Kirish",
+    "priceBoth": "chet elliklar {foreign}, fuqarolar {local}",
+    "showOnMap": "{name} — xaritada ko'rsatish"
+  },
+  "audio": {
+    "title": "Audio gid",
+    "language": "Audio gid tili",
+    "play": "Eshitish",
+    "stop": "To'xtatish",
+    "unsupported": "Brauzeringiz matnni ovoz bilan o'qishni qo'llab-quvvatlamaydi. Matnni quyida o'qishingiz mumkin.",
+    "noVoice": "Brauzeringizda {lang} ovozi topilmadi. Ovoz boshqa talaffuzda chiqishi mumkin.",
+    "tryOther": "Boshqa tilni tanlang:"
+  },
+  "translate": {
+    "title": "Tarjimon",
+    "subtitle": "Matn yozing yoki mikrofonga gapiring. Tayyor iboralar darhol ishlaydi.",
+    "from": "Qaysi tildan",
+    "to": "Qaysi tilga",
+    "swap": "Tillarni almashtirish",
+    "inputLabel": "Matn",
+    "placeholder": "Tarjima qilinadigan matnni yozing…",
+    "chars": "{n} / {max}",
+    "mic": "Gapirish",
+    "micStop": "To'xtatish",
+    "listening": "Tinglayapman… gapiring.",
+    "micDenied": "Mikrofonga ruxsat berilmagan. Brauzer sozlamalarida ruxsat bering.",
+    "micError": "Ovozni tanib bo'lmadi. Qaytadan urinib ko'ring.",
+    "translate": "Tarjima",
+    "translating": "Tarjima qilinmoqda…",
+    "listen": "Eshitish",
+    "history": "Tarjimalar tarixi",
+    "clear": "Tozalash",
+    "empty": "Hozircha tarjima yo'q. Pastdagi tayyor iboralardan birini bosib ko'ring.",
+    "comingSoon": "AI tarjimon tez orada ulanadi",
+    "comingSoonHint": "Hozircha pastdagi tayyor iboralar to'liq ishlaydi — ularni bosing.",
+    "phrases": "Tayyor sayohat iboralari",
+    "phrasesHint": "Iborani bosing — {lang} tarjimasi ko'rsatiladi va eshittiriladi."
+  },
+  "food": {
+    "title": "Ovqat",
+    "subtitle": "Shahar, daraja va turni tanlang — 5 ta tavsiya chiqadi.",
+    "results": "Tavsiyalar",
+    "restaurant": "Restoran",
+    "cafe": "Kafe",
+    "perPerson": "~{price} / kishi"
+  },
+  "stay": {
+    "title": "Yashash",
+    "subtitle": "Shahar, daraja va turni tanlang — 5 ta tavsiya chiqadi.",
+    "results": "Tavsiyalar",
+    "hotel": "Mehmonxona",
+    "guesthouse": "Mehmon uyi",
+    "perNight": "~{price} / tun"
+  },
+  "errors": {
+    "plan": "Rejani tuzib bo'lmadi. Internetni tekshirib, qayta urinib ko'ring.",
+    "list": "Tavsiyalarni yuklab bo'lmadi. Qayta urinib ko'ring.",
+    "audio": "Audio gid matnini yuklab bo'lmadi. Qayta urinib ko'ring.",
+    "translate": "Tarjima qilib bo'lmadi. Qayta urinib ko'ring."
+  }
+}

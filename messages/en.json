@@ -1,0 +1,180 @@
+{
+  "common": {
+    "skipToContent": "Skip to main content",
+    "loading": "Loading…",
+    "retry": "Try again",
+    "close": "Close",
+    "free": "Free",
+    "openMap": "Map",
+    "viewOnMap": "View on map",
+    "opensNewTab": "opens in a new tab",
+    "sampleData": "Sample data — AI coming soon",
+    "level": "Level",
+    "type": "Type"
+  },
+  "nav": {
+    "label": "Main sections",
+    "home": "Safaro — home",
+    "plan": "Plan",
+    "map": "Map",
+    "translate": "Translate",
+    "food": "Food",
+    "stay": "Stay"
+  },
+  "header": {
+    "language": "Interface language",
+    "currency": "Currency",
+    "darkMode": "Switch to dark mode",
+    "lightMode": "Switch to light mode"
+  },
+  "currency": {
+    "sum": "UZS",
+    "loading": "Loading exchange rate…",
+    "approximate": "approximate rate",
+    "source": "Central Bank of Uzbekistan,",
+    "date": "as of {date}",
+    "names": {
+      "USD": "US dollar (USD)",
+      "UZS": "Uzbek sum (UZS)",
+      "KRW": "Korean won (KRW)"
+    }
+  },
+  "footer": {
+    "disclaimer": "Prices are approximate. Check prices and opening hours on site"
+  },
+  "home": {
+    "title": "Discover Uzbekistan the easy way",
+    "subtitle": "Routes, map, translator, food and places to stay — all in one app.",
+    "cta": "Plan my trip",
+    "planDesc": "Day-by-day route and budget",
+    "mapDesc": "Cities and top sights",
+    "translateDesc": "Ready phrases and voice input",
+    "foodDesc": "Where to eat",
+    "stayDesc": "Hotels and guesthouses"
+  },
+  "links": {
+    "title": "Useful links",
+    "taxi": "Yandex Go",
+    "taxiDesc": "Order a taxi in the city",
+    "flights": "Aviasales",
+    "flightsDesc": "Find cheap flights"
+  },
+  "interests": {
+    "history": "History",
+    "culture": "Culture",
+    "nature": "Nature",
+    "food": "Food",
+    "adventure": "Adventure"
+  },
+  "plan": {
+    "title": "Trip plan",
+    "subtitle": "Answer a few questions and get a day-by-day route.",
+    "formTitle": "Plan settings",
+    "traveler": "Who are you?",
+    "travelerForeign": "Foreign tourist",
+    "travelerLocal": "Uzbek citizen",
+    "city": "City",
+    "days": "How many days?",
+    "daysCount": "{n} days",
+    "budget": "Budget",
+    "audioLang": "Audio guide language",
+    "interests": "Your interests",
+    "generate": "Create route",
+    "generating": "Building your route…",
+    "mockBadge": "Sample plan — AI coming soon",
+    "variant": "Plan option",
+    "tiers": {
+      "economy": "Budget",
+      "premium": "Comfort"
+    },
+    "daysLabel": "Days",
+    "day": "Day {n}",
+    "listen": "Listen",
+    "costs": "Costs",
+    "nights": "{n} nights' stay",
+    "cost": {
+      "stay": "Accommodation",
+      "food": "Food",
+      "transport": "Transport",
+      "tickets": "Entry tickets",
+      "reserve": "Reserve"
+    },
+    "total": "Total",
+    "fits": "This plan fits your budget ({budget}). You'll have {left} left.",
+    "over": "This plan is {over} over your budget ({budget}).",
+    "copy": "Copy plan",
+    "copied": "Copied!",
+    "share": "Share",
+    "savedNote": "Your last plan is saved on this device."
+  },
+  "map": {
+    "title": "Map",
+    "subtitle": "Pick a city to see its main sights on the map.",
+    "chooseCity": "Choose a city",
+    "hint": "Tap a city pin on the map or a city name above.",
+    "cityMarker": "City",
+    "placeMarker": "Sight",
+    "planCity": "Plan a trip to this city",
+    "openGoogle": "Open in Google Maps",
+    "audio": "Audio guide",
+    "entry": "Entry",
+    "priceBoth": "foreigners {foreign}, citizens {local}",
+    "showOnMap": "{name} — show on map"
+  },
+  "audio": {
+    "title": "Audio guide",
+    "language": "Audio guide language",
+    "play": "Listen",
+    "stop": "Stop",
+    "unsupported": "Your browser can't read text aloud. You can read the text below.",
+    "noVoice": "No {lang} voice was found in your browser. It may be read with a different accent.",
+    "tryOther": "Choose another language:"
+  },
+  "translate": {
+    "title": "Translator",
+    "subtitle": "Type or speak into the microphone. Ready phrases work right away.",
+    "from": "From",
+    "to": "To",
+    "swap": "Swap languages",
+    "inputLabel": "Text",
+    "placeholder": "Type text to translate…",
+    "chars": "{n} / {max}",
+    "mic": "Speak",
+    "micStop": "Stop",
+    "listening": "Listening… please speak.",
+    "micDenied": "Microphone access is blocked. Allow it in your browser settings.",
+    "micError": "Couldn't recognise speech. Please try again.",
+    "translate": "Translate",
+    "translating": "Translating…",
+    "listen": "Listen",
+    "history": "Translation history",
+    "clear": "Clear",
+    "empty": "No translations yet. Try tapping one of the ready phrases below.",
+    "comingSoon": "The AI translator is coming soon",
+    "comingSoonHint": "Meanwhile the ready phrases below work fully — just tap one.",
+    "phrases": "Ready travel phrases",
+    "phrasesHint": "Tap a phrase to see and hear it in {lang}."
+  },
+  "food": {
+    "title": "Food",
+    "subtitle": "Choose a city, level and type to get 5 suggestions.",
+    "results": "Suggestions",
+    "restaurant": "Restaurant",
+    "cafe": "Café",
+    "perPerson": "~{price} / person"
+  },
+  "stay": {
+    "title": "Stay",
+    "subtitle": "Choose a city, level and type to get 5 suggestions.",
+    "results": "Suggestions",
+    "hotel": "Hotel",
+    "guesthouse": "Guesthouse",
+    "perNight": "~{price} / night"
+  },
+  "errors": {
+    "plan": "We couldn't build the plan. Check your connection and try again.",
+    "list": "We couldn't load suggestions. Please try again.",
+    "audio": "We couldn't load the audio guide text. Please try again.",
+    "translate": "Translation failed. Please try again."
+  }
+}

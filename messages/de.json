@@ -1,0 +1,180 @@
+{
+  "common": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "loading": "Wird geladen…",
+    "retry": "Erneut versuchen",
+    "close": "Schließen",
+    "free": "Kostenlos",
+    "openMap": "Karte",
+    "viewOnMap": "Auf der Karte",
+    "opensNewTab": "öffnet in neuem Tab",
+    "sampleData": "Beispieldaten — KI folgt bald",
+    "level": "Niveau",
+    "type": "Art"
+  },
+  "nav": {
+    "label": "Hauptbereiche",
+    "home": "Safaro — Startseite",
+    "plan": "Plan",
+    "map": "Karte",
+    "translate": "Übersetzen",
+    "food": "Essen",
+    "stay": "Unterkunft"
+  },
+  "header": {
+    "language": "Sprache der Oberfläche",
+    "currency": "Währung",
+    "darkMode": "Dunkelmodus einschalten",
+    "lightMode": "Hellmodus einschalten"
+  },
+  "currency": {
+    "sum": "Sum",
+    "loading": "Wechselkurs wird geladen…",
+    "approximate": "ungefährer Kurs",
+    "source": "Zentralbank Usbekistans,",
+    "date": "Stand {date}",
+    "names": {
+      "USD": "US-Dollar (USD)",
+      "UZS": "Usbekischer Sum (UZS)",
+      "KRW": "Koreanischer Won (KRW)"
+    }
+  },
+  "footer": {
+    "disclaimer": "Preise sind ungefähr. Preise und Öffnungszeiten vor Ort prüfen"
+  },
+  "home": {
+    "title": "Usbekistan ganz einfach entdecken",
+    "subtitle": "Routen, Karte, Übersetzer, Essen und Unterkünfte — alles in einer App.",
+    "cta": "Meine Reise planen",
+    "planDesc": "Route und Budget Tag für Tag",
+    "mapDesc": "Städte und Top-Sehenswürdigkeiten",
+    "translateDesc": "Fertige Sätze und Spracheingabe",
+    "foodDesc": "Wo man gut isst",
+    "stayDesc": "Hotels und Gästehäuser"
+  },
+  "links": {
+    "title": "Nützliche Links",
+    "taxi": "Yandex Go",
+    "taxiDesc": "Taxi in der Stadt bestellen",
+    "flights": "Aviasales",
+    "flightsDesc": "Günstige Flüge finden"
+  },
+  "interests": {
+    "history": "Geschichte",
+    "culture": "Kultur",
+    "nature": "Natur",
+    "food": "Kulinarik",
+    "adventure": "Abenteuer"
+  },
+  "plan": {
+    "title": "Reiseplan",
+    "subtitle": "Beantworte ein paar Fragen und erhalte eine Route für jeden Tag.",
+    "formTitle": "Planeinstellungen",
+    "traveler": "Wer bist du?",
+    "travelerForeign": "Ausländischer Tourist",
+    "travelerLocal": "Usbekischer Staatsbürger",
+    "city": "Stadt",
+    "days": "Wie viele Tage?",
+    "daysCount": "{n} Tage",
+    "budget": "Budget",
+    "audioLang": "Sprache des Audioguides",
+    "interests": "Deine Interessen",
+    "generate": "Route erstellen",
+    "generating": "Route wird erstellt…",
+    "mockBadge": "Beispielplan — KI folgt bald",
+    "variant": "Planvariante",
+    "tiers": {
+      "economy": "Sparsam",
+      "premium": "Komfort"
+    },
+    "daysLabel": "Tage",
+    "day": "Tag {n}",
+    "listen": "Anhören",
+    "costs": "Kosten",
+    "nights": "Unterkunft: {n} Nächte",
+    "cost": {
+      "stay": "Unterkunft",
+      "food": "Essen",
+      "transport": "Transport",
+      "tickets": "Eintritt",
+      "reserve": "Reserve"
+    },
+    "total": "Gesamt",
+    "fits": "Der Plan passt in dein Budget ({budget}). Es bleiben {left} übrig.",
+    "over": "Der Plan liegt {over} über deinem Budget ({budget}).",
+    "copy": "Plan kopieren",
+    "copied": "Kopiert!",
+    "share": "Teilen",
+    "savedNote": "Dein letzter Plan wird auf diesem Gerät gespeichert."
+  },
+  "map": {
+    "title": "Karte",
+    "subtitle": "Wähle eine Stadt, um ihre wichtigsten Sehenswürdigkeiten zu sehen.",
+    "chooseCity": "Stadt wählen",
+    "hint": "Tippe auf eine Stadtmarkierung auf der Karte oder oben auf einen Stadtnamen.",
+    "cityMarker": "Stadt",
+    "placeMarker": "Sehenswürdigkeit",
+    "planCity": "Reise in diese Stadt planen",
+    "openGoogle": "In Google Maps öffnen",
+    "audio": "Audioguide",
+    "entry": "Eintritt",
+    "priceBoth": "Ausländer {foreign}, Einheimische {local}",
+    "showOnMap": "{name} — auf der Karte zeigen"
+  },
+  "audio": {
+    "title": "Audioguide",
+    "language": "Sprache des Audioguides",
+    "play": "Anhören",
+    "stop": "Stopp",
+    "unsupported": "Dein Browser kann keinen Text vorlesen. Du kannst den Text unten lesen.",
+    "noVoice": "In deinem Browser wurde keine Stimme für {lang} gefunden. Der Text wird evtl. mit anderem Akzent gelesen.",
+    "tryOther": "Wähle eine andere Sprache:"
+  },
+  "translate": {
+    "title": "Übersetzer",
+    "subtitle": "Tippe Text ein oder sprich ins Mikrofon. Fertige Sätze funktionieren sofort.",
+    "from": "Von",
+    "to": "Nach",
+    "swap": "Sprachen tauschen",
+    "inputLabel": "Text",
+    "placeholder": "Text zum Übersetzen eingeben…",
+    "chars": "{n} / {max}",
+    "mic": "Sprechen",
+    "micStop": "Stopp",
+    "listening": "Ich höre zu… bitte sprich.",
+    "micDenied": "Mikrofonzugriff ist blockiert. Erlaube ihn in den Browsereinstellungen.",
+    "micError": "Sprache nicht erkannt. Bitte versuche es erneut.",
+    "translate": "Übersetzen",
+    "translating": "Wird übersetzt…",
+    "listen": "Anhören",
+    "history": "Verlauf",
+    "clear": "Löschen",
+    "empty": "Noch keine Übersetzungen. Tippe unten auf einen der fertigen Sätze.",
+    "comingSoon": "Der KI-Übersetzer kommt bald",
+    "comingSoonHint": "Bis dahin funktionieren die fertigen Sätze unten vollständig — einfach antippen.",
+    "phrases": "Fertige Reisesätze",
+    "phrasesHint": "Tippe auf einen Satz, um ihn auf {lang} zu sehen und zu hören."
+  },
+  "food": {
+    "title": "Essen",
+    "subtitle": "Wähle Stadt, Niveau und Art und erhalte 5 Vorschläge.",
+    "results": "Vorschläge",
+    "restaurant": "Restaurant",
+    "cafe": "Café",
+    "perPerson": "~{price} / Person"
+  },
+  "stay": {
+    "title": "Unterkunft",
+    "subtitle": "Wähle Stadt, Niveau und Art und erhalte 5 Vorschläge.",
+    "results": "Vorschläge",
+    "hotel": "Hotel",
+    "guesthouse": "Gästehaus",
+    "perNight": "~{price} / Nacht"
+  },
+  "errors": {
+    "plan": "Der Plan konnte nicht erstellt werden. Prüfe deine Verbindung und versuche es erneut.",
+    "list": "Vorschläge konnten nicht geladen werden. Bitte versuche es erneut.",
+    "audio": "Der Audioguide-Text konnte nicht geladen werden. Bitte versuche es erneut.",
+    "translate": "Übersetzung fehlgeschlagen. Bitte versuche es erneut."
+  }
+}

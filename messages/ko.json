@@ -1,0 +1,180 @@
+{
+  "common": {
+    "skipToContent": "본문으로 건너뛰기",
+    "loading": "불러오는 중…",
+    "retry": "다시 시도",
+    "close": "닫기",
+    "free": "무료",
+    "openMap": "지도",
+    "viewOnMap": "지도에서 보기",
+    "opensNewTab": "새 탭에서 열림",
+    "sampleData": "예시 데이터 — AI 곧 출시",
+    "level": "등급",
+    "type": "유형"
+  },
+  "nav": {
+    "label": "주요 메뉴",
+    "home": "Safaro — 홈",
+    "plan": "일정",
+    "map": "지도",
+    "translate": "번역",
+    "food": "음식",
+    "stay": "숙소"
+  },
+  "header": {
+    "language": "인터페이스 언어",
+    "currency": "통화",
+    "darkMode": "다크 모드로 전환",
+    "lightMode": "라이트 모드로 전환"
+  },
+  "currency": {
+    "sum": "숨",
+    "loading": "환율 불러오는 중…",
+    "approximate": "대략적인 환율",
+    "source": "우즈베키스탄 중앙은행,",
+    "date": "{date} 기준",
+    "names": {
+      "USD": "미국 달러 (USD)",
+      "UZS": "우즈베키스탄 숨 (UZS)",
+      "KRW": "대한민국 원 (KRW)"
+    }
+  },
+  "footer": {
+    "disclaimer": "가격은 대략적이에요. 가격과 영업시간은 현장에서 확인하세요"
+  },
+  "home": {
+    "title": "우즈베키스탄을 쉽게 여행하세요",
+    "subtitle": "경로, 지도, 번역, 음식, 숙소까지 — 하나의 앱에서 모두.",
+    "cta": "여행 일정 만들기",
+    "planDesc": "일자별 경로와 예산",
+    "mapDesc": "도시와 주요 명소",
+    "translateDesc": "자주 쓰는 표현과 음성 입력",
+    "foodDesc": "어디서 먹을까요",
+    "stayDesc": "호텔과 게스트하우스"
+  },
+  "links": {
+    "title": "유용한 링크",
+    "taxi": "Yandex Go",
+    "taxiDesc": "시내 택시 호출",
+    "flights": "Aviasales",
+    "flightsDesc": "저렴한 항공권 찾기"
+  },
+  "interests": {
+    "history": "역사",
+    "culture": "문화",
+    "nature": "자연",
+    "food": "음식",
+    "adventure": "모험"
+  },
+  "plan": {
+    "title": "여행 일정",
+    "subtitle": "몇 가지 질문에 답하면 일자별 경로를 만들어 드려요.",
+    "formTitle": "일정 설정",
+    "traveler": "어떤 여행자인가요?",
+    "travelerForeign": "외국인 관광객",
+    "travelerLocal": "우즈베키스탄 국민",
+    "city": "도시",
+    "days": "며칠 동안 여행하나요?",
+    "daysCount": "{n}일",
+    "budget": "예산",
+    "audioLang": "오디오 가이드 언어",
+    "interests": "관심사",
+    "generate": "경로 만들기",
+    "generating": "경로를 만드는 중…",
+    "mockBadge": "예시 일정 — AI 곧 출시",
+    "variant": "일정 옵션",
+    "tiers": {
+      "economy": "알뜰",
+      "premium": "프리미엄"
+    },
+    "daysLabel": "일수",
+    "day": "{n}일차",
+    "listen": "듣기",
+    "costs": "비용",
+    "nights": "{n}박 숙박",
+    "cost": {
+      "stay": "숙박",
+      "food": "식비",
+      "transport": "교통",
+      "tickets": "입장권",
+      "reserve": "예비비"
+    },
+    "total": "합계",
+    "fits": "예산({budget}) 안에 맞는 일정이에요. {left}이(가) 남아요.",
+    "over": "예산({budget})을 {over} 초과하는 일정이에요.",
+    "copy": "일정 복사",
+    "copied": "복사했어요!",
+    "share": "공유",
+    "savedNote": "마지막 일정은 이 기기에 저장돼요."
+  },
+  "map": {
+    "title": "지도",
+    "subtitle": "도시를 선택하면 주요 명소가 지도에 표시돼요.",
+    "chooseCity": "도시 선택",
+    "hint": "지도의 도시 핀이나 위의 도시 이름을 눌러 주세요.",
+    "cityMarker": "도시",
+    "placeMarker": "명소",
+    "planCity": "이 도시 여행 일정 만들기",
+    "openGoogle": "Google Maps에서 열기",
+    "audio": "오디오 가이드",
+    "entry": "입장료",
+    "priceBoth": "외국인 {foreign}, 국민 {local}",
+    "showOnMap": "{name} — 지도에서 보기"
+  },
+  "audio": {
+    "title": "오디오 가이드",
+    "language": "오디오 가이드 언어",
+    "play": "듣기",
+    "stop": "정지",
+    "unsupported": "브라우저가 텍스트 읽기를 지원하지 않아요. 아래 텍스트를 읽어 주세요.",
+    "noVoice": "브라우저에서 {lang} 음성을 찾지 못했어요. 다른 억양으로 읽힐 수 있어요.",
+    "tryOther": "다른 언어를 선택하세요:"
+  },
+  "translate": {
+    "title": "번역기",
+    "subtitle": "텍스트를 입력하거나 마이크에 말해 보세요. 준비된 표현은 바로 쓸 수 있어요.",
+    "from": "원본 언어",
+    "to": "번역 언어",
+    "swap": "언어 바꾸기",
+    "inputLabel": "텍스트",
+    "placeholder": "번역할 텍스트를 입력하세요…",
+    "chars": "{n} / {max}",
+    "mic": "말하기",
+    "micStop": "정지",
+    "listening": "듣고 있어요… 말씀하세요.",
+    "micDenied": "마이크 접근이 차단됐어요. 브라우저 설정에서 허용해 주세요.",
+    "micError": "음성을 인식하지 못했어요. 다시 시도해 주세요.",
+    "translate": "번역",
+    "translating": "번역 중…",
+    "listen": "듣기",
+    "history": "번역 기록",
+    "clear": "지우기",
+    "empty": "아직 번역 기록이 없어요. 아래 준비된 표현을 눌러 보세요.",
+    "comingSoon": "AI 번역기가 곧 출시돼요",
+    "comingSoonHint": "그동안 아래 준비된 표현은 모두 사용할 수 있어요 — 눌러 보세요.",
+    "phrases": "여행 필수 표현",
+    "phrasesHint": "표현을 누르면 {lang}로 보고 들을 수 있어요."
+  },
+  "food": {
+    "title": "음식",
+    "subtitle": "도시, 등급, 유형을 선택하면 5곳을 추천해 드려요.",
+    "results": "추천",
+    "restaurant": "레스토랑",
+    "cafe": "카페",
+    "perPerson": "~{price} / 1인"
+  },
+  "stay": {
+    "title": "숙소",
+    "subtitle": "도시, 등급, 유형을 선택하면 5곳을 추천해 드려요.",
+    "results": "추천",
+    "hotel": "호텔",
+    "guesthouse": "게스트하우스",
+    "perNight": "~{price} / 1박"
+  },
+  "errors": {
+    "plan": "일정을 만들지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.",
+    "list": "추천을 불러오지 못했어요. 다시 시도해 주세요.",
+    "audio": "오디오 가이드 텍스트를 불러오지 못했어요. 다시 시도해 주세요.",
+    "translate": "번역하지 못했어요. 다시 시도해 주세요."
+  }
+}

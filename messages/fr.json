@@ -1,0 +1,180 @@
+{
+  "common": {
+    "skipToContent": "Aller au contenu principal",
+    "loading": "Chargement…",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "free": "Gratuit",
+    "openMap": "Carte",
+    "viewOnMap": "Voir sur la carte",
+    "opensNewTab": "s'ouvre dans un nouvel onglet",
+    "sampleData": "Données d'exemple — IA bientôt",
+    "level": "Niveau",
+    "type": "Type"
+  },
+  "nav": {
+    "label": "Sections principales",
+    "home": "Safaro — accueil",
+    "plan": "Plan",
+    "map": "Carte",
+    "translate": "Traduire",
+    "food": "Repas",
+    "stay": "Logement"
+  },
+  "header": {
+    "language": "Langue de l'interface",
+    "currency": "Devise",
+    "darkMode": "Passer en mode sombre",
+    "lightMode": "Passer en mode clair"
+  },
+  "currency": {
+    "sum": "sums",
+    "loading": "Chargement du taux…",
+    "approximate": "taux approximatif",
+    "source": "Banque centrale d'Ouzbékistan,",
+    "date": "au {date}",
+    "names": {
+      "USD": "Dollar américain (USD)",
+      "UZS": "Sum ouzbek (UZS)",
+      "KRW": "Won coréen (KRW)"
+    }
+  },
+  "footer": {
+    "disclaimer": "Prix indicatifs. Vérifiez les prix et les horaires sur place"
+  },
+  "home": {
+    "title": "Découvrez l'Ouzbékistan en toute simplicité",
+    "subtitle": "Itinéraires, carte, traducteur, repas et hébergement — tout dans une seule appli.",
+    "cta": "Planifier mon voyage",
+    "planDesc": "Itinéraire et budget jour par jour",
+    "mapDesc": "Villes et sites incontournables",
+    "translateDesc": "Phrases prêtes et saisie vocale",
+    "foodDesc": "Où manger",
+    "stayDesc": "Hôtels et maisons d'hôtes"
+  },
+  "links": {
+    "title": "Liens utiles",
+    "taxi": "Yandex Go",
+    "taxiDesc": "Commander un taxi en ville",
+    "flights": "Aviasales",
+    "flightsDesc": "Trouver des vols pas chers"
+  },
+  "interests": {
+    "history": "Histoire",
+    "culture": "Culture",
+    "nature": "Nature",
+    "food": "Gastronomie",
+    "adventure": "Aventure"
+  },
+  "plan": {
+    "title": "Plan de voyage",
+    "subtitle": "Répondez à quelques questions et obtenez un itinéraire jour par jour.",
+    "formTitle": "Paramètres du plan",
+    "traveler": "Qui êtes-vous ?",
+    "travelerForeign": "Touriste étranger",
+    "travelerLocal": "Citoyen ouzbek",
+    "city": "Ville",
+    "days": "Combien de jours ?",
+    "daysCount": "{n} jours",
+    "budget": "Budget",
+    "audioLang": "Langue de l'audioguide",
+    "interests": "Vos centres d'intérêt",
+    "generate": "Créer l'itinéraire",
+    "generating": "Création de l'itinéraire…",
+    "mockBadge": "Plan d'exemple — IA bientôt",
+    "variant": "Option de plan",
+    "tiers": {
+      "economy": "Économique",
+      "premium": "Confort"
+    },
+    "daysLabel": "Jours",
+    "day": "Jour {n}",
+    "listen": "Écouter",
+    "costs": "Dépenses",
+    "nights": "Hébergement : {n} nuits",
+    "cost": {
+      "stay": "Hébergement",
+      "food": "Repas",
+      "transport": "Transport",
+      "tickets": "Billets d'entrée",
+      "reserve": "Réserve"
+    },
+    "total": "Total",
+    "fits": "Ce plan respecte votre budget ({budget}). Il vous restera {left}.",
+    "over": "Ce plan dépasse votre budget ({budget}) de {over}.",
+    "copy": "Copier le plan",
+    "copied": "Copié !",
+    "share": "Partager",
+    "savedNote": "Votre dernier plan est enregistré sur cet appareil."
+  },
+  "map": {
+    "title": "Carte",
+    "subtitle": "Choisissez une ville pour voir ses principaux sites sur la carte.",
+    "chooseCity": "Choisir une ville",
+    "hint": "Touchez le repère d'une ville sur la carte ou un nom de ville ci-dessus.",
+    "cityMarker": "Ville",
+    "placeMarker": "Site",
+    "planCity": "Planifier un voyage ici",
+    "openGoogle": "Ouvrir dans Google Maps",
+    "audio": "Audioguide",
+    "entry": "Entrée",
+    "priceBoth": "étrangers {foreign}, citoyens {local}",
+    "showOnMap": "{name} — voir sur la carte"
+  },
+  "audio": {
+    "title": "Audioguide",
+    "language": "Langue de l'audioguide",
+    "play": "Écouter",
+    "stop": "Arrêter",
+    "unsupported": "Votre navigateur ne peut pas lire le texte à voix haute. Vous pouvez lire le texte ci-dessous.",
+    "noVoice": "Aucune voix {lang} trouvée dans votre navigateur. La lecture peut avoir un autre accent.",
+    "tryOther": "Choisissez une autre langue :"
+  },
+  "translate": {
+    "title": "Traducteur",
+    "subtitle": "Écrivez ou parlez dans le micro. Les phrases prêtes fonctionnent tout de suite.",
+    "from": "De",
+    "to": "Vers",
+    "swap": "Inverser les langues",
+    "inputLabel": "Texte",
+    "placeholder": "Saisissez le texte à traduire…",
+    "chars": "{n} / {max}",
+    "mic": "Parler",
+    "micStop": "Arrêter",
+    "listening": "À l'écoute… parlez.",
+    "micDenied": "L'accès au micro est bloqué. Autorisez-le dans les réglages du navigateur.",
+    "micError": "Parole non reconnue. Veuillez réessayer.",
+    "translate": "Traduire",
+    "translating": "Traduction…",
+    "listen": "Écouter",
+    "history": "Historique des traductions",
+    "clear": "Effacer",
+    "empty": "Aucune traduction pour l'instant. Touchez l'une des phrases prêtes ci-dessous.",
+    "comingSoon": "Le traducteur IA arrive bientôt",
+    "comingSoonHint": "En attendant, les phrases prêtes ci-dessous fonctionnent — il suffit de toucher.",
+    "phrases": "Phrases utiles en voyage",
+    "phrasesHint": "Touchez une phrase pour la voir et l'entendre ({lang})."
+  },
+  "food": {
+    "title": "Repas",
+    "subtitle": "Choisissez une ville, un niveau et un type pour obtenir 5 suggestions.",
+    "results": "Suggestions",
+    "restaurant": "Restaurant",
+    "cafe": "Café",
+    "perPerson": "~{price} / pers."
+  },
+  "stay": {
+    "title": "Logement",
+    "subtitle": "Choisissez une ville, un niveau et un type pour obtenir 5 suggestions.",
+    "results": "Suggestions",
+    "hotel": "Hôtel",
+    "guesthouse": "Maison d'hôtes",
+    "perNight": "~{price} / nuit"
+  },
+  "errors": {
+    "plan": "Impossible de créer le plan. Vérifiez votre connexion et réessayez.",
+    "list": "Impossible de charger les suggestions. Veuillez réessayer.",
+    "audio": "Impossible de charger le texte de l'audioguide. Veuillez réessayer.",
+    "translate": "La traduction a échoué. Veuillez réessayer."
+  }
+}
