@@ -15,7 +15,7 @@ export function planToText(
   const city = getCity(result.request.cityId);
   const lines: string[] = [];
   lines.push(`Safaro — ${l(city.name)} · ${t("plan.daysCount", { n: result.request.days })} · ${t(`plan.tiers.${tier}` as MessageKey)}`);
-  lines.push(`(${t("plan.mockBadge")})`);
+  if (result.source === "mock") lines.push(`(${t("plan.mockBadge")})`);
   for (const day of v.days) {
     lines.push("");
     lines.push(t("plan.day", { n: day.day }));

@@ -7,7 +7,8 @@ import { LOCALES, type Locale } from "@/data/types";
 import { translate } from "@/lib/ai";
 import { LANGUAGE_NAMES, BCP47, useI18n } from "@/lib/i18n";
 import { getRecognitionCtor, useRecognitionSupported, useSpeaker, type Recognition } from "@/lib/speech";
-import { Button, Card, PageTitle, SelectField, cx } from "./ui";
+import { Button, Card, CardListSkeleton, PageTitle, SelectField, cx } from "./ui";
+import { useMounted } from "@/lib/store";
 
 const MAX = 1000;
 
@@ -25,6 +26,12 @@ let counter = 0;
 const newId = () => `m${Date.now()}-${counter++}`;
 
 export function Translator() {
+  const mounted = useMounted();
+  if (!mounted) return <CardListSkeleton count={3} />;
+  return <TranslatorClient />;
+}
+
+function TranslatorClient() {
   const { t, locale } = useI18n();
   const [from, setFrom] = useState<Locale>(locale === "en" ? "uz" : "en");
   const [to, setTo] = useState<Locale>(locale === "en" ? "ru" : locale);
@@ -159,6 +166,7 @@ export function Translator() {
             rows={3}
             onChange={(e) => setText(e.target.value)}
             onKeyDown={(e) => {
+              if (e.nativeEvent.isComposing || e.keyCode === 229) return;
               if (e.key === "Enter" && !e.shiftKey) {
                 e.preventDefault();
                 void send();

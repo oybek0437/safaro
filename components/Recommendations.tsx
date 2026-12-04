@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { BedDouble, Coffee, Home, Hotel, MapPin, UtensilsCrossed } from "lucide-react";
 import { CITIES } from "@/data/cities";
 import type { CityId, FoodType, StayType, Tier } from "@/data/types";
-import { getFoodPlaces, getStayPlaces, type Recommendation } from "@/lib/ai";
+import { ai, getFoodPlaces, getStayPlaces, type Recommendation } from "@/lib/ai";
 import { useI18n } from "@/lib/i18n";
 import { useCurrency } from "@/lib/currency";
 import { Card, CardListSkeleton, ErrorBox, MockBadge, PageTitle, Segmented, SelectField, mapsSearchUrl } from "./ui";
@@ -96,10 +96,13 @@ export function Recommendations({ kind }: { kind: Kind }) {
 
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-lg font-extrabold text-ink">{t(`${ns}.results`)}</h2>
-        <MockBadge text={t("common.sampleData")} />
+        {ai.isMock && <MockBadge text={t("common.sampleData")} />}
       </div>
 
-      <div aria-live="polite" aria-busy={loading}>
+      <div aria-busy={loading}>
+        <p role="status" className="sr-only">
+          {loading ? t("common.loading") : result?.items ? t("common.resultsCount", { n: result.items.length }) : ""}
+        </p>
         {loading && <CardListSkeleton count={5} />}
         {!loading && result?.error && <ErrorBox message={t("errors.list")} onRetry={() => setAttempt((a) => a + 1)} />}
         {!loading && result?.items && (

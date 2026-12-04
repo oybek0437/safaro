@@ -22,18 +22,19 @@ function pinIcon(kind: "city" | "place", active = false) {
   });
 }
 
-function FlyTo({ city, placeLatLng }: { city: City | null; placeLatLng: [number, number] | null }) {
+function FlyTo({ city, placeId }: { city: City | null; placeId: string | null }) {
   const map = useMap();
   useEffect(() => {
-    if (placeLatLng) {
-      map.flyTo(placeLatLng, Math.max(map.getZoom(), 15), { duration: 0.8 });
+    const place = city?.places.find((p) => p.id === placeId);
+    if (place) {
+      map.flyTo([place.lat, place.lng], Math.max(map.getZoom(), 15), { duration: 0.8 });
     } else if (city) {
       const bounds = L.latLngBounds(city.places.map((p) => [p.lat, p.lng] as [number, number]));
       map.flyToBounds(bounds.pad(0.25), { duration: 0.9, maxZoom: city.zoom + 1 });
     } else {
       map.flyTo(UZ_CENTER, 6, { duration: 0.8 });
     }
-  }, [map, city, placeLatLng]);
+  }, [map, city, placeId]);
   return null;
 }
 
@@ -64,10 +65,10 @@ export default function LeafletMap({
         url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         maxZoom={19}
       />
-      <FlyTo city={city} placeLatLng={selected ? [selected.lat, selected.lng] : null} />
+      <FlyTo city={city} placeId={selected?.id ?? null} />
       {CITIES.map((c) => (
         <Marker
-          key={c.id}
+          key={`${c.id}-${locale}`}
           position={[c.lat, c.lng]}
           icon={cityIcon}
           title={`${labels.cityMarker}: ${c.name[locale]}`}
@@ -76,14 +77,14 @@ export default function LeafletMap({
           eventHandlers={{ click: () => onSelectCity(c.id) }}
           opacity={city && city.id !== c.id ? 0.55 : 1}
         >
-          <Tooltip direction="top" permanent={!city} interactive>
+          <Tooltip key={city ? "hover" : "perm"} direction="top" permanent={!city} interactive>
             {c.name[locale]}
           </Tooltip>
         </Marker>
       ))}
       {city?.places.map((p) => (
         <Marker
-          key={p.id}
+          key={`${p.id}-${locale}`}
           position={[p.lat, p.lng]}
           icon={p.id === selectedPlaceId ? activeIcon : placeIcon}
           title={`${labels.placeMarker}: ${p.name[locale]}`}
@@ -92,7 +93,7 @@ export default function LeafletMap({
           zIndexOffset={p.id === selectedPlaceId ? 1000 : 500}
           eventHandlers={{ click: () => onSelectPlace(p.id) }}
         >
-          <Tooltip direction="top" permanent={p.id === selectedPlaceId} interactive>
+          <Tooltip key={p.id === selectedPlaceId ? "sel" : "n"} direction="top" permanent={p.id === selectedPlaceId} interactive>
             {p.name[locale]}
           </Tooltip>
         </Marker>

@@ -47,6 +47,7 @@ export function PlanForm({
           onSubmit();
         }}
       >
+        <fieldset disabled={loading} className="space-y-5 disabled:opacity-70">
         <Segmented<TravelerType>
           name="traveler"
           label={t("plan.traveler")}
@@ -146,6 +147,8 @@ export function PlanForm({
               );
             })}
           </div>
+        </fieldset>
+
         </fieldset>
 
         <Button type="submit" size="lg" className="w-full text-lg" disabled={loading}>

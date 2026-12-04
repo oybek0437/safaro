@@ -10,7 +10,9 @@
     "opensNewTab": "s'ouvre dans un nouvel onglet",
     "sampleData": "Données d'exemple — IA bientôt",
     "level": "Niveau",
-    "type": "Type"
+    "type": "Type",
+    "resultsCount": "{n} résultats trouvés",
+    "home": "Accueil"
   },
   "nav": {
     "label": "Sections principales",
@@ -105,7 +107,8 @@
     "copy": "Copier le plan",
     "copied": "Copié !",
     "share": "Partager",
-    "savedNote": "Votre dernier plan est enregistré sur cet appareil."
+    "savedNote": "Votre dernier plan est enregistré sur cet appareil.",
+    "ready": "Votre itinéraire est prêt"
   },
   "map": {
     "title": "Carte",
@@ -175,6 +178,8 @@
     "plan": "Impossible de créer le plan. Vérifiez votre connexion et réessayez.",
     "list": "Impossible de charger les suggestions. Veuillez réessayer.",
     "audio": "Impossible de charger le texte de l'audioguide. Veuillez réessayer.",
-    "translate": "La traduction a échoué. Veuillez réessayer."
+    "translate": "La traduction a échoué. Veuillez réessayer.",
+    "page": "Un problème est survenu. Veuillez recharger la page.",
+    "notFound": "Cette page n'existe pas."
   }
 }

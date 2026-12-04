@@ -70,6 +70,7 @@ export function CurrencyProvider({ children }: { children: React.ReactNode }) {
         return new Intl.NumberFormat(tag, {
           style: "currency",
           currency: "USD",
+          minimumFractionDigits: 0,
           maximumFractionDigits: usd < 10 && usd % 1 !== 0 ? 1 : 0,
         }).format(usd);
       }
@@ -82,6 +83,7 @@ export function CurrencyProvider({ children }: { children: React.ReactNode }) {
       return new Intl.NumberFormat(tag, {
         style: "currency",
         currency: "KRW",
+        minimumFractionDigits: 0,
         maximumFractionDigits: 0,
       }).format(Math.round(krw / 100) * 100);
     },

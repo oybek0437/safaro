@@ -10,7 +10,9 @@
     "opensNewTab": "opens in a new tab",
     "sampleData": "Sample data — AI coming soon",
     "level": "Level",
-    "type": "Type"
+    "type": "Type",
+    "resultsCount": "{n} results found",
+    "home": "Home"
   },
   "nav": {
     "label": "Main sections",
@@ -105,7 +107,8 @@
     "copy": "Copy plan",
     "copied": "Copied!",
     "share": "Share",
-    "savedNote": "Your last plan is saved on this device."
+    "savedNote": "Your last plan is saved on this device.",
+    "ready": "Your plan is ready"
   },
   "map": {
     "title": "Map",
@@ -175,6 +178,8 @@
     "plan": "We couldn't build the plan. Check your connection and try again.",
     "list": "We couldn't load suggestions. Please try again.",
     "audio": "We couldn't load the audio guide text. Please try again.",
-    "translate": "Translation failed. Please try again."
+    "translate": "Translation failed. Please try again.",
+    "page": "Something went wrong. Please try reloading the page.",
+    "notFound": "This page doesn't exist."
   }
 }

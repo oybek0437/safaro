@@ -68,7 +68,7 @@ export function PlanResultView({ result }: { result: PlanResult }) {
         <h2 id="plan-result-title" className="text-xl font-extrabold text-ink">
           {l(city.name)} · {t("plan.daysCount", { n: req.days })}
         </h2>
-        <MockBadge text={t("plan.mockBadge")} />
+        {result.source === "mock" && <MockBadge text={t("plan.mockBadge")} />}
       </div>
 
       <Tabs<Tier>

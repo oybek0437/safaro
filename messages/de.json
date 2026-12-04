@@ -10,7 +10,9 @@
     "opensNewTab": "öffnet in neuem Tab",
     "sampleData": "Beispieldaten — KI folgt bald",
     "level": "Niveau",
-    "type": "Art"
+    "type": "Art",
+    "resultsCount": "{n} Ergebnisse gefunden",
+    "home": "Startseite"
   },
   "nav": {
     "label": "Hauptbereiche",
@@ -105,7 +107,8 @@
     "copy": "Plan kopieren",
     "copied": "Kopiert!",
     "share": "Teilen",
-    "savedNote": "Dein letzter Plan wird auf diesem Gerät gespeichert."
+    "savedNote": "Dein letzter Plan wird auf diesem Gerät gespeichert.",
+    "ready": "Dein Plan ist fertig"
   },
   "map": {
     "title": "Karte",
@@ -175,6 +178,8 @@
     "plan": "Der Plan konnte nicht erstellt werden. Prüfe deine Verbindung und versuche es erneut.",
     "list": "Vorschläge konnten nicht geladen werden. Bitte versuche es erneut.",
     "audio": "Der Audioguide-Text konnte nicht geladen werden. Bitte versuche es erneut.",
-    "translate": "Übersetzung fehlgeschlagen. Bitte versuche es erneut."
+    "translate": "Übersetzung fehlgeschlagen. Bitte versuche es erneut.",
+    "page": "Etwas ist schiefgelaufen. Bitte lade die Seite neu.",
+    "notFound": "Diese Seite gibt es nicht."
   }
 }

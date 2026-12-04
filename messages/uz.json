@@ -10,7 +10,9 @@
     "opensNewTab": "yangi oynada ochiladi",
     "sampleData": "Namuna ma'lumot — AI tez orada",
     "level": "Daraja",
-    "type": "Turi"
+    "type": "Turi",
+    "resultsCount": "{n} ta natija topildi",
+    "home": "Bosh sahifa"
   },
   "nav": {
     "label": "Asosiy bo'limlar",
@@ -105,7 +107,8 @@
     "copy": "Rejani nusxalash",
     "copied": "Nusxalandi!",
     "share": "Ulashish",
-    "savedNote": "Oxirgi reja shu qurilmada saqlanadi."
+    "savedNote": "Oxirgi reja shu qurilmada saqlanadi.",
+    "ready": "Reja tayyor"
   },
   "map": {
     "title": "Xarita",
@@ -175,6 +178,8 @@
     "plan": "Rejani tuzib bo'lmadi. Internetni tekshirib, qayta urinib ko'ring.",
     "list": "Tavsiyalarni yuklab bo'lmadi. Qayta urinib ko'ring.",
     "audio": "Audio gid matnini yuklab bo'lmadi. Qayta urinib ko'ring.",
-    "translate": "Tarjima qilib bo'lmadi. Qayta urinib ko'ring."
+    "translate": "Tarjima qilib bo'lmadi. Qayta urinib ko'ring.",
+    "page": "Nimadir noto'g'ri ketdi. Sahifani qayta yuklab ko'ring.",
+    "notFound": "Bunday sahifa topilmadi."
   }
 }

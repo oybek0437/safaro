@@ -131,7 +131,15 @@ function GuideBody({ source, initialLang, onClose }: { source: AudioSource; init
               <div className="mt-2 flex flex-wrap gap-2">
                 <span className="w-full text-muted">{t("audio.tryOther")}</span>
                 {alternatives.map((l) => (
-                  <Button key={l} size="sm" variant="secondary" onClick={() => setLang(l)}>
+                  <Button
+                    key={l}
+                    size="sm"
+                    variant="secondary"
+                    onClick={() => {
+                      speaker.stop();
+                      setLang(l);
+                    }}
+                  >
                     {LANGUAGE_NAMES[l]}
                   </Button>
                 ))}
