@@ -3,7 +3,7 @@ import type { City } from "../types";
 export const shahrisabz: City = {
   id: "shahrisabz",
   name: {
-    uz: "Shahrisabz",
+    uz: "Şahrisabz",
     en: "Shahrisabz",
     ru: "Шахрисабз",
     ko: "샤흐리사브즈",
@@ -32,7 +32,7 @@ export const shahrisabz: City = {
       de: "in der Nähe des Amir-Timur-Denkmals",
     },
     {
-      uz: "Chorsu gumbazi yaqinidagi",
+      uz: "Çorsu gumbazi yaqinidagi",
       en: "near the Chorsu dome",
       ru: "рядом с куполом Чорсу",
       ko: "초르수 돔 근처",
@@ -40,7 +40,7 @@ export const shahrisabz: City = {
       de: "in der Nähe der Chorsu-Kuppel",
     },
     {
-      uz: "Ko'k gumbaz masjidi yaqinidagi",
+      uz: "Kök gumbaz masjidi yaqinidagi",
       en: "near the Kok Gumbaz Mosque",
       ru: "рядом с мечетью Кок-Гумбаз",
       ko: "콕굼바즈 모스크 근처",
@@ -68,7 +68,7 @@ export const shahrisabz: City = {
         de: "Ruinen des Ak-Saray-Palastes",
       },
       description: {
-        uz: "Amir Temurning yozgi saroyidan qolgan ulkan peshtoq — Shahrisabzning asosiy ramzi.",
+        uz: "Amir Temurning yozgi saroyidan qolgan ulkan peştoq — Şahrisabzning asosiy ramzi.",
         en: "The colossal surviving portal of Amir Timur's summer palace, the symbol of Shahrisabz.",
         ru: "Гигантский уцелевший портал летнего дворца Амира Тимура — символ Шахрисабза.",
         ko: "아미르 티무르 여름 궁전에 남은 거대한 정문으로, 샤흐리사브즈의 상징입니다.",
@@ -80,7 +80,7 @@ export const shahrisabz: City = {
       price: { foreign: 0, local: 0 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Siz Oqsaroy, ya'ni \"Oq saroy\" qoldiqlari oldida turibsiz. Amir Temur o'z ona shahrida bu saroyni 1380-yilda qurdira boshlagan va qurilish yigirma yildan ortiq davom etgan. 1404-yilda bu yerga kelgan ispan elchisi Klavixo saroyning hashamatidan hayratga tushganini yozib qoldirgan. Bugun ulkan peshtoqning ikki ustuni saqlanib qolgan, ammo ularning o'zi ham saroy ko'lamini tasavvur qilishga yetadi. Ko'k, oq va oltinrang koshinlardagi naqshlar va yozuvlarga diqqat qiling. Maslahat: ertalab yoki kechga yaqin keling — quyosh nurida koshinlar ayniqsa yorqin ko'rinadi.",
+        uz: "Siz Oqsaroy, ya'ni \"Oq saroy\" qoldiqlari oldida turibsiz. Amir Temur öz ona şahrida bu saroyni 1380-yilda qurdira boşlagan va quriliş yigirma yildan ortiq davom etgan. 1404-yilda bu yerga kelgan ispan elçisi Klavixo saroyning haşamatidan hayratga tuşganini yozib qoldirgan. Bugun ulkan peştoqning ikki ustuni saqlanib qolgan, ammo ularning özi ham saroy kölamini tasavvur qilişga yetadi. Kök, oq va oltinrang koşinlardagi naqşlar va yozuvlarga diqqat qiling. Maslahat: ertalab yoki keçga yaqin keling — quyoş nurida koşinlar ayniqsa yorqin körinadi.",
         en: "You are standing before the remains of Ak-Saray, the \"White Palace\". Amir Timur began building it in his home town in 1380, and work continued for more than twenty years. The Spanish envoy Clavijo, who visited in 1404, wrote about its splendour. Today only the two towering pylons of the main portal survive, yet they are enough to suggest the palace's enormous scale. Look closely at the blue, white and gold tilework. Tip: come in the early morning or late afternoon, when sunlight makes the tiles glow.",
         ru: "Перед вами руины Ак-Сарая — «Белого дворца». Амир Тимур начал строить его в родном городе в 1380 году, и работы продолжались более двадцати лет. Испанский посол Клавихо, побывавший здесь в 1404 году, с восхищением описывал его великолепие. Сегодня сохранились лишь два огромных пилона главного портала, но и они дают представление о грандиозном размахе дворца. Присмотритесь к сине-бело-золотой мозаике с геометрическими узорами и каллиграфией. Совет: приходите рано утром или ближе к вечеру, когда солнечный свет заставляет изразцы сиять особенно ярко.",
         ko: "이곳은 '하얀 궁전'이라는 뜻의 악사라이 유적입니다. 아미르 티무르는 1380년 고향인 이곳에 궁전을 짓기 시작했고, 공사는 20년 넘게 이어졌습니다. 1404년 이곳을 방문한 스페인 사절 클라비호는 궁전의 화려함에 감탄한 기록을 남겼습니다. 오늘날에는 정문의 거대한 두 기둥만 남아 있지만, 그것만으로도 궁전의 엄청난 규모를 짐작할 수 있습니다. 파랑, 하양, 금색 타일을 눈여겨보세요. 팁: 이른 아침이나 늦은 오후에 오시면 햇빛에 타일이 더욱 빛납니다.",
@@ -99,7 +99,7 @@ export const shahrisabz: City = {
         de: "Amir-Timur-Denkmal",
       },
       description: {
-        uz: "Oqsaroy oldidagi bog'da turgan, o'z ona shahriga qaragan Amir Temurning salobatli haykali.",
+        uz: "Oqsaroy oldidagi boğda turgan, öz ona şahriga qaragan Amir Temurning salobatli haykali.",
         en: "A grand statue of Amir Timur standing in the park before Ak-Saray, in his home town.",
         ru: "Величественная статуя Амира Тимура в парке перед Ак-Сараем, в его родном городе.",
         ko: "악사라이 앞 공원에 서 있는 아미르 티무르의 웅장한 동상입니다.",
@@ -111,7 +111,7 @@ export const shahrisabz: City = {
       price: { foreign: 0, local: 0 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Bu — Amir Temur haykali. Sohibqiron 1336-yilda qadimda Kesh deb atalgan Shahrisabz yaqinidagi Xo'ja Ilg'or qishlog'ida tug'ilgan. U keyinchalik Movarounnahrdan Kichik Osiyogacha cho'zilgan ulkan saltanatga asos solgan. Haykal 1996-yilda, Temur tavalludining 660 yilligi munosabati bilan o'rnatilgan va Oqsaroy xarobalari tomon yo'nalgan keng xiyobon bo'ylab joylashgan. Hukmdorning sokin, ammo qat'iyatli qiyofasiga va uning to'nidagi tafsilotlarga e'tibor bering. Maslahat: haykal va orqadagi Oqsaroy peshtoqini bir kadrga sig'dirish uchun xiyobonning janubiy chetidan suratga oling.",
+        uz: "Bu — Amir Temur haykali. Sohibqiron 1336-yilda qadimda Keş deb atalgan Şahrisabz yaqinidagi Xöja Ilğor qişloğida tuğilgan. U keyinçalik Movarounnahrdan Kiçik Osiyogaça çözilgan ulkan saltanatga asos solgan. Haykal 1996-yilda, Temur tavalludining 660 yilligi munosabati bilan örnatilgan va Oqsaroy xarobalari tomon yönalgan keng xiyobon böylab joylaşgan. Hukmdorning sokin, ammo qat'iyatli qiyofasiga va uning tönidagi tafsilotlarga e'tibor bering. Maslahat: haykal va orqadagi Oqsaroy peştoqini bir kadrga siğdiriş uçun xiyobonning janubiy çetidan suratga oling.",
         en: "This is the monument to Amir Timur. He was born in 1336 in a village near Kesh, the old name of Shahrisabz, and went on to build an empire stretching from Central Asia to Anatolia. The statue was unveiled in 1996 for the 660th anniversary of his birth and stands in a long park leading to the Ak-Saray ruins. Notice the calm yet commanding pose and the details of his robe. Tip: photograph it from the southern end of the park to frame Timur together with the palace portal.",
         ru: "Перед вами памятник Амиру Тимуру, известному на Западе как Тамерлан. Он родился в 1336 году в селении близ Кеша — так раньше назывался Шахрисабз — и создал державу, простиравшуюся от Средней Азии до Анатолии. Памятник открыли в 1996 году к 660-летию со дня его рождения; он стоит в длинном парке, ведущем к руинам Ак-Сарая. Обратите внимание на спокойную, но властную позу и детали халата. Совет: фотографируйте с южного края парка, чтобы Тимур и портал дворца попали в один кадр.",
         ko: "이곳은 서양에서 타메를란으로 알려진 아미르 티무르의 동상입니다. 그는 1336년 샤흐리사브즈의 옛 이름인 케시 근처의 마을에서 태어나, 중앙아시아에서 아나톨리아에 이르는 대제국을 세웠습니다. 동상은 탄생 660주년을 기념해 1996년에 세워졌으며, 악사라이 유적으로 이어지는 긴 공원 안에 서 있습니다. 차분하면서도 위엄 있는 자세와 옷자락의 세부 표현을 살펴보세요. 팁: 공원 남쪽 끝에서 촬영하면 티무르와 궁전 정문을 한 장에 담을 수 있습니다.",
@@ -122,7 +122,7 @@ export const shahrisabz: City = {
     {
       id: "shahrisabz-dorut-tilovat",
       name: {
-        uz: "Dorut-Tilovat majmuasi (Ko'k gumbaz masjidi)",
+        uz: "Dorut-Tilovat majmuasi (Kök gumbaz masjidi)",
         en: "Dorut Tilovat Complex (Kok Gumbaz Mosque)",
         ru: "Комплекс Дорут-Тиловат (мечеть Кок-Гумбаз)",
         ko: "도루트 틸로바트 단지 (콕굼바즈 모스크)",
@@ -130,7 +130,7 @@ export const shahrisabz: City = {
         de: "Dorut-Tilovat-Komplex (Kok-Gumbaz-Moschee)",
       },
       description: {
-        uz: "Ulug'bek qurdirgan moviy gumbazli masjid va Temur avlodlari bilan bog'liq maqbaralar majmuasi.",
+        uz: "Uluğbek qurdirgan moviy gumbazli masjid va Temur avlodlari bilan boğliq maqbaralar majmuasi.",
         en: "A complex with Ulugh Beg's great blue-domed mosque and mausoleums linked to Timur's family.",
         ru: "Комплекс с большой мечетью Улугбека под голубым куполом и мавзолеями, связанными с семьёй Тимура.",
         ko: "울루그베그가 세운 푸른 돔 모스크와 티무르 가문과 관련된 영묘들이 있는 단지입니다.",
@@ -142,7 +142,7 @@ export const shahrisabz: City = {
       price: { foreign: 2, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Dorut-Tilovat — \"Tafakkur uyi\" degan ma'noni anglatadi. Majmuaning markazida Ko'k gumbaz masjidi turadi: uni Mirzo Ulug'bek 1435-yilda otasi Shohruh xotirasiga bag'ishlab qurdirgan. Ro'parasida Temurning ma'naviy ustozi Shamsiddin Kulol maqbarasi joylashgan, aytishlaricha, Temurning otasi Tarag'ay ham shu yerda dafn etilgan. Masjidning ulkan moviy gumbaziga, peshtoqidagi naqshinkor yozuvlarga va ichkaridagi bezaklarga e'tibor bering. Bu bugun ham faol ibodat joyi. Maslahat: kirishda yelka va tizzalarni yopadigan kiyim kiying, ayollar ro'mol olib olishsa yaxshi bo'ladi.",
+        uz: "Dorut-Tilovat — \"Tafakkur uyi\" degan ma'noni anglatadi. Majmuaning markazida Kök gumbaz masjidi turadi: uni Mirzo Uluğbek 1435-yilda otasi Şohruh xotirasiga bağişlab qurdirgan. Röparasida Temurning ma'naviy ustozi Şamsiddin Kulol maqbarasi joylaşgan, aytişlariça, Temurning otasi Tarağay ham şu yerda dafn etilgan. Masjidning ulkan moviy gumbaziga, peştoqidagi naqşinkor yozuvlarga va içkaridagi bezaklarga e'tibor bering. Bu bugun ham faol ibodat joyi. Maslahat: kirişda yelka va tizzalarni yopadigan kiyim kiying, ayollar römol olib olişsa yaxşi böladi.",
         en: "Dorut Tilovat means \"House of Contemplation\". Its centrepiece is the Kok Gumbaz, or Blue Dome, Mosque, built by Ulugh Beg in 1435 in memory of his father Shahrukh. Opposite stands the mausoleum of Shamsiddin Kulol, Timur's spiritual teacher, where Timur's father Taraghay is also said to be buried. Notice the mosque's huge turquoise dome, the calligraphy on its portal and the painted decoration inside. This is still an active place of worship. Tip: wear clothing that covers shoulders and knees, and women may want to bring a headscarf.",
         ru: "Дорут-Тиловат означает «Дом созерцания». Центр ансамбля — мечеть Кок-Гумбаз, «Голубой купол», которую Улугбек построил в 1435 году в память о своём отце Шахрухе. Напротив стоит мавзолей Шамсиддина Кулола, духовного наставника Тимура; по преданию, здесь похоронен и отец Тимура Тарагай. Обратите внимание на огромный бирюзовый купол, каллиграфию на портале и роспись внутри. Мечеть по-прежнему действующая, здесь проходят ежедневные молитвы. Совет: выбирайте одежду, закрывающую плечи и колени, а женщинам стоит взять с собой платок.",
         ko: "도루트 틸로바트는 '명상의 집'이라는 뜻입니다. 중심에는 '푸른 돔'이라는 뜻의 콕굼바즈 모스크가 있는데, 울루그베그가 1435년 아버지 샤루흐를 기리며 세웠습니다. 맞은편에는 티무르의 영적 스승 샴시딘 쿨랄의 영묘가 있으며, 티무르의 아버지 타라가이도 이곳에 묻혔다고 전해집니다. 거대한 청록색 돔과 정문의 서예, 내부 장식을 눈여겨보세요. 지금도 예배가 이루어지는 곳입니다. 팁: 어깨와 무릎을 가리는 옷을 입고, 여성은 스카프를 준비하면 좋습니다.",
@@ -161,7 +161,7 @@ export const shahrisabz: City = {
         de: "Dorus-Saodat-Komplex",
       },
       description: {
-        uz: "Jahongir maqbarasi va Temur o'zi uchun tayyorlatgan yerosti dahma joylashgan sulola qabristoni.",
+        uz: "Jahongir maqbarasi va Temur özi uçun tayyorlatgan yerosti dahma joylaşgan sulola qabristoni.",
         en: "Timur's dynastic burial ground with Jahongir's mausoleum and the crypt Timur prepared for himself.",
         ru: "Родовая усыпальница Тимура с мавзолеем Джахангира и склепом, приготовленным Тимуром для себя.",
         ko: "자한기르 영묘와 티무르가 자신을 위해 마련한 지하 묘실이 있는 왕가의 묘역입니다.",
@@ -173,7 +173,7 @@ export const shahrisabz: City = {
       price: { foreign: 2, local: 0.5 },
       interests: ["history"],
       audio: {
-        uz: "Dorus-Saodat — \"Hokimiyat va qudrat maskani\" — Amir Temur o'z sulolasi uchun bunyod etgan qabriston. Bu yerdagi asosiy bino Temurning to'ng'ich o'g'li Jahongir maqbarasidir: shahzoda 1376-yilda yigirma ikki yoshida vafot etgan. Yaqinida 1943-yilda tasodifan topilgan yerosti dahma bor — Temur uni o'zi uchun tayyorlatgan, biroq 1405-yilda vafot etgach, Samarqanddagi Go'ri Amir maqbarasiga dafn qilingan. Dahmadagi yaxlit toshdan ishlangan sag'ana va Jahongir maqbarasining konussimon gumbaziga e'tibor bering. Maslahat: dahmaga tor zinapoyadan tushiladi, shuning uchun qulay poyabzal kiying.",
+        uz: "Dorus-Saodat — \"Hokimiyat va qudrat maskani\" — Amir Temur öz sulolasi uçun bunyod etgan qabriston. Bu yerdagi asosiy bino Temurning tönğiç öğli Jahongir maqbarasidir: şahzoda 1376-yilda yigirma ikki yoşida vafot etgan. Yaqinida 1943-yilda tasodifan topilgan yerosti dahma bor — Temur uni özi uçun tayyorlatgan, biroq 1405-yilda vafot etgaç, Samarqanddagi Göri Amir maqbarasiga dafn qilingan. Dahmadagi yaxlit toşdan işlangan sağana va Jahongir maqbarasining konussimon gumbaziga e'tibor bering. Maslahat: dahmaga tor zinapoyadan tuşiladi, şuning uçun qulay poyabzal kiying.",
         en: "Dorus Saodat, the \"Seat of Power and Might\", was Amir Timur's dynastic burial ground. Its main surviving building is the mausoleum of Jahongir, Timur's eldest son, who died in 1376 aged twenty-two. Nearby lies an underground crypt discovered by chance in 1943. Timur prepared it for himself, but after his death in 1405 he was buried in the Gur-e-Amir in Samarkand instead. Notice the single stone sarcophagus in the crypt and the conical dome of Jahongir's mausoleum. Tip: the crypt is reached by narrow steps, so wear comfortable shoes.",
         ru: "Дорус-Саодат — «Обитель власти и могущества» — родовая усыпальница Амира Тимура. Главное уцелевшее здание — мавзолей Джахангира, старшего сына Тимура, умершего в 1376 году в возрасте двадцати двух лет. Рядом находится подземный склеп, случайно обнаруженный в 1943 году. Тимур готовил его для себя, однако после смерти в 1405 году был похоронен в мавзолее Гур-Эмир в Самарканде. Обратите внимание на каменный саркофаг в склепе и конический купол мавзолея Джахангира. Совет: в склеп ведут узкие ступени, поэтому наденьте удобную обувь.",
         ko: "'권력과 힘의 자리'라는 뜻의 도루스 사오다트는 아미르 티무르 왕가의 묘역입니다. 남아 있는 주요 건물은 1376년 스물두 살에 세상을 떠난 티무르의 장남 자한기르의 영묘입니다. 근처에는 1943년 우연히 발견된 지하 묘실이 있습니다. 티무르가 자신을 위해 마련했지만, 1405년 사망한 뒤 그는 사마르칸트의 구르에미르에 안장되었습니다. 묘실 안의 돌로 된 석관과 자한기르 영묘의 원뿔형 돔을 눈여겨보세요. 팁: 묘실로 내려가는 계단이 좁으니 편한 신발을 신으세요.",
@@ -184,7 +184,7 @@ export const shahrisabz: City = {
     {
       id: "shahrisabz-chorsu",
       name: {
-        uz: "Chorsu savdo gumbazi",
+        uz: "Çorsu savdo gumbazi",
         en: "Chorsu Trading Dome",
         ru: "Торговый купол Чорсу",
         ko: "초르수 무역 돔",
@@ -192,7 +192,7 @@ export const shahrisabz: City = {
         de: "Handelskuppel Chorsu",
       },
       description: {
-        uz: "Ikki qadimiy ko'cha kesishgan joyda qurilgan, hunarmandlar mahsulotlari sotiladigan gumbazli bozor.",
+        uz: "Ikki qadimiy köça kesişgan joyda qurilgan, hunarmandlar mahsulotlari sotiladigan gumbazli bozor.",
         en: "A domed market at an old crossroads, now selling local crafts and textiles.",
         ru: "Купольный рынок на старинном перекрёстке, где сегодня продают ремёсла и ткани.",
         ko: "옛 교차로에 세워진 돔 시장으로, 지금은 수공예품과 직물을 판매합니다.",
@@ -204,7 +204,7 @@ export const shahrisabz: City = {
       price: { foreign: 0, local: 0 },
       interests: ["culture", "food"],
       audio: {
-        uz: "Chorsu — fors tilida \"to'rt yo'l\" degani. Bu gumbazli bino qadimda shaharning ikki asosiy savdo yo'li kesishgan joyda qurilgan. O'rta asrlarda bu yerda savdogarlar mol almashgan, karvonlar to'xtagan. Bino sakkiz qirrali bo'lib, markaziy katta gumbaz atrofida kichikroq gumbazlar va to'rt tomonga ochiladigan kirish joylari bor. Bugun ichkarida hunarmandlar do'konlari: so'zana, do'ppi va mahalliy kashtachilik namunalarini ko'rasiz. Shahrisabz kashtasi butun O'zbekistonda mashhur. Maslahat: sotuvchilar bilan savdolashishdan tortinmang, bu mahalliy an'ananing bir qismi.",
+        uz: "Çorsu — fors tilida \"tört yöl\" degani. Bu gumbazli bino qadimda şaharning ikki asosiy savdo yöli kesişgan joyda qurilgan. Örta asrlarda bu yerda savdogarlar mol almaşgan, karvonlar töxtagan. Bino sakkiz qirrali bölib, markaziy katta gumbaz atrofida kiçikroq gumbazlar va tört tomonga oçiladigan kiriş joylari bor. Bugun içkarida hunarmandlar dökonlari: sözana, döppi va mahalliy kaştaçilik namunalarini körasiz. Şahrisabz kaştasi butun Özbekistonda maşhur. Maslahat: sotuvçilar bilan savdolaşişdan tortinmang, bu mahalliy an'ananing bir qismi.",
         en: "Chorsu means \"four roads\" in Persian. This domed building stands where the town's two main trade routes once crossed, and for centuries merchants gathered here to buy and sell. The structure is octagonal, with a large central dome surrounded by smaller domes and four entrances facing each direction. Inside today you'll find craft stalls selling suzani embroidery, skullcaps and other local textiles; Shahrisabz embroidery is famous across Uzbekistan. Notice how the domes keep the interior cool in summer. Tip: polite bargaining is expected and part of the fun.",
         ru: "Чорсу в переводе с персидского означает «четыре дороги». Это купольное здание стоит там, где когда-то пересекались два главных торговых пути города, и веками здесь собирались купцы. Постройка восьмигранная: большой центральный купол окружён куполами поменьше, а четыре входа обращены на все стороны света. Сегодня внутри работают лавки ремесленников с сюзане, тюбетейками и другими местными тканями — шахрисабзская вышивка славится по всему Узбекистану. Обратите внимание, как купола сохраняют прохладу летом. Совет: вежливо торгуйтесь — это здесь принято.",
         ko: "초르수는 페르시아어로 '네 갈래 길'이라는 뜻입니다. 이 돔 건물은 도시의 두 주요 교역로가 만나던 곳에 세워졌고, 수백 년 동안 상인들이 이곳에 모여 물건을 사고팔았습니다. 건물은 팔각형으로, 큰 중앙 돔을 작은 돔들이 둘러싸고 네 방향으로 입구가 나 있습니다. 지금은 수자니 자수, 전통 모자 등 지역 직물을 파는 공방 가게가 들어서 있으며, 샤흐리사브즈 자수는 우즈베키스탄 전역에서 유명합니다. 팁: 정중한 흥정은 이곳의 자연스러운 문화입니다.",
@@ -223,7 +223,7 @@ export const shahrisabz: City = {
         de: "Kunduzi-Hamam",
       },
       description: {
-        uz: "Chorsu yonidagi, gumbazli xonalari bilan qadimiy hammom an'anasini ko'rsatuvchi o'rta asr hammomi.",
+        uz: "Çorsu yonidagi, gumbazli xonalari bilan qadimiy hammom an'anasini körsatuvçi örta asr hammomi.",
         en: "A medieval bathhouse beside Chorsu whose domed rooms reveal the old hammam tradition.",
         ru: "Средневековая баня рядом с Чорсу, чьи купольные залы раскрывают старинную традицию хаммама.",
         ko: "초르수 옆에 있는 중세 목욕탕으로, 돔 지붕 방들에서 옛 함맘 전통을 엿볼 수 있습니다.",
@@ -235,7 +235,7 @@ export const shahrisabz: City = {
       price: { foreign: 1, local: 0.3 },
       interests: ["culture", "history"],
       audio: {
-        uz: "Kunduzi hammomi Chorsu savdo gumbazi yonida joylashgan. U Temuriylar davriga oid deb hisoblanadi va uzoq yillar davomida shahar aholisiga xizmat qilgan. O'rta Osiyo shaharlarida hammom nafaqat yuvinish, balki dam olish va suhbatlashish joyi ham bo'lgan. Bino yarim yerto'la shaklida qurilgan: bu issiqlikni saqlashga yordam bergan. Gumbazlardagi kichik yorug'lik tuynuklariga va pol ostidan o'tgan issiqlik yo'llariga e'tibor bering — bu o'z davrining ajoyib muhandislik yechimi. Maslahat: Chorsuni ziyorat qilganda bu yerga ham kirib o'ting, ikkalasi bir-biridan bir necha qadam narida.",
+        uz: "Kunduzi hammomi Çorsu savdo gumbazi yonida joylaşgan. U Temuriylar davriga oid deb hisoblanadi va uzoq yillar davomida şahar aholisiga xizmat qilgan. Örta Osiyo şaharlarida hammom nafaqat yuviniş, balki dam oliş va suhbatlaşiş joyi ham bölgan. Bino yarim yertöla şaklida qurilgan: bu issiqlikni saqlaşga yordam bergan. Gumbazlardagi kiçik yoruğlik tuynuklariga va pol ostidan ötgan issiqlik yöllariga e'tibor bering — bu öz davrining ajoyib muhandislik yeçimi. Maslahat: Çorsuni ziyorat qilganda bu yerga ham kirib öting, ikkalasi bir-biridan bir neça qadam narida.",
         en: "Kunduzi Hammam stands beside the Chorsu trading dome. It is believed to date from the Timurid era and served the townspeople for generations. In Central Asian cities the hammam was not only for washing but also a place to relax and socialise. The building is set partly below ground level, which helped it hold heat. Look up at the small light openings in the domes, and notice the channels that carried heat beneath the floors. Tip: combine it with your visit to Chorsu, just a few steps away.",
         ru: "Баня Кундузи стоит прямо рядом с торговым куполом Чорсу. Считается, что она относится к тимуридской эпохе и много поколений служила горожанам. В городах Средней Азии баня была не только местом для мытья, но и для отдыха и общения. Здание частично заглублено в землю — это помогало сохранять тепло. Посмотрите на небольшие световые отверстия в куполах и обратите внимание на каналы, по которым тепло шло под полом, — изобретательная инженерия для своего времени. Совет: загляните сюда во время прогулки к Чорсу — до него всего несколько шагов.",
         ko: "쿤두지 함맘은 초르수 무역 돔 바로 옆에 있습니다. 티무르 왕조 시대에 지어진 것으로 여겨지며, 여러 세대에 걸쳐 주민들이 이용했습니다. 중앙아시아 도시에서 함맘은 씻는 곳일 뿐 아니라 쉬고 담소를 나누는 장소였습니다. 건물은 일부가 땅속에 묻혀 있어 열을 보존하는 데 도움이 되었습니다. 돔에 뚫린 작은 채광창과 바닥 아래로 열을 보내던 통로를 살펴보세요. 당시로서는 뛰어난 기술이었습니다. 팁: 몇 걸음 거리인 초르수와 함께 둘러보세요.",

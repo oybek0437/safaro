@@ -20,7 +20,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Einfaches Zwei-Sterne-Hotel {area}",
     },
     description: {
-      uz: "Konditsionerli toza xonalar, Wi-Fi va oddiy nonushta — qulay va hamyonbop.",
+      uz: "Konditsionerli toza xonalar, Wi-Fi va oddiy nonuşta — qulay va hamyonbop.",
       en: "Clean air-conditioned rooms, Wi-Fi and a basic breakfast — comfortable and affordable.",
       ru: "Чистые номера с кондиционером, Wi-Fi и простой завтрак — удобно и недорого.",
       ko: "에어컨과 와이파이를 갖춘 깔끔한 객실에 간단한 조식까지, 편하고 저렴해요.",
@@ -43,7 +43,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Gut angebundenes Budgethotel {area}",
     },
     description: {
-      uz: "Avtobus va taksi bekatlari yonida: oddiy xonalar, kecha-kunduz qabulxona va bepul Wi-Fi.",
+      uz: "Avtobus va taksi bekatlari yonida: oddiy xonalar, keça-kunduz qabulxona va bepul Wi-Fi.",
       en: "Steps from bus and taxi stops, with simple rooms, a 24-hour front desk and free Wi-Fi.",
       ru: "Рядом с остановками автобусов и такси: простые номера, круглосуточная стойка и бесплатный Wi-Fi.",
       ko: "버스·택시 정류장 바로 옆, 소박한 객실과 24시간 프런트, 무료 와이파이.",
@@ -66,7 +66,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Hostel-Hotel mit Privatzimmern {area}",
     },
     description: {
-      uz: "Alohida xonalar, umumiy oshxona va shinam lounge; ekskursiya va poyezd chiptalarini bron qilishga yordam berishadi.",
+      uz: "Alohida xonalar, umumiy oşxona va şinam lounge; ekskursiya va poyezd çiptalarini bron qilişga yordam berişadi.",
       en: "Private rooms, a shared kitchen and a sociable lounge, plus help booking tours and trains.",
       ru: "Отдельные номера, общая кухня и уютный лаунж; помогут забронировать экскурсии и поезда.",
       ko: "개인실과 공용 주방, 여행자 라운지를 갖췄고 투어·기차 예약도 도와줘요.",
@@ -81,7 +81,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
     type: "hotel",
     areaIndex: 3,
     name: {
-      uz: "{area} shinam mini-mehmonxona",
+      uz: "{area} şinam mini-mehmonxona",
       en: "Cosy mini-hotel {area}",
       ru: "Уютный мини-отель {area}",
       ko: "{area} 아늑한 미니 호텔",
@@ -89,7 +89,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Gemütliches Mini-Hotel {area}",
     },
     description: {
-      uz: "O'ntacha shinam xona, samimiy xodimlar, to'yimli nonushta va tinch tunlar.",
+      uz: "Öntaça şinam xona, samimiy xodimlar, töyimli nonuşta va tinç tunlar.",
       en: "About ten cosy rooms, friendly staff, a hearty breakfast and quiet nights.",
       ru: "Около десяти уютных номеров, приветливый персонал, сытный завтрак и тихие ночи.",
       ko: "객실 10개 남짓의 아늑한 호텔로, 친절한 직원과 든든한 조식, 조용한 밤이 기다려요.",
@@ -104,7 +104,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
     type: "hotel",
     areaIndex: 4,
     name: {
-      uz: "{area} yangilangan uch yulduzli mehmonxona",
+      uz: "{area} yangilangan uç yulduzli mehmonxona",
       en: "Renovated three-star hotel {area}",
       ru: "Обновлённая трёхзвёздочная гостиница {area}",
       ko: "{area} 리모델링한 3성급 호텔",
@@ -112,7 +112,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Renoviertes Drei-Sterne-Hotel {area}",
     },
     description: {
-      uz: "Yangilangan xonalar, restoran, lift va shved stoli nonushtasi — maqbul narxda.",
+      uz: "Yangilangan xonalar, restoran, lift va şved stoli nonuştasi — maqbul narxda.",
       en: "Modernised rooms, an on-site restaurant, a lift and buffet breakfast at a fair price.",
       ru: "Современные номера, ресторан, лифт и завтрак «шведский стол» по разумной цене.",
       ko: "새로 단장한 객실과 레스토랑, 엘리베이터, 뷔페 조식을 합리적인 가격에.",
@@ -137,7 +137,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Familiengästehaus mit Innenhof {area}",
     },
     description: {
-      uz: "Gulli hovli, so'rida uy nonushtasi va mezbonlarning samimiy mehmondo'stligi.",
+      uz: "Gulli hovli, sörida uy nonuştasi va mezbonlarning samimiy mehmondöstligi.",
       en: "A leafy courtyard, home-cooked breakfast on a topchan and warm hospitality from the hosts.",
       ru: "Зелёный дворик, домашний завтрак на топчане и тёплое гостеприимство хозяев.",
       ko: "꽃이 핀 안뜰, 평상에서 먹는 집밥 조식, 주인 가족의 따뜻한 환대.",
@@ -160,7 +160,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Homestay bei einer Gastfamilie {area}",
     },
     description: {
-      uz: "Oddiy xona, uy taomlari va mahalladagi kundalik hayotni yaqindan ko'rish imkoni.",
+      uz: "Oddiy xona, uy taomlari va mahalladagi kundalik hayotni yaqindan köriş imkoni.",
       en: "A simple room, home-cooked meals and a close-up look at everyday neighbourhood life.",
       ru: "Простая комната, домашняя еда и повседневная жизнь махалли изнутри.",
       ko: "소박한 방과 집밥, 마할라 이웃들의 일상을 가까이서 경험해요.",
@@ -183,7 +183,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Gästehaus mit Dachterrasse {area}",
     },
     description: {
-      uz: "Tomdagi ayvonda shahar manzarasi bilan nonushta, shinam xonalar va bepul Wi-Fi.",
+      uz: "Tomdagi ayvonda şahar manzarasi bilan nonuşta, şinam xonalar va bepul Wi-Fi.",
       en: "Breakfast with city views on the roof terrace, cosy rooms and free Wi-Fi.",
       ru: "Завтрак с видом на город на крыше, уютные номера и бесплатный Wi-Fi.",
       ko: "옥상 테라스에서 도시 전망과 함께하는 조식, 아늑한 객실, 무료 와이파이.",
@@ -206,7 +206,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Gästehaus in einem traditionellen Haus {area}",
     },
     description: {
-      uz: "O'ymakor yog'och ustunlar, naqshinkor shiftlar va kechki choy uchun ayvon.",
+      uz: "Öymakor yoğoç ustunlar, naqşinkor şiftlar va keçki çoy uçun ayvon.",
       en: "Carved wooden pillars, painted ceilings and an iwan veranda for evening tea.",
       ru: "Резные деревянные колонны, расписные потолки и айван для вечернего чаепития.",
       ko: "조각된 나무 기둥과 채색 천장, 저녁 차를 즐기는 아이반 테라스가 있어요.",
@@ -229,7 +229,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Günstiges Gästehaus {area}",
     },
     description: {
-      uz: "Oddiy xonalar, kir yuvish xizmati, velosiped ijarasi; mezbonlar taksi va ekskursiyalarni tashkil qiladi.",
+      uz: "Oddiy xonalar, kir yuviş xizmati, velosiped ijarasi; mezbonlar taksi va ekskursiyalarni taşkil qiladi.",
       en: "Simple rooms, laundry service, bike rental and hosts who help arrange taxis and tours.",
       ru: "Простые номера, прачечная, прокат велосипедов; хозяева помогут с такси и экскурсиями.",
       ko: "소박한 객실, 세탁 서비스, 자전거 대여, 택시·투어 예약을 도와주는 호스트.",
@@ -246,7 +246,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
     type: "hotel",
     areaIndex: 0,
     name: {
-      uz: "{area} hovuz va spali besh yulduzli mehmonxona",
+      uz: "{area} hovuz va spali beş yulduzli mehmonxona",
       en: "Five-star hotel with pool and spa {area}",
       ru: "Пятизвёздочный отель с бассейном и спа {area}",
       ko: "{area} 수영장과 스파를 갖춘 5성급 호텔",
@@ -254,7 +254,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Fünf-Sterne-Hotel mit Pool und Spa {area}",
     },
     description: {
-      uz: "Ochiq hovuz, spa, fitnes-zal, keng xonalar va boy shved stoli nonushtasi.",
+      uz: "Oçiq hovuz, spa, fitnes-zal, keng xonalar va boy şved stoli nonuştasi.",
       en: "Outdoor pool, spa, fitness centre, spacious rooms and a lavish buffet breakfast.",
       ru: "Открытый бассейн, спа, фитнес-центр, просторные номера и богатый завтрак «шведский стол».",
       ko: "야외 수영장, 스파, 피트니스 센터, 넓은 객실과 풍성한 뷔페 조식.",
@@ -277,7 +277,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Boutique-Hotel in einem historischen Gebäude {area}",
     },
     description: {
-      uz: "Qadimiy g'isht devorlar va zamonaviy qulayliklar, hovlidagi restoran va e'tiborli xizmat.",
+      uz: "Qadimiy ğişt devorlar va zamonaviy qulayliklar, hovlidagi restoran va e'tiborli xizmat.",
       en: "Old brick walls meet modern comforts, with a courtyard restaurant and personal service.",
       ru: "Старинные кирпичные стены, современный комфорт, ресторан во дворе и внимательный сервис.",
       ko: "옛 벽돌 벽과 현대적 편의 시설, 안뜰 레스토랑과 세심한 서비스.",
@@ -292,7 +292,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
     type: "hotel",
     areaIndex: 2,
     name: {
-      uz: "{area} zamonaviy to'rt yulduzli mehmonxona",
+      uz: "{area} zamonaviy tört yulduzli mehmonxona",
       en: "Modern four-star hotel {area}",
       ru: "Современный четырёхзвёздочный отель {area}",
       ko: "{area} 모던 4성급 호텔",
@@ -300,7 +300,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Modernes Vier-Sterne-Hotel {area}",
     },
     description: {
-      uz: "Zamonaviy xonalar, tomdagi bar, restoran va so'rov bo'yicha aeroport transferi.",
+      uz: "Zamonaviy xonalar, tomdagi bar, restoran va sörov böyiça aeroport transferi.",
       en: "Contemporary rooms, a rooftop bar, a restaurant and airport transfer on request.",
       ru: "Современные номера, бар на крыше, ресторан и трансфер из аэропорта по запросу.",
       ko: "현대적인 객실, 루프톱 바, 레스토랑, 요청 시 공항 픽업.",
@@ -315,7 +315,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
     type: "hotel",
     areaIndex: 3,
     name: {
-      uz: "{area} bog'li hashamatli mehmonxona",
+      uz: "{area} boğli haşamatli mehmonxona",
       en: "Luxury hotel with gardens {area}",
       ru: "Роскошный отель с садом {area}",
       ko: "{area} 정원이 있는 럭셔리 호텔",
@@ -323,7 +323,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Luxushotel mit Garten {area}",
     },
     description: {
-      uz: "Obod bog', isitiladigan hovuz, hammom hamda milliy va Yevropa taomlari restorani.",
+      uz: "Obod boğ, isitiladigan hovuz, hammom hamda milliy va Yevropa taomlari restorani.",
       en: "Landscaped gardens, a heated pool, a hammam and fine Uzbek and European dining.",
       ru: "Ухоженный сад, бассейн с подогревом, хаммам и ресторан узбекской и европейской кухни.",
       ko: "잘 가꾼 정원, 온수 수영장, 함맘, 우즈베크·유럽 요리 레스토랑.",
@@ -346,7 +346,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Designhotel mit Panoramablick {area}",
     },
     description: {
-      uz: "Katta derazali zamonaviy xonalar, tom ayvoni va hunarmandchilikdan ilhomlangan interyer.",
+      uz: "Katta derazali zamonaviy xonalar, tom ayvoni va hunarmandçilikdan ilhomlangan interyer.",
       en: "Stylish rooms with large windows, a rooftop terrace and craft-inspired interiors.",
       ru: "Стильные номера с большими окнами, терраса на крыше и интерьер в мотивах ремёсел.",
       ko: "큰 창이 있는 세련된 객실, 루프톱 테라스, 전통 공예에서 영감 받은 인테리어.",
@@ -371,7 +371,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Boutique-Gästehaus mit antikem Dekor {area}",
     },
     description: {
-      uz: "Antiqa gilamlar, suzanalar va qadimiy buyumlar bilan bezatilgan xonalar, mo'l uy nonushtasi.",
+      uz: "Antiqa gilamlar, suzanalar va qadimiy buyumlar bilan bezatilgan xonalar, möl uy nonuştasi.",
       en: "Rooms dressed with antique carpets, suzani and heirlooms, plus a generous home-made breakfast.",
       ru: "Номера с антикварными коврами, сюзане и старинными вещами, щедрый домашний завтрак.",
       ko: "앤티크 카펫과 수자니, 오래된 가보로 꾸민 객실과 푸짐한 수제 조식.",
@@ -394,7 +394,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Restauriertes Kaufmannshaus {area}",
     },
     description: {
-      uz: "19-asr savdogar uyi: o'ymakor eshiklar, ganch bezaklar va sokin ichki hovli.",
+      uz: "19-asr savdogar uyi: öymakor eşiklar, ganç bezaklar va sokin içki hovli.",
       en: "A 19th-century merchant's home with carved doors, ganch plasterwork and a tranquil inner courtyard.",
       ru: "Купеческий дом XIX века: резные двери, ганчевая отделка и тихий внутренний дворик.",
       ko: "조각 문, 간치 회벽 장식, 고요한 안뜰을 간직한 19세기 상인의 집.",
@@ -409,7 +409,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
     type: "guesthouse",
     areaIndex: 2,
     name: {
-      uz: "{area} bog' va hovuzli mehmon uyi",
+      uz: "{area} boğ va hovuzli mehmon uyi",
       en: "Guesthouse with garden and pool {area}",
       ru: "Гостевой дом с садом и бассейном {area}",
       ko: "{area} 정원과 수영장이 있는 게스트하우스",
@@ -417,7 +417,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Gästehaus mit Garten und Pool {area}",
     },
     description: {
-      uz: "Mevali bog', kichik hovuz, keng xonalar va so'rovga ko'ra mezbonlar tayyorlagan kechki ovqat.",
+      uz: "Mevali boğ, kiçik hovuz, keng xonalar va sörovga köra mezbonlar tayyorlagan keçki ovqat.",
       en: "Fruit garden, a small pool, spacious rooms and dinner cooked by the hosts on request.",
       ru: "Фруктовый сад, небольшой бассейн, просторные номера и ужин от хозяев по запросу.",
       ko: "과일나무 정원, 작은 수영장, 넓은 객실, 요청 시 호스트가 차려 주는 저녁 식사.",
@@ -440,7 +440,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Gästehaus einer Handwerkerfamilie {area}",
     },
     description: {
-      uz: "Usta oilasi bilan yashang: kulolchilik yoki kashtachilik mahorat darslari va uy kechki ovqatlari.",
+      uz: "Usta oilasi bilan yaşang: kulolçilik yoki kaştaçilik mahorat darslari va uy keçki ovqatlari.",
       en: "Stay with a family of craftspeople: pottery or embroidery workshops and home-cooked dinners.",
       ru: "Живите у мастеров: мастер-классы по керамике или вышивке и домашние ужины.",
       ko: "도자기·자수 장인 가족과 함께 지내며 공방 체험과 집밥 저녁을 즐겨요.",
@@ -463,7 +463,7 @@ export const STAY_TEMPLATES: StayTemplate[] = [
       de: "Elegantes Gästehaus mit Brunnenhof {area}",
     },
     description: {
-      uz: "Favvorali hovli atrofidagi keng xonalar, kechki palov ziyofati va yulduzlar ostida choy.",
+      uz: "Favvorali hovli atrofidagi keng xonalar, keçki palov ziyofati va yulduzlar ostida çoy.",
       en: "Spacious suites around a fountain courtyard, evening plov dinners and tea under the stars.",
       ru: "Просторные номера вокруг двора с фонтаном, вечерний плов и чай под звёздами.",
       ko: "분수 안뜰을 둘러싼 넓은 객실, 저녁 플로프 만찬, 별빛 아래 차 한잔.",

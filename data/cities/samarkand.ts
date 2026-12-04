@@ -32,7 +32,7 @@ export const samarkand: City = {
       de: "in der Nähe des Siab-Basars",
     },
     {
-      uz: "Toshkent ko'chasidagi",
+      uz: "Toşkent köçasidagi",
       en: "on pedestrian Tashkent Street",
       ru: "на пешеходной Ташкентской улице",
       ko: "타슈켄트 보행자 거리",
@@ -40,7 +40,7 @@ export const samarkand: City = {
       de: "an der Taschkenter Straße",
     },
     {
-      uz: "Go'ri Amir yaqinidagi",
+      uz: "Göri Amir yaqinidagi",
       en: "near Gur-e-Amir",
       ru: "рядом с Гур-Эмиром",
       ko: "구르 아미르 근처",
@@ -48,7 +48,7 @@ export const samarkand: City = {
       de: "in der Nähe des Gur-Emir",
     },
     {
-      uz: "eski shahardagi",
+      uz: "eski şahardagi",
       en: "in the old town",
       ru: "в старом городе",
       ko: "구시가지",
@@ -68,7 +68,7 @@ export const samarkand: City = {
         de: "Registan",
       },
       description: {
-        uz: "Uchta ulug'vor madrasa bilan o'ralgan, Samarqandning ramziga aylangan bosh maydon.",
+        uz: "Uçta uluğvor madrasa bilan öralgan, Samarqandning ramziga aylangan boş maydon.",
         en: "Samarkand's iconic central square, framed by three magnificent tiled madrasas.",
         ru: "Знаменитая центральная площадь Самарканда, окружённая тремя великолепными медресе.",
         ko: "화려한 타일로 장식된 세 개의 마드라사가 둘러싼 사마르칸트의 상징적인 광장.",
@@ -80,7 +80,7 @@ export const samarkand: City = {
       price: { foreign: 6, local: 1 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Registon Samarqandning markaziy maydoni bo'lib, uni uchta ulug'vor madrasa o'rab turadi. Nomi forschada «qumli joy» degan ma'noni bildiradi. Chap tomonda Amir Temurning nabirasi, olim Mirzo Ulug'bek davrida, taxminan 1420-yilda qurilgan Ulug'bek madrasasi joylashgan. Uning qarshisida 1630-yillarda bitkazilgan Sherdor madrasasi turadi: peshtoqida odam yuzli quyosh ostida ohularni quvayotgan yo'lbarslar tasvirlangan. O'rtadagi Tillakori madrasasi ichida zarhal bezakli masjid bor. Naqshlar va husnixatga diqqat qiling. Maslahat: kun botishiga yaqin keling, o'shanda koshinlar ayniqsa chiroyli tovlanadi.",
+        uz: "Registon Samarqandning markaziy maydoni bölib, uni uçta uluğvor madrasa örab turadi. Nomi forsçada «qumli joy» degan ma'noni bildiradi. Çap tomonda Amir Temurning nabirasi, olim Mirzo Uluğbek davrida, taxminan 1420-yilda qurilgan Uluğbek madrasasi joylaşgan. Uning qarşisida 1630-yillarda bitkazilgan Şerdor madrasasi turadi: peştoqida odam yuzli quyoş ostida ohularni quvayotgan yölbarslar tasvirlangan. Örtadagi Tillakori madrasasi içida zarhal bezakli masjid bor. Naqşlar va husnixatga diqqat qiling. Maslahat: kun botişiga yaqin keling, öşanda koşinlar ayniqsa çiroyli tovlanadi.",
         en: "The Registan is Samarkand's grand central square, framed by three monumental madrasas. Its name comes from the Persian for 'sandy place'. On the left stands the Ulugh Beg Madrasa, completed around 1420 under Timur's astronomer grandson. Opposite rises the Sher-Dor Madrasa, finished in the 1630s, whose portal shows tigers chasing deer beneath suns with human faces. Between them, the Tilya-Kori Madrasa hides a mosque with a dazzling gilded interior. Look closely at the mosaics and calligraphy. Tip: come in the late afternoon, when the tiles glow warmly.",
         ru: "Регистан — главная площадь Самарканда, окружённая тремя величественными медресе. Название переводится с персидского как «песчаное место». Слева стоит медресе Улугбека, завершённое около 1420 года при внуке Тамерлана, знаменитом астрономе. Напротив возвышается медресе Шер-Дор, построенное в 1630-х годах: на его портале тигры преследуют ланей под солнцем с человеческим лицом. Между ними находится медресе Тилля-Кари с мечетью, сияющей позолотой внутри. Присмотритесь к мозаике и каллиграфии. Совет: приходите ближе к закату, когда изразцы особенно красиво светятся.",
         ko: "레기스탄은 세 개의 웅장한 마드라사로 둘러싸인 사마르칸트의 중앙 광장으로, 이름은 페르시아어로 '모래가 있는 곳'을 뜻합니다. 왼쪽의 울루그벡 마드라사는 천문학자 울루그벡 시대인 1420년경 완공되었습니다. 맞은편 셰르도르 마드라사는 1630년대에 지어졌으며, 정문에는 사람 얼굴을 한 태양 아래 사슴을 쫓는 호랑이가 그려져 있습니다. 가운데 틸랴코리 마드라사 안에는 금빛으로 빛나는 모스크가 있습니다. 팁: 타일이 따뜻하게 빛나는 늦은 오후에 방문하세요.",
@@ -91,7 +91,7 @@ export const samarkand: City = {
     {
       id: "samarkand-gur-e-amir",
       name: {
-        uz: "Go'ri Amir",
+        uz: "Göri Amir",
         en: "Gur-e-Amir",
         ru: "Гур-Эмир",
         ko: "구르 아미르",
@@ -111,7 +111,7 @@ export const samarkand: City = {
       price: { foreign: 4, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Go'ri Amir, ya'ni «Amir maqbarasi», Samarqandni poytaxtga aylantirgan sohibqiron Amir Temurning maqbarasidir. Majmua taxminan 1403-yilda Temurning suyukli nabirasi Muhammad Sulton uchun qurila boshlangan, 1405-yilda esa Temurning o'zi ham shu yerga dafn etilgan. Keyinroq bu yerga nabirasi Mirzo Ulug'bek va boshqa temuriylar ham qo'yilgan. Qovurg'asimon feruza gumbazga, ichkarida esa oltin va lojuvard bezaklar orasidagi Temurning to'q yashil nefrit qabrtoshiga e'tibor bering. Asl qabrlar pastdagi sag'anada joylashgan. Maslahat: kechqurun yana keling, bino chiroqlar yonganda juda go'zal ko'rinadi.",
+        uz: "Göri Amir, ya'ni «Amir maqbarasi», Samarqandni poytaxtga aylantirgan sohibqiron Amir Temurning maqbarasidir. Majmua taxminan 1403-yilda Temurning suyukli nabirasi Muhammad Sulton uçun qurila boşlangan, 1405-yilda esa Temurning özi ham şu yerga dafn etilgan. Keyinroq bu yerga nabirasi Mirzo Uluğbek va boşqa temuriylar ham qöyilgan. Qovurğasimon feruza gumbazga, içkarida esa oltin va lojuvard bezaklar orasidagi Temurning töq yaşil nefrit qabrtoşiga e'tibor bering. Asl qabrlar pastdagi sağanada joylaşgan. Maslahat: keçqurun yana keling, bino çiroqlar yonganda juda gözal körinadi.",
         en: "Gur-e-Amir, meaning 'Tomb of the Emir', is the mausoleum of Amir Timur, the conqueror who made Samarkand his capital. The building was begun around 1403 for his beloved grandson Muhammad Sultan, and Timur himself was buried here in 1405. Later his grandson Ulugh Beg and other family members joined him. Notice the ribbed turquoise dome and, inside, Timur's dark green jade tombstone amid walls of gold and blue. The actual graves lie in a crypt below. Tip: return after dark, when the facade is beautifully illuminated.",
         ru: "Гур-Эмир, что значит «гробница эмира», — мавзолей Амира Темура, сделавшего Самарканд своей столицей. Строительство началось около 1403 года для любимого внука Тамерлана, Мухаммад-Султана, а в 1405 году здесь похоронили и самого Темура. Позднее здесь упокоились его внук Улугбек и другие члены династии. Обратите внимание на ребристый бирюзовый купол, а внутри — на тёмно-зелёное нефритовое надгробие Темура среди золота и синевы. Настоящие захоронения находятся в склепе ниже. Совет: вернитесь вечером, когда фасад красиво подсвечен.",
         ko: "구르 아미르는 '왕의 무덤'이라는 뜻으로, 사마르칸트를 수도로 삼은 정복자 아미르 티무르의 영묘입니다. 1403년경 티무르가 아끼던 손자 무함마드 술탄을 위해 짓기 시작했고, 1405년 티무르 자신도 이곳에 묻혔습니다. 이후 손자 울루그벡과 다른 왕족들도 함께 안치되었습니다. 골이 진 청록색 돔과 내부의 금빛·푸른 장식 속 짙은 녹색 옥 묘석을 눈여겨보세요. 실제 무덤은 아래 지하 묘실에 있습니다. 팁: 조명이 켜지는 저녁에 다시 들러 보세요.",
@@ -130,7 +130,7 @@ export const samarkand: City = {
         de: "Bibi-Chanum-Moschee",
       },
       description: {
-        uz: "Amir Temur qurdirgan, o'z davrining eng ulkan masjidlaridan biri.",
+        uz: "Amir Temur qurdirgan, öz davrining eng ulkan masjidlaridan biri.",
         en: "Timur's colossal congregational mosque, once among the largest in the Islamic world.",
         ru: "Грандиозная соборная мечеть Тамерлана, когда-то одна из крупнейших в исламском мире.",
         ko: "한때 이슬람 세계 최대 규모였던 티무르의 거대한 금요 모스크.",
@@ -142,7 +142,7 @@ export const samarkand: City = {
       price: { foreign: 3, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Bibixonim masjidi Amir Temurning eng ulug'vor qurilishlaridan biri bo'lib, 1399–1404-yillarda Hindiston yurishidan so'ng barpo etilgan. U Temurning bosh xotini nomi bilan ataladi. O'z davrida islom olamidagi eng katta masjidlardan biri hisoblangan: keng hovli va baland peshtoq hamon hayratga soladi. Biroq ulkan hajm tufayli bino tez orada yemirila boshlagan, 1897-yilgi zilzila esa uning katta qismini qulatgan. Keyingi ta'mirlar gumbazlar va peshtoqni qayta tikladi. Hovlidagi ulkan marmar Qur'on lavhiga e'tibor bering. Maslahat: yonidagi Siyob bozori bilan birga aylanib chiqing.",
+        uz: "Bibixonim masjidi Amir Temurning eng uluğvor qurilişlaridan biri bölib, 1399–1404-yillarda Hindiston yurişidan söng barpo etilgan. U Temurning boş xotini nomi bilan ataladi. Öz davrida islom olamidagi eng katta masjidlardan biri hisoblangan: keng hovli va baland peştoq hamon hayratga soladi. Biroq ulkan hajm tufayli bino tez orada yemirila boşlagan, 1897-yilgi zilzila esa uning katta qismini qulatgan. Keyingi ta'mirlar gumbazlar va peştoqni qayta tikladi. Hovlidagi ulkan marmar Qur'on lavhiga e'tibor bering. Maslahat: yonidagi Siyob bozori bilan birga aylanib çiqing.",
         en: "The Bibi-Khanym Mosque was Timur's most ambitious project, built between 1399 and 1404 after his campaign in India. Named after his chief wife, it was one of the largest mosques in the Islamic world, with a vast courtyard and a towering portal. Its scale proved too bold: parts soon began to crumble, and an earthquake in 1897 brought down much more. Major restoration has revived the domes and gateway. In the courtyard, notice the huge marble Quran stand. Tip: combine your visit with Siab Bazaar right next door.",
         ru: "Мечеть Биби-Ханым — самый грандиозный замысел Тамерлана, возведённый в 1399–1404 годах после индийского похода. Она носит имя его старшей жены и была одной из крупнейших мечетей исламского мира: огромный двор, высоченный портал. Но размах оказался слишком смелым: здание вскоре начало разрушаться, а землетрясение 1897 года обрушило ещё большую часть. Масштабная реставрация вернула куполам и порталу прежний облик. Во дворе обратите внимание на огромную мраморную подставку для Корана. Совет: совместите визит с посещением соседнего Сиабского базара.",
         ko: "비비하눔 모스크는 티무르가 인도 원정 후 1399~1404년에 세운 가장 야심 찬 건축물로, 그의 정실 부인의 이름을 땄습니다. 당시 이슬람 세계에서 가장 큰 모스크 중 하나였지만, 지나친 규모 탓에 곧 허물어지기 시작했고 1897년 지진으로 크게 무너졌습니다. 이후 대규모 복원으로 돔과 정문이 되살아났습니다. 넓은 안뜰에 놓인 거대한 대리석 코란 받침대를 놓치지 마세요. 팁: 바로 옆 시압 바자르와 함께 둘러보면 좋습니다.",
@@ -153,7 +153,7 @@ export const samarkand: City = {
     {
       id: "samarkand-shah-i-zinda",
       name: {
-        uz: "Shohi Zinda",
+        uz: "Şohi Zinda",
         en: "Shah-i-Zinda",
         ru: "Шахи-Зинда",
         ko: "샤히진다",
@@ -161,7 +161,7 @@ export const samarkand: City = {
         de: "Schah-i-Sinda",
       },
       description: {
-        uz: "Nafis koshinlar bilan bezatilgan maqbaralar ko'chasi va muqaddas ziyoratgoh.",
+        uz: "Nafis koşinlar bilan bezatilgan maqbaralar köçasi va muqaddas ziyoratgoh.",
         en: "A sacred avenue of mausoleums covered in some of Central Asia's finest tilework.",
         ru: "Священная улица мавзолеев с одной из лучших изразцовых отделок Средней Азии.",
         ko: "중앙아시아 최고의 타일 장식으로 덮인 영묘들이 늘어선 성스러운 거리.",
@@ -173,7 +173,7 @@ export const samarkand: City = {
       price: { foreign: 3, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Shohi Zinda «Tirik shoh» degan ma'noni anglatadi. Bu qadimiy Afrosiyob tepaligi yonbag'riga tizilgan maqbaralar ko'chasidir. Majmua Muhammad payg'ambarning amakivachchasi, bu yurtga islomni olib kelgan deb e'zozlanuvchi Qusam ibn Abbos qadamjosi atrofida shakllangan. Maqbaralarning aksariyati XIV–XV asrlarga oid bo'lib, Temurning qarindoshlari va zodagonlar uchun qurilgan. Markaziy Osiyodagi eng nafis o'ymakor va sirlangan koshinlarga e'tibor bering. Bu muqaddas ziyoratgoh, shuning uchun odobli kiyining. Maslahat: sokinlik va yumshoq yorug'likdan bahramand bo'lish uchun ertalab erta keling.",
+        uz: "Şohi Zinda «Tirik şoh» degan ma'noni anglatadi. Bu qadimiy Afrosiyob tepaligi yonbağriga tizilgan maqbaralar köçasidir. Majmua Muhammad payğambarning amakivaççasi, bu yurtga islomni olib kelgan deb e'zozlanuvçi Qusam ibn Abbos qadamjosi atrofida şakllangan. Maqbaralarning aksariyati XIV–XV asrlarga oid bölib, Temurning qarindoşlari va zodagonlar uçun qurilgan. Markaziy Osiyodagi eng nafis öymakor va sirlangan koşinlarga e'tibor bering. Bu muqaddas ziyoratgoh, şuning uçun odobli kiyining. Maslahat: sokinlik va yumşoq yoruğlikdan bahramand böliş uçun ertalab erta keling.",
         en: "Shah-i-Zinda, the 'Living King', is a street of mausoleums climbing the slope of ancient Afrasiab. The site grew around a shrine linked to Qusam ibn Abbas, a cousin of the Prophet Muhammad, revered as a saint who brought Islam to the region. Most tombs date from the 14th and 15th centuries, built for Timur's relatives and nobles. Notice the intricate carved and glazed tiles, among the finest in Central Asia. It remains a pilgrimage site, so dress modestly. Tip: arrive early for quiet and soft light.",
         ru: "Шахи-Зинда, то есть «Живой царь», — улица мавзолеев, поднимающаяся по склону древнего городища Афрасиаб. Ансамбль сложился вокруг святыни, связанной с Кусамом ибн Аббасом — двоюродным братом пророка Мухаммада, почитаемым как проповедник ислама в этих краях. Большинство гробниц относится к XIV–XV векам; их строили для родственников Тамерлана и знати. Обратите внимание на резную глазурованную керамику — одну из лучших в Средней Азии. Это место паломничества, поэтому одевайтесь скромно. Совет: приходите рано утром, пока тихо и свет мягкий.",
         ko: "샤히진다는 '살아 있는 왕'이라는 뜻으로, 고대 아프라시압 언덕을 따라 영묘들이 늘어선 거리입니다. 이 유적은 예언자 무함마드의 사촌이자 이 지역에 이슬람을 전한 성인으로 추앙받는 쿠삼 이븐 압바스의 성소를 중심으로 형성되었습니다. 대부분의 영묘는 14~15세기에 티무르의 친족과 귀족을 위해 지어졌습니다. 중앙아시아 최고 수준의 조각 유약 타일을 감상해 보세요. 순례지이므로 단정한 옷차림이 필요합니다. 팁: 한적한 이른 아침에 방문하세요.",
@@ -184,7 +184,7 @@ export const samarkand: City = {
     {
       id: "samarkand-ulugh-beg-observatory",
       name: {
-        uz: "Ulug'bek rasadxonasi",
+        uz: "Uluğbek rasadxonasi",
         en: "Ulugh Beg Observatory",
         ru: "Обсерватория Улугбека",
         ko: "울루그벡 천문대",
@@ -192,7 +192,7 @@ export const samarkand: City = {
         de: "Ulugh-Beg-Observatorium",
       },
       description: {
-        uz: "Mirzo Ulug'bekning XV asrda qurilgan, ulkan meridian yoyi saqlanib qolgan rasadxonasi.",
+        uz: "Mirzo Uluğbekning XV asrda qurilgan, ulkan meridian yoyi saqlanib qolgan rasadxonasi.",
         en: "Remains of Ulugh Beg's 15th-century observatory, with its giant underground meridian arc.",
         ru: "Остатки обсерватории Улугбека XV века с гигантской подземной меридианной дугой.",
         ko: "거대한 지하 자오선 호가 남아 있는 15세기 울루그벡 천문대 유적.",
@@ -204,7 +204,7 @@ export const samarkand: City = {
       price: { foreign: 3, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Bu Amir Temurning nabirasi, olim hukmdor Mirzo Ulug'bek 1420-yillarda qurdirgan rasadxonadan qolgan qismdir. Ulkan meridian asbobi yordamida uning astronomlari mingdan ortiq yulduzni o'z davri uchun hayratlanarli aniqlikda jadvalga tushirgan. 1449-yilda Ulug'bek o'ldirilgach, rasadxona vayron qilinib, unutilib ketgan. 1908-yilda arxeolog Vasiliy Vyatkin ulkan yoyning yer ostidagi qismini topgan. Uning egilgan marmar relslariga e'tibor bering. Yonidagi kichik muzeyda Ulug'bekning ilmiy merosi haqida hikoya qilinadi. Maslahat: rasadxona markazdan biroz chetda joylashgan, shuning uchun taksida borish qulay.",
+        uz: "Bu Amir Temurning nabirasi, olim hukmdor Mirzo Uluğbek 1420-yillarda qurdirgan rasadxonadan qolgan qismdir. Ulkan meridian asbobi yordamida uning astronomlari mingdan ortiq yulduzni öz davri uçun hayratlanarli aniqlikda jadvalga tuşirgan. 1449-yilda Uluğbek öldirilgaç, rasadxona vayron qilinib, unutilib ketgan. 1908-yilda arxeolog Vasiliy Vyatkin ulkan yoyning yer ostidagi qismini topgan. Uning egilgan marmar relslariga e'tibor bering. Yonidagi kiçik muzeyda Uluğbekning ilmiy merosi haqida hikoya qilinadi. Maslahat: rasadxona markazdan biroz çetda joylaşgan, şuning uçun taksida boriş qulay.",
         en: "This is what remains of the observatory built in the 1420s by Ulugh Beg, Timur's grandson, a ruler famous as a scientist. Its giant meridian instrument helped his astronomers compile a catalogue of more than a thousand stars with remarkable accuracy. After Ulugh Beg was killed in 1449, the observatory was destroyed and forgotten. In 1908 archaeologist Vasily Vyatkin uncovered the underground section of the great arc. Notice its curved marble rails. The small museum explains his work. Tip: take a taxi; it lies just outside the centre.",
         ru: "Здесь сохранились остатки обсерватории, построенной в 1420-х годах внуком Тамерлана Улугбеком — правителем, прославившимся как учёный. С помощью гигантского меридианного инструмента его астрономы составили каталог более чем тысячи звёзд с поразительной для своего времени точностью. После гибели Улугбека в 1449 году обсерватория была разрушена и забыта. В 1908 году археолог Василий Вяткин обнаружил подземную часть огромной дуги. Обратите внимание на её изогнутые мраморные направляющие. Небольшой музей рассказывает о трудах учёного. Совет: возьмите такси — обсерватория находится немного в стороне от центра.",
         ko: "이곳은 학자 군주로 유명한 티무르의 손자 울루그벡이 1420년대에 세운 천문대의 유적입니다. 거대한 자오선 관측 기구를 이용해 그의 천문학자들은 천 개가 넘는 별의 목록을 당시로서는 놀라운 정확도로 작성했습니다. 1449년 울루그벡이 살해된 뒤 천문대는 파괴되어 잊혔고, 1908년 고고학자 바실리 뱌트킨이 거대한 호의 지하 부분을 발굴했습니다. 휘어진 대리석 레일을 살펴보세요. 팁: 시내에서 조금 떨어져 있으니 택시를 이용하세요.",
@@ -223,7 +223,7 @@ export const samarkand: City = {
         de: "Siab-Basar",
       },
       description: {
-        uz: "Samarqand noni, quruq mevalar va ziravorlarga to'la shaharning eng katta bozori.",
+        uz: "Samarqand noni, quruq mevalar va ziravorlarga töla şaharning eng katta bozori.",
         en: "Samarkand's biggest market, full of famous round bread, dried fruit, nuts and spices.",
         ru: "Крупнейший рынок Самарканда со знаменитыми лепёшками, сухофруктами, орехами и специями.",
         ko: "유명한 둥근 빵과 말린 과일, 견과류, 향신료가 가득한 사마르칸트 최대의 시장.",
@@ -235,7 +235,7 @@ export const samarkand: City = {
       price: { foreign: 0, local: 0 },
       interests: ["food", "culture"],
       audio: {
-        uz: "Siyob bozori Samarqandning eng katta va gavjum bozori bo'lib, Bibixonim masjidi yonida joylashgan. Shaharning bu qismida savdogarlar asrlar davomida to'planib kelgan, bugun ham mahalliy aholi kundalik xaridini aynan shu yerda qiladi. Naqshli mashhur Samarqand noni, quritilgan mevalar, yong'oq, ziravorlar, holva va mavsumiy qovunlarni izlab toping. Sotuvchilar ko'pincha mahsulotini tatib ko'rishni taklif qiladi, shuning uchun sotib olishdan oldin bemalol tatib ko'ring. Maslahat: non eng yangi bo'ladigan ertalabki paytda keling, mayda naqd pul oling va xushmuomalalik bilan savdolashing.",
+        uz: "Siyob bozori Samarqandning eng katta va gavjum bozori bölib, Bibixonim masjidi yonida joylaşgan. Şaharning bu qismida savdogarlar asrlar davomida töplanib kelgan, bugun ham mahalliy aholi kundalik xaridini aynan şu yerda qiladi. Naqşli maşhur Samarqand noni, quritilgan mevalar, yonğoq, ziravorlar, holva va mavsumiy qovunlarni izlab toping. Sotuvçilar köpinça mahsulotini tatib körişni taklif qiladi, şuning uçun sotib olişdan oldin bemalol tatib köring. Maslahat: non eng yangi böladigan ertalabki paytda keling, mayda naqd pul oling va xuşmuomalalik bilan savdolaşing.",
         en: "Siab Bazaar is Samarkand's largest and liveliest market, right beside the Bibi-Khanym Mosque. Traders have gathered in this part of the city for centuries, and today it remains the place where locals do their everyday shopping. Look for the famous round Samarkand bread with stamped patterns, along with dried fruits, nuts, spices, halva and seasonal melons. Vendors often offer samples, so feel free to taste before buying. Tip: come in the morning, when the bread is freshest, carry small cash and bargain politely.",
         ru: "Сиабский базар — самый большой и оживлённый рынок Самарканда, расположенный рядом с мечетью Биби-Ханым. Торговцы собирались в этой части города веками, и сегодня здесь по-прежнему делают ежедневные покупки местные жители. Ищите знаменитые круглые самаркандские лепёшки с узорным тиснением, а также сухофрукты, орехи, специи, халву и сезонные дыни. Продавцы часто предлагают попробовать товар, так что смело пробуйте перед покупкой. Совет: приходите утром, когда хлеб самый свежий, возьмите мелкие купюры и вежливо торгуйтесь.",
         ko: "시압 바자르는 비비하눔 모스크 바로 옆에 있는 사마르칸트에서 가장 크고 활기찬 시장입니다. 수 세기 동안 상인들이 모여들던 곳으로, 지금도 현지인들이 매일 이곳에서 장을 봅니다. 무늬가 찍힌 둥근 사마르칸트 빵(논)과 말린 과일, 견과류, 향신료, 할바, 제철 멜론을 찾아보세요. 상인들이 시식을 자주 권하니 맛보고 사도 좋습니다. 팁: 빵이 가장 신선한 아침에 방문하고, 잔돈을 챙겨 정중하게 흥정하세요.",

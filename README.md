@@ -4,35 +4,35 @@
 
 # Safaro
 
-[O'zbekcha](#ozbekcha) · [English](#english)
+[Özbekça](#özbekça) · [English](#english)
 
 ---
 
-## O'zbekcha
+## Özbekça
 
 ### Loyiha haqida
 
-**Safaro** — O'zbekistonga keladigan sayyohlar uchun mobil qurilmaga moslashtirilgan web-ilova. Ekranning pastidagi menyuda 5 bo'lim bor:
+**Safaro** — Özbekistonga keladigan sayyohlar uçun mobil qurilmaga moslaştirilgan web-ilova. Ekranning pastidagi menyuda 5 bölim bor:
 
-| Bo'lim | Nima qiladi |
+| Bölim | Nima qiladi |
 | --- | --- |
-| **Reja** | Shahar, kunlar soni, byudjet va qiziqishlarni tanlaysiz. Ilova Ekonom va Qimmatroq ikki variantda kunma-kun marshrut tuzadi va xarajatlarni toifalarga bo'lib ko'rsatadi. Rejani nusxalash, ulashish mumkin, oxirgi reja qurilmada saqlanadi. |
-| **Xarita** | Leaflet + OpenStreetMap xaritasi: 6 ta shahar va har birida 6 ta asosiy joy. Audio gid va Google Maps havolalari bor. |
-| **Tarjimon** | 6 til, ovozli kiritish (Web Speech API), "Eshitish" tugmasi va 14 ta tayyor sayohat iborasi. |
-| **Ovqat** | Shahar, daraja va tur bo'yicha 5 ta tavsiya. |
-| **Yashash** | Mehmonxona yoki mehmon uyi bo'yicha 5 ta tavsiya, narxi bir tun uchun. |
+| **Reja** | Şahar, kunlar soni, byudjet va qiziqişlarni tanlaysiz. Ilova Ekonom va Qimmatroq ikki variantda kunma-kun marşrut tuzadi va xarajatlarni toifalarga bölib körsatadi. Rejani nusxalaş, ulaşiş mumkin, oxirgi reja qurilmada saqlanadi. |
+| **Xarita** | Leaflet + OpenStreetMap xaritasi: 6 ta şahar va har birida 6 ta asosiy joy. Audio gid va Google Maps havolalari bor. |
+| **Tarjimon** | 6 til, ovozli kiritiş (Web Speech API), "Eşitiş" tugmasi va 14 ta tayyor sayohat iborasi. |
+| **Ovqat** | Şahar, daraja va tur böyiça 5 ta tavsiya. |
+| **Yaşaş** | Mehmonxona yoki mehmon uyi böyiça 5 ta tavsiya, narxi bir tun uçun. |
 
-Qo'shimcha imkoniyatlar:
+Qöşimça imkoniyatlar:
 - 6 interfeys tili: uz, en, ru, ko, fr, de;
-- qorong'i rejim;
-- valyuta USD / UZS / KRW. Kurs O'zbekiston Markaziy banki API'sidan olinadi va 12 soat keshlanadi;
+- qoronği rejim;
+- valyuta USD / UZS / KRW. Kurs Özbekiston Markaziy banki API'sidan olinadi va 12 soat keşlanadi;
 - 6 tilda audio gid (speechSynthesis).
 
-> AI hozircha ulanmagan. "Aqlli" deb ko'rsatilgan barcha funksiyalar `data/` papkasidagi namuna ma'lumotlar bilan ishlaydi. Pastdagi "AI'ni qanday ulash" bo'limiga qarang.
+> AI hozirça ulanmagan. "Aqlli" deb körsatilgan barça funksiyalar `data/` papkasidagi namuna ma'lumotlar bilan işlaydi. Pastdagi "AI'ni qanday ulaş" bölimiga qarang.
 
 **Texnologiyalar:** Next.js 16 (App Router), TypeScript, Tailwind CSS 4, Leaflet / react-leaflet, lucide-react.
 
-### Lokal ishga tushirish
+### Lokal işga tuşiriş
 
 Node.js 20.9 yoki undan yangi versiya kerak.
 
@@ -47,7 +47,7 @@ API kalit yoki `.env` fayl kerak emas.
 
 ### Deploy (Vercel)
 
-Repo Vercel loyihasiga ulangan, shuning uchun `main` branch'ga qilingan har bir push avtomatik deploy bo'ladi. Qo'lda deploy qilish uchun:
+Repo Vercel loyihasiga ulangan, şuning uçun `main` branch'ga qilingan har bir push avtomatik deploy böladi. Qölda deploy qiliş uçun:
 
 ```bash
 npx vercel login
@@ -66,11 +66,11 @@ lib/              i18n, valyuta, nutq (speech), tema, localStorage
 messages/*.json   interfeys matnlari (6 til)
 ```
 
-**Yangi shahar qo'shish:** `data/cities/<id>.ts` faylini yarating, `data/types.ts` dagi `CITY_IDS` ga id qo'shing va uni `data/cities.ts` ga import qiling.
+**Yangi şahar qöşiş:** `data/cities/<id>.ts` faylini yarating, `data/types.ts` dagi `CITY_IDS` ga id qöşing va uni `data/cities.ts` ga import qiling.
 
-### AI'ni qanday ulash
+### AI'ni qanday ulaş
 
-UI faqat `@/lib/ai` orqali ishlaydi. Shu modul `AIProvider` interfeysini (`lib/ai/types.ts`) eksport qiladi, uning 5 ta funksiyasi bor:
+UI faqat `@/lib/ai` orqali işlaydi. Şu modul `AIProvider` interfeysini (`lib/ai/types.ts`) eksport qiladi, uning 5 ta funksiyasi bor:
 
 - `generatePlan`
 - `translate`
@@ -78,9 +78,9 @@ UI faqat `@/lib/ai` orqali ishlaydi. Shu modul `AIProvider` interfeysini (`lib/a
 - `getFoodPlaces`
 - `getStayPlaces`
 
-Haqiqiy AI'ni ulash uchun:
+Haqiqiy AI'ni ulaş uçun:
 
-1. **Server route yarating.** API kalit brauzerga tushmasligi uchun so'rovlar serverda bajarilishi kerak. Masalan, `app/api/ai/[fn]/route.ts` yarating. U `process.env.AI_API_KEY` ni o'qiydi, AI provayderingizni chaqiradi va `lib/ai/types.ts` dagi turlarga mos JSON qaytaradi.
+1. **Server route yarating.** API kalit brauzerga tuşmasligi uçun sörovlar serverda bajarilişi kerak. Masalan, `app/api/ai/[fn]/route.ts` yarating. U `process.env.AI_API_KEY` ni öqiydi, AI provayderingizni çaqiradi va `lib/ai/types.ts` dagi turlarga mos JSON qaytaradi.
 2. **Yangi implementatsiya yozing.** Masalan, `lib/ai/remote.ts`:
    ```ts
    import type { AIProvider } from "./types";
@@ -98,14 +98,14 @@ Haqiqiy AI'ni ulash uchun:
      getStayPlaces: (r) => call("getStayPlaces", r),
    };
    ```
-3. **Provayderni almashtiring.** `lib/ai/index.ts` da bitta qatorni o'zgartiring: `export const ai: AIProvider = remoteProvider;`
-4. **Kalitni qo'shing.** Lokal ishlash uchun `.env.local` ga, production uchun Vercel → Settings → Environment Variables'ga qo'shing. `.env*` fayllari git'ga tushmaydi.
+3. **Provayderni almaştiring.** `lib/ai/index.ts` da bitta qatorni özgartiring: `export const ai: AIProvider = remoteProvider;`
+4. **Kalitni qöşing.** Lokal işlaş uçun `.env.local` ga, production uçun Vercel → Settings → Environment Variables'ga qöşing. `.env*` fayllari git'ga tuşmaydi.
 
-Matn maydonlari `string | L10n` turida. Haqiqiy AI so'rovdagi `locale` tilida oddiy `string` qaytarishi kifoya. Mock esa 6 tilni birdaniga qaytaradi.
+Matn maydonlari `string | L10n` turida. Haqiqiy AI sörovdagi `locale` tilida oddiy `string` qaytarişi kifoya. Mock esa 6 tilni birdaniga qaytaradi.
 
-Tarjimon AI ulanguncha "AI tarjimon tez orada ulanadi" xabarini ko'rsatadi, tayyor iboralar esa to'liq ishlaydi. Reja ustidagi "Namuna reja — AI tez orada" belgisi `source: "mock"` bo'lganda chiqadi.
+Tarjimon AI ulangunça "AI tarjimon tez orada ulanadi" xabarini körsatadi, tayyor iboralar esa töliq işlaydi. Reja ustidagi "Namuna reja — AI tez orada" belgisi `source: "mock"` bölganda çiqadi.
 
-> Narxlar taxminiy. Narx va ish vaqtini joyida tekshiring.
+> Narxlar taxminiy. Narx va iş vaqtini joyida tekşiring.
 
 ---
 

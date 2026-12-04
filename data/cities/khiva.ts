@@ -16,7 +16,7 @@ export const khiva: City = {
   costFactor: 0.9,
   areas: [
     {
-      uz: "Ichan qal'a ichidagi",
+      uz: "Içan qal'a içidagi",
       en: "inside Itchan Kala",
       ru: "внутри Ичан-Калы",
       ko: "이찬칼라 안의",
@@ -40,7 +40,7 @@ export const khiva: City = {
       de: "nahe dem Osttor Palwan Darwasa",
     },
     {
-      uz: "Islomxo'ja minorasi yaqinidagi",
+      uz: "Islomxöja minorasi yaqinidagi",
       en: "near the Islam Khoja Minaret",
       ru: "рядом с минаретом Ислам-Ходжа",
       ko: "이슬람 호자 미나렛 근처의",
@@ -48,7 +48,7 @@ export const khiva: City = {
       de: "nahe dem Islam-Chodscha-Minarett",
     },
     {
-      uz: "Dishan qal'adagi",
+      uz: "Dişan qal'adagi",
       en: "in Dishan Kala",
       ru: "в Дишан-Кале",
       ko: "디샨칼라의",
@@ -68,7 +68,7 @@ export const khiva: City = {
         de: "Kalta Minor",
       },
       description: {
-        uz: "Firuzarang koshinlar bilan qoplangan, chala qolgan mashhur minora — Xivaning ramzi.",
+        uz: "Firuzarang koşinlar bilan qoplangan, çala qolgan maşhur minora — Xivaning ramzi.",
         en: "The famous unfinished minaret wrapped in turquoise tiles, Khiva's signature landmark.",
         ru: "Знаменитый недостроенный минарет в бирюзовых изразцах — символ Хивы.",
         ko: "청록색 타일로 뒤덮인 미완성 미나렛으로, 히바를 대표하는 랜드마크입니다.",
@@ -80,7 +80,7 @@ export const khiva: City = {
       price: { foreign: 0, local: 0 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Kalta minor — Xivaning eng taniqli ramzi. Muhammad Aminxon uni taxminan 1851-yilda qurdira boshlagan; rivoyatga ko'ra, minora Buxorodan ham ko'rinadigan darajada baland bo'lishi kerak edi. Biroq 1855-yilda xon jangda halok bo'lgach, qurilish to'xtadi va minora 29 metr atrofida chala qoldi. Uning butun sirti firuzarang, ko'k va oq naqshli sirlangan koshinlar bilan qoplangan — bu Markaziy Osiyo minoralari orasida noyob hodisa. Maslahat: minora g'arbiy Ota darvoza yonida joylashgan, shuning uchun olomonsiz suratga olish uchun ertalab erta keling.",
+        uz: "Kalta minor — Xivaning eng taniqli ramzi. Muhammad Aminxon uni taxminan 1851-yilda qurdira boşlagan; rivoyatga köra, minora Buxorodan ham körinadigan darajada baland bölişi kerak edi. Biroq 1855-yilda xon jangda halok bölgaç, quriliş töxtadi va minora 29 metr atrofida çala qoldi. Uning butun sirti firuzarang, kök va oq naqşli sirlangan koşinlar bilan qoplangan — bu Markaziy Osiyo minoralari orasida noyob hodisa. Maslahat: minora ğarbiy Ota darvoza yonida joylaşgan, şuning uçun olomonsiz suratga oliş uçun ertalab erta keling.",
         en: "Kalta Minor, the 'short minaret', is Khiva's most recognisable landmark. Muhammad Amin Khan began it around 1851; legend says it was meant to be so tall it could be seen from Bukhara. But the khan died in battle in 1855, and work stopped at about 29 metres, leaving this wide, unfinished tower. Notice how its entire surface is wrapped in glazed tiles in turquoise, blue and white bands, unique among Central Asian minarets. Tip: it stands just inside the west gate, so come early for photos without crowds.",
         ru: "Кальта-Минор, «короткий минарет», — самый узнаваемый символ Хивы. Мухаммад Амин-хан начал его строить около 1851 года; по легенде, башня должна была быть видна даже из Бухары. Но в 1855 году хан погиб в бою, и стройка остановилась примерно на высоте 29 метров. Обратите внимание: вся поверхность минарета покрыта глазурованной плиткой и майоликой бирюзовых, синих и белых поясов — такого больше нет в Центральной Азии. Совет: минарет стоит у западных ворот, приходите рано утром, чтобы снять его без толпы.",
         ko: "칼타 미노르는 '짧은 미나렛'이라는 뜻으로, 히바를 대표하는 상징입니다. 무함마드 아민 칸이 1851년경 건설을 시작했으며, 전설에 따르면 부하라에서도 보일 만큼 높게 지을 계획이었습니다. 그러나 1855년 칸이 전투에서 전사하면서 공사는 약 29미터에서 멈췄습니다. 청록색, 파란색, 흰색 띠의 유약 타일로 전체가 덮인 모습은 중앙아시아 미나렛 중 유일합니다. 팁: 서문 바로 안쪽에 있으니 사람이 적은 이른 아침에 사진을 찍으세요.",
@@ -91,7 +91,7 @@ export const khiva: City = {
     {
       id: "khiva-kunya-ark",
       name: {
-        uz: "Ko'hna Ark",
+        uz: "Köhna Ark",
         en: "Kunya-Ark Citadel",
         ru: "Крепость Куня-Арк",
         ko: "쿠냐 아르크 성채",
@@ -111,7 +111,7 @@ export const khiva: City = {
       price: { foreign: 5, local: 1 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Ko'hna Ark, ya'ni «eski qal'a», Xiva xonlarining mustahkam qarorgohi bo'lib, XVII asr oxiridan boshlab shaharning g'arbiy devori yonida qurilgan. Uning devorlari ortida xonning qabulxonasi va taxt zali, haramxona, zarbxona hamda yozgi masjid joylashgan. Ko'k va oq koshinlar bilan bezatilgan yozgi masjid ayvoniga hamda taxt zalining o'ymakor yog'och ustunlariga e'tibor bering. Maslahat: qo'shimcha to'lov evaziga Oq Shayx bobo burjiga chiqing — quyosh botayotganda Ichan qal'a gumbazlari va minoralari manzarasi unutilmas taassurot qoldiradi.",
+        uz: "Köhna Ark, ya'ni «eski qal'a», Xiva xonlarining mustahkam qarorgohi bölib, XVII asr oxiridan boşlab şaharning ğarbiy devori yonida qurilgan. Uning devorlari ortida xonning qabulxonasi va taxt zali, haramxona, zarbxona hamda yozgi masjid joylaşgan. Kök va oq koşinlar bilan bezatilgan yozgi masjid ayvoniga hamda taxt zalining öymakor yoğoç ustunlariga e'tibor bering. Maslahat: qöşimça tölov evaziga Oq Şayx bobo burjiga çiqing — quyoş botayotganda Içan qal'a gumbazlari va minoralari manzarasi unutilmas taassurot qoldiradi.",
         en: "Kunya-Ark, the 'old fortress', was the fortified residence of Khiva's khans, built against the city's western wall from the late 17th century. Behind its walls stood the khan's reception and throne halls, a harem, a mint and a summer mosque. Notice the summer mosque's open iwan, covered in blue and white majolica tiles, and the carved wooden columns of the throne hall. Tip: for a small extra fee, climb the Ak Sheikh Bobo bastion; at sunset its view over Itchan Kala's domes and minarets is unforgettable.",
         ru: "Куня-Арк, «старая крепость», — укреплённая резиденция хивинских ханов, возводившаяся у западной стены города с конца XVII века. За её мощными глинобитными стенами располагались приёмный и тронный залы хана, гарем, монетный двор и летняя мечеть. Обратите внимание на открытый айван летней мечети, облицованный сине-белой майоликой, и на резные деревянные колонны тронного зала. Совет: за небольшую дополнительную плату обязательно поднимитесь на смотровой бастион Ак-Шейх-Бобо — на закате вид на купола и минареты Ичан-Калы просто незабываем.",
         ko: "쿠냐 아르크는 '옛 요새'라는 뜻으로, 17세기 말부터 도시 서쪽 성벽에 붙여 세워진 히바 칸들의 요새 거처입니다. 성벽 안에는 접견실과 왕좌의 방, 하렘, 조폐소, 여름 모스크가 있었습니다. 파란색과 흰색 마졸리카 타일로 덮인 여름 모스크의 이완과 왕좌의 방의 조각된 나무 기둥을 눈여겨보세요. 팁: 약간의 추가 요금을 내면 악 셰이흐 보보 망루에 오를 수 있는데, 해 질 녘 이찬칼라의 돔과 미나렛 전망이 잊을 수 없을 만큼 아름답습니다.",
@@ -130,7 +130,7 @@ export const khiva: City = {
         de: "Juma-Moschee",
       },
       description: {
-        uz: "200 dan ortiq o'ymakor yog'och ustunli, gumbazsiz noyob jome masjidi.",
+        uz: "200 dan ortiq öymakor yoğoç ustunli, gumbazsiz noyob jome masjidi.",
         en: "A unique domeless Friday mosque whose roof rests on over 200 carved wooden columns.",
         ru: "Уникальная мечеть без куполов, крыша которой держится на более чем 200 резных колоннах.",
         ko: "200개가 넘는 조각 나무 기둥이 지붕을 받치는, 돔이 없는 독특한 금요 모스크입니다.",
@@ -142,7 +142,7 @@ export const khiva: City = {
       price: { foreign: 3, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Juma masjidi — Xivaning jome masjidi va islom olamidagi eng noodatiy masjidlardan biri. Unda peshtoq, gumbaz yoki hovli yo'q — faqat tekis tomi 200 dan ortiq o'ymakor yog'och ustunlarga tayangan ulkan pastak zal bor. Bu yerda masjid taxminan X asrdan beri mavjud; hozirgi bino XVIII asr oxiriga oid, ammo ayrim ustunlar ancha qadimiy. Har bir ustundagi naqsh boshqacha ekaniga va tomdagi ikki tuynukdan tushayotgan mayin yorug'likka e'tibor bering. Maslahat: tashqariga chiqib, masjidning ingichka minorasini ham tomosha qiling.",
+        uz: "Juma masjidi — Xivaning jome masjidi va islom olamidagi eng noodatiy masjidlardan biri. Unda peştoq, gumbaz yoki hovli yöq — faqat tekis tomi 200 dan ortiq öymakor yoğoç ustunlarga tayangan ulkan pastak zal bor. Bu yerda masjid taxminan X asrdan beri mavjud; hozirgi bino XVIII asr oxiriga oid, ammo ayrim ustunlar ança qadimiy. Har bir ustundagi naqş boşqaça ekaniga va tomdagi ikki tuynukdan tuşayotgan mayin yoruğlikka e'tibor bering. Maslahat: taşqariga çiqib, masjidning ingiçka minorasini ham tomoşa qiling.",
         en: "The Juma Mosque is Khiva's Friday mosque and one of the most unusual in the Islamic world. It has no portal, dome or courtyard, just one vast low hall whose flat roof rests on more than 200 carved wooden columns. A mosque has stood here since around the 10th century; the present building dates from the late 18th century, but some columns are far older. Notice that every column is carved differently, and the light falling through two openings in the roof. Tip: outside, admire its slender minaret.",
         ru: "Джума-мечеть — главная пятничная мечеть Хивы и одна из самых необычных в исламском мире. У неё нет портала, куполов и двора — только огромный низкий зал, плоская крыша которого опирается на более чем 200 резных деревянных колонн. Мечеть стоит здесь примерно с X века; нынешнее здание относится к концу XVIII века, но некоторые колонны гораздо древнее. Обратите внимание: резьба на каждой колонне своя, а мягкий свет падает через два проёма в крыше. Совет: выйдя наружу, полюбуйтесь стройным минаретом мечети.",
         ko: "주마 모스크는 히바의 금요 모스크로, 이슬람 세계에서 가장 독특한 모스크 중 하나입니다. 정문 아치나 돔, 안뜰 없이 200개가 넘는 조각된 나무 기둥이 평평한 지붕을 받치는 넓고 낮은 홀 하나로 이루어져 있습니다. 이곳에는 10세기경부터 모스크가 있었고, 현재 건물은 18세기 말에 지어졌지만 일부 기둥은 훨씬 더 오래되었습니다. 기둥마다 다른 조각과 지붕의 두 채광창으로 들어오는 빛을 감상해 보세요. 팁: 밖에서 가느다란 미나렛도 보세요.",
@@ -153,7 +153,7 @@ export const khiva: City = {
     {
       id: "khiva-islam-khoja",
       name: {
-        uz: "Islomxo'ja minorasi va madrasasi",
+        uz: "Islomxöja minorasi va madrasasi",
         en: "Islam Khoja Minaret & Madrasa",
         ru: "Минарет и медресе Ислам-Ходжа",
         ko: "이슬람 호자 미나렛과 마드라사",
@@ -173,7 +173,7 @@ export const khiva: City = {
       price: { foreign: 5, local: 1 },
       interests: ["history", "culture", "adventure"],
       audio: {
-        uz: "Islomxo'ja minorasi — Xivadagi eng baland minora: uning balandligi taxminan 57 metr bo'lib, kichik madrasa yonida qad rostlagan. Ikkalasi ham 1908–1910-yillarda islohotchi bosh vazir Islomxo'ja tomonidan qurilgan; u shaharda zamonaviy maktab va kasalxona ham ochgan. Firuzarang koshin va oddiy g'isht qatlamlarining almashinib kelishi yuqoriga torayib boruvchi minorani yanada nozik ko'rsatishiga e'tibor bering. Madrasada hozir amaliy san'at muzeyi joylashgan. Maslahat: kuchingiz yetsa, tor va qorong'i zinadan tepaga chiqing — Xivaning eng yaxshi manzarasi o'sha yerda.",
+        uz: "Islomxöja minorasi — Xivadagi eng baland minora: uning balandligi taxminan 57 metr bölib, kiçik madrasa yonida qad rostlagan. Ikkalasi ham 1908–1910-yillarda islohotçi boş vazir Islomxöja tomonidan qurilgan; u şaharda zamonaviy maktab va kasalxona ham oçgan. Firuzarang koşin va oddiy ğişt qatlamlarining almaşinib kelişi yuqoriga torayib boruvçi minorani yanada nozik körsatişiga e'tibor bering. Madrasada hozir amaliy san'at muzeyi joylaşgan. Maslahat: kuçingiz yetsa, tor va qoronği zinadan tepaga çiqing — Xivaning eng yaxşi manzarasi öşa yerda.",
         en: "The Islam Khoja Minaret is Khiva's tallest, rising about 57 metres beside a small madrasa. Both were built in 1908–1910 by Islam Khoja, a reform-minded grand vizier who also founded a modern school and a hospital in the city. Notice the alternating bands of turquoise tiles and plain brick, which make the tapering tower look even slimmer. The madrasa now houses a museum of applied arts. Tip: if you are fit, climb the narrow, dark staircase to the top for the best panorama over Khiva.",
         ru: "Минарет Ислам-Ходжа — самый высокий в Хиве: около 57 метров, рядом с ним стоит небольшое медресе. Оба построены в 1908–1910 годах великим визирем Ислам-Ходжой, сторонником реформ, который также открыл в городе школу нового типа и больницу. Обратите внимание, как чередование бирюзовых изразцовых поясов и простого кирпича делает сужающуюся башню ещё стройнее. Сейчас в медресе работает музей прикладного искусства. Совет: если позволяет физическая форма, поднимитесь по узкой тёмной лестнице наверх — оттуда лучшая панорама Хивы.",
         ko: "이슬람 호자 미나렛은 높이 약 57미터로 히바에서 가장 높은 탑이며, 작은 마드라사 옆에 서 있습니다. 두 건물 모두 1908~1910년 개혁 성향의 재상 이슬람 호자가 세웠는데, 그는 도시에 근대식 학교와 병원도 열었습니다. 청록색 타일 띠와 벽돌 띠가 번갈아 둘러져 있어 위로 갈수록 가늘어지는 탑이 더욱 날렵해 보입니다. 마드라사에는 현재 응용미술 박물관이 있습니다. 팁: 체력에 자신 있다면 좁고 어두운 계단을 올라 히바 최고의 전망을 즐겨 보세요.",
@@ -192,7 +192,7 @@ export const khiva: City = {
         de: "Mausoleum des Pahlavon Mahmud",
       },
       description: {
-        uz: "Xiva homiysi, shoir va kurashchi Pahlavon Mahmudning firuza gumbazli ziyoratgohi.",
+        uz: "Xiva homiysi, şoir va kuraşçi Pahlavon Mahmudning firuza gumbazli ziyoratgohi.",
         en: "The turquoise-domed shrine of Khiva's patron saint, the poet and wrestler Pahlavon Mahmud.",
         ru: "Святыня с бирюзовым куполом, посвящённая покровителю Хивы, поэту и борцу Пахлавану Махмуду.",
         ko: "히바의 수호성인이자 시인, 레슬링 선수였던 팔라본 마흐무드의 청록색 돔 성지입니다.",
@@ -204,7 +204,7 @@ export const khiva: City = {
       price: { foreign: 3, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Bu maqbara Xivaning homiysi Pahlavon Mahmudga bag'ishlangan — u XIV asrda yashagan shoir, po'stindo'z va rivoyatlarga ko'ra hech kimga yengilmagan afsonaviy kurashchi bo'lgan. Uning kamtarona qabri muqaddas ziyoratgohga aylangan, XIX asr boshlarida esa xonlar uni ulug'vor majmua sifatida qayta qurishgan va keyinchalik o'zlari ham shu yerda dafn etilgan. Xivadagi eng katta firuzarang gumbazga hamda ichkaridagi jilvador koshinlar va forsiy she'rlarga e'tibor bering. Maslahat: bu faol ziyoratgoh, shuning uchun odobli kiyining va ohista gapiring.",
+        uz: "Bu maqbara Xivaning homiysi Pahlavon Mahmudga bağişlangan — u XIV asrda yaşagan şoir, pöstindöz va rivoyatlarga köra heç kimga yengilmagan afsonaviy kuraşçi bölgan. Uning kamtarona qabri muqaddas ziyoratgohga aylangan, XIX asr boşlarida esa xonlar uni uluğvor majmua sifatida qayta qurişgan va keyinçalik özlari ham şu yerda dafn etilgan. Xivadagi eng katta firuzarang gumbazga hamda içkaridagi jilvador koşinlar va forsiy şe'rlarga e'tibor bering. Maslahat: bu faol ziyoratgoh, şuning uçun odobli kiyining va ohista gapiring.",
         en: "This mausoleum honours Pahlavon Mahmud, Khiva's patron saint: a 14th-century poet, furrier and legendary wrestler said never to have lost a bout. His modest tomb became a revered shrine, and in the early 19th century the khans rebuilt it as a grand complex, later choosing it as their own burial place. Notice the turquoise-tiled dome, the largest in Khiva, and the richly glazed tiles and Persian verses inside the shrine. Tip: this is an active pilgrimage site, so dress modestly and speak quietly.",
         ru: "Этот мавзолей посвящён Пахлавану Махмуду, покровителю Хивы, — поэту XIV века, скорняку и легендарному борцу, который, по преданию, не проиграл ни одной схватки. Его скромная могила стала почитаемой святыней, а в начале XIX века ханы перестроили её в величественный комплекс и позже сами избрали его местом своего погребения. Обратите внимание на бирюзовый купол — самый большой в Хиве — и на яркие изразцы и персидские стихи внутри. Совет: это действующее место паломничества, поэтому одевайтесь скромно и говорите тихо.",
         ko: "이 영묘는 히바의 수호성인 팔라본 마흐무드를 기리는 곳입니다. 그는 14세기의 시인이자 모피 장인이었고, 한 번도 패한 적이 없다고 전해지는 전설적인 레슬링 선수였습니다. 소박했던 무덤은 성지가 되었고, 19세기 초 칸들이 웅장한 단지로 재건한 뒤 훗날 자신들의 묘소로 삼았습니다. 히바에서 가장 큰 청록색 돔과 내부의 화려한 유약 타일, 페르시아어 시구를 감상해 보세요. 팁: 지금도 순례객이 찾는 성지이므로 단정한 옷차림으로 조용히 관람하세요.",
@@ -215,7 +215,7 @@ export const khiva: City = {
     {
       id: "khiva-tash-hauli",
       name: {
-        uz: "Toshhovli saroyi",
+        uz: "Toşhovli saroyi",
         en: "Tash-Hauli Palace",
         ru: "Дворец Таш-Хаули",
         ko: "타시 하울리 궁전",
@@ -223,7 +223,7 @@ export const khiva: City = {
         de: "Palast Tasch-Hauli",
       },
       description: {
-        uz: "Ajoyib ko'k-oq koshinli haram ayvonlari bilan mashhur XIX asr xon saroyi.",
+        uz: "Ajoyib kök-oq koşinli haram ayvonlari bilan maşhur XIX asr xon saroyi.",
         en: "A 19th-century khan's palace famed for its harem iwans clad in dazzling blue-and-white tiles.",
         ru: "Ханский дворец XIX века, знаменитый айванами гарема в сине-белой майолике.",
         ko: "눈부신 파란색과 흰색 타일로 장식된 하렘 이완으로 유명한 19세기 칸의 궁전입니다.",
@@ -235,7 +235,7 @@ export const khiva: City = {
       price: { foreign: 4, local: 1 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Toshhovli, ya'ni «tosh hovli», Olloqulixon tomonidan 1830–1838-yillarda eski Ko'hna Arkdan ham hashamatliroq qarorgoh sifatida qurilgan saroy. Uning ko'plab xonalari uchta asosiy hovli atrofida joylashgan: haram, qabul marosimlari o'tkaziladigan Ishrat hovli va sud ishlari ko'riladigan Arz hovli. Haramdagi baland ayvonlar qatoriga e'tibor bering: biri xon, to'rttasi uning rasmiy xotinlari uchun mo'ljallangan; har biri tosh poydevordagi o'ymakor yog'och ustunga tayangan va ko'k-oq koshinlar bilan bezatilgan. Maslahat: ertalab keling, mayin yorug'likda koshinlar yanada jilolanadi.",
+        uz: "Toşhovli, ya'ni «toş hovli», Olloqulixon tomonidan 1830–1838-yillarda eski Köhna Arkdan ham haşamatliroq qarorgoh sifatida qurilgan saroy. Uning köplab xonalari uçta asosiy hovli atrofida joylaşgan: haram, qabul marosimlari ötkaziladigan Işrat hovli va sud işlari köriladigan Arz hovli. Haramdagi baland ayvonlar qatoriga e'tibor bering: biri xon, törttasi uning rasmiy xotinlari uçun möljallangan; har biri toş poydevordagi öymakor yoğoç ustunga tayangan va kök-oq koşinlar bilan bezatilgan. Maslahat: ertalab keling, mayin yoruğlikda koşinlar yanada jilolanadi.",
         en: "Tash-Hauli, meaning 'stone house', is the palace Allakuli Khan built between 1830 and 1838 as a grander residence than the old Kunya-Ark. Its many rooms are arranged around three main courtyards: the harem, the reception court and the court of justice. Notice the harem's row of tall iwans, one for the khan and four for his official wives, each resting on a carved wooden column on a stone base and framed by dazzling blue and white majolica. Tip: visit in the morning, when soft light makes the tilework glow.",
         ru: "Таш-Хаули, «каменный двор», — дворец, построенный Аллакули-ханом в 1830–1838 годах как более роскошная резиденция, чем старый Куня-Арк. Его многочисленные комнаты сгруппированы вокруг трёх главных дворов: гарема, приёмного двора Ишрат-Хаули и судебного двора Арз-Хаули. Обратите внимание на ряд высоких айванов гарема — один для хана и четыре для его законных жён; каждый опирается на резную деревянную колонну на каменной базе и обрамлён сине-белой майоликой. Совет: приходите утром, когда мягкий свет заставляет изразцы сиять.",
         ko: "타시 하울리는 '돌집'이라는 뜻으로, 알라쿨리 칸이 1830~1838년에 옛 쿠냐 아르크보다 화려한 거처로 지은 궁전입니다. 수많은 방이 하렘, 접견 마당, 재판 마당이라는 세 개의 주요 안뜰을 중심으로 배치되어 있습니다. 칸을 위한 하나와 네 명의 정식 부인을 위한 네 개의 높은 이완이 나란히 선 하렘을 눈여겨보세요. 각 이완은 돌 받침 위 조각 나무 기둥이 받치며 청백색 마졸리카로 장식되어 있습니다. 팁: 부드러운 빛에 타일이 빛나는 오전에 방문하세요.",

@@ -8,7 +8,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "lunch",
     tier: "economy",
     title: {
-      uz: "{area} choyxonada tushlik",
+      uz: "{area} çoyxonada tuşlik",
       en: "Lunch at a teahouse {area}",
       ru: "Обед в чайхане {area}",
       ko: "{area} 찻집에서 점심",
@@ -16,7 +16,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Mittagessen in einem Teehaus {area}",
     },
     description: {
-      uz: "Palov, issiq tandir non, achchiq-chuchuk salati va ko'k choyni tatib ko'ring.",
+      uz: "Palov, issiq tandir non, aççiq-çuçuk salati va kök çoyni tatib köring.",
       en: "Try plov, warm tandoor bread, tomato-onion salad and a pot of green tea.",
       ru: "Попробуйте плов, горячую лепёшку из тандыра, салат ачичук и зелёный чай.",
       ko: "플로프, 화덕에서 갓 구운 빵, 토마토 양파 샐러드와 녹차를 맛보세요.",
@@ -30,7 +30,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "lunch",
     tier: "economy",
     title: {
-      uz: "{area} somsaxonada tushlik",
+      uz: "{area} somsaxonada tuşlik",
       en: "Lunch at a samsa bakery {area}",
       ru: "Обед в самсовой {area}",
       ko: "{area} 삼사 가게에서 점심",
@@ -38,7 +38,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Mittagessen in einer Samsa-Bäckerei {area}",
     },
     description: {
-      uz: "Tandirdan uzilgan go'shtli yoki qovoqli somsa va sovuq ayronni tatib ko'ring.",
+      uz: "Tandirdan uzilgan göştli yoki qovoqli somsa va sovuq ayronni tatib köring.",
       en: "Grab tandoor-baked samsa with meat or pumpkin and a glass of cold ayran.",
       ru: "Возьмите самсу из тандыра с мясом или тыквой и стакан холодного айрана.",
       ko: "화덕에서 구운 고기 또는 호박 삼사와 시원한 아이란을 즐겨 보세요.",
@@ -52,7 +52,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "lunch",
     tier: "economy",
     title: {
-      uz: "{area} oshxonada tushlik",
+      uz: "{area} oşxonada tuşlik",
       en: "Lunch at a local canteen {area}",
       ru: "Обед в местной столовой {area}",
       ko: "{area} 현지 식당에서 점심",
@@ -60,7 +60,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Mittagessen in einer einheimischen Kantine {area}",
     },
     description: {
-      uz: "Qo'lda cho'zilgan lag'mon, issiq sho'rva va yangi salatlarni tatib ko'ring.",
+      uz: "Qölda çözilgan lağmon, issiq şörva va yangi salatlarni tatib köring.",
       en: "Try hand-pulled lagman noodles, hearty shurpa soup and fresh salads.",
       ru: "Попробуйте лагман с тянутой лапшой, наваристую шурпу и свежие салаты.",
       ko: "손으로 뽑은 라그만 국수, 진한 슈르파 수프와 신선한 샐러드를 맛보세요.",
@@ -75,7 +75,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "dinner",
     tier: "economy",
     title: {
-      uz: "{area} shashlikxonada kechki ovqat",
+      uz: "{area} şaşlikxonada keçki ovqat",
       en: "Dinner at a shashlik grill {area}",
       ru: "Ужин в шашлычной {area}",
       ko: "{area} 샤슬릭 식당에서 저녁",
@@ -83,7 +83,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Abendessen in einer Schaschlik-Grillstube {area}",
     },
     description: {
-      uz: "Ko'mirda pishgan qo'y go'shti shashligi, piyoz, non va ko'k choyni tatib ko'ring.",
+      uz: "Kömirda pişgan qöy göşti şaşligi, piyoz, non va kök çoyni tatib köring.",
       en: "Order charcoal-grilled lamb skewers with onions, fresh bread and green tea.",
       ru: "Закажите шашлык из баранины на углях с луком, лепёшкой и зелёным чаем.",
       ko: "숯불에 구운 양고기 꼬치를 양파, 빵, 녹차와 함께 즐겨 보세요.",
@@ -97,7 +97,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "dinner",
     tier: "economy",
     title: {
-      uz: "{area} oilaviy kafeda kechki ovqat",
+      uz: "{area} oilaviy kafeda keçki ovqat",
       en: "Dinner at a family café {area}",
       ru: "Ужин в семейном кафе {area}",
       ko: "{area} 가족 운영 식당에서 저녁",
@@ -105,7 +105,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Abendessen in einem Familiencafé {area}",
     },
     description: {
-      uz: "Bug'da pishgan manti, dimlama va uy usulidagi chuchvarani tatib ko'ring.",
+      uz: "Buğda pişgan manti, dimlama va uy usulidagi çuçvarani tatib köring.",
       en: "Try steamed manti dumplings, slow-cooked dimlama stew and homemade chuchvara.",
       ru: "Попробуйте манты на пару, томлёную димламу и домашнюю чучвару.",
       ko: "찐 만티 만두, 푹 끓인 딤라마 스튜와 수제 추치바라를 맛보세요.",
@@ -119,7 +119,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "dinner",
     tier: "economy",
     title: {
-      uz: "{area} mehmon uyida uy taomlari bilan kechki ovqat",
+      uz: "{area} mehmon uyida uy taomlari bilan keçki ovqat",
       en: "Home-cooked dinner at a guesthouse {area}",
       ru: "Домашний ужин в гостевом доме {area}",
       ko: "{area} 게스트하우스에서 가정식 저녁",
@@ -127,7 +127,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Hausgemachtes Abendessen in einem Gästehaus {area}",
     },
     description: {
-      uz: "Xonadon bekasi tayyorlagan sho'rva, palov va uy murabbosi bilan choyni tatib ko'ring.",
+      uz: "Xonadon bekasi tayyorlagan şörva, palov va uy murabbosi bilan çoyni tatib köring.",
       en: "Enjoy the host family's soup, plov and tea with homemade jam.",
       ru: "Отведайте суп, плов и чай с домашним вареньем от хозяйки дома.",
       ko: "주인 가족이 직접 만든 수프, 플로프와 수제 잼을 곁들인 차를 즐겨 보세요.",
@@ -142,7 +142,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "lunch",
     tier: "premium",
     title: {
-      uz: "{area} restoran terrasasida tushlik",
+      uz: "{area} restoran terrasasida tuşlik",
       en: "Lunch on a restaurant terrace {area}",
       ru: "Обед на террасе ресторана {area}",
       ko: "{area} 레스토랑 테라스에서 점심",
@@ -150,7 +150,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Mittagessen auf einer Restaurantterrasse {area}",
     },
     description: {
-      uz: "To'y oshi, qo'y go'shti kaboblari, mavsumiy salatlar va yangi sharbatlarni tatib ko'ring.",
+      uz: "Töy oşi, qöy göşti kaboblari, mavsumiy salatlar va yangi şarbatlarni tatib köring.",
       en: "Try wedding-style plov, lamb kebabs, seasonal salads and fresh fruit juices.",
       ru: "Попробуйте свадебный плов, кебабы из баранины, сезонные салаты и свежие соки.",
       ko: "잔치식 플로프, 양고기 케밥, 제철 샐러드와 생과일주스를 맛보세요.",
@@ -164,7 +164,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "lunch",
     tier: "premium",
     title: {
-      uz: "{area} tarixiy uy hovlisida tushlik",
+      uz: "{area} tarixiy uy hovlisida tuşlik",
       en: "Lunch in a historic courtyard house {area}",
       ru: "Обед во дворике старинного дома {area}",
       ko: "{area} 전통 가옥 안뜰에서 점심",
@@ -172,7 +172,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Mittagessen im Innenhof eines historischen Hauses {area}",
     },
     description: {
-      uz: "Naqshinkor ayvon ostida qozon kabob, mastava va milliy shirinliklarni tatib ko'ring.",
+      uz: "Naqşinkor ayvon ostida qozon kabob, mastava va milliy şirinliklarni tatib köring.",
       en: "Under a painted veranda, try kazan kebab, mastava rice soup and national sweets.",
       ru: "Под расписной верандой попробуйте казан-кебаб, суп мастава и национальные сладости.",
       ko: "채색된 베란다 아래에서 카잔 케밥, 마스타바 수프와 전통 디저트를 맛보세요.",
@@ -186,7 +186,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "lunch",
     tier: "premium",
     title: {
-      uz: "{area} zamonaviy o'zbek restoranida tushlik",
+      uz: "{area} zamonaviy özbek restoranida tuşlik",
       en: "Lunch at a modern Uzbek restaurant {area}",
       ru: "Обед в современном узбекском ресторане {area}",
       ko: "{area} 모던 우즈베크 레스토랑에서 점심",
@@ -194,7 +194,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Mittagessen in einem modernen usbekischen Restaurant {area}",
     },
     description: {
-      uz: "Zamonaviy talqindagi lag'mon, norin va mahalliy pishloqli salatlarni tatib ko'ring.",
+      uz: "Zamonaviy talqindagi lağmon, norin va mahalliy pişloqli salatlarni tatib köring.",
       en: "Try modern takes on lagman, naryn noodles and salads with local cheese.",
       ru: "Попробуйте лагман, нарын и салаты с местным сыром в современной подаче.",
       ko: "현대적으로 재해석한 라그만, 나린 국수와 현지 치즈 샐러드를 맛보세요.",
@@ -209,7 +209,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "dinner",
     tier: "premium",
     title: {
-      uz: "{area} folklor shousi bilan kechki ovqat",
+      uz: "{area} folklor şousi bilan keçki ovqat",
       en: "Dinner with a folk show {area}",
       ru: "Ужин с фольклорным шоу {area}",
       ko: "{area} 민속 공연과 함께하는 저녁",
@@ -217,7 +217,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Abendessen mit Folkloreshow {area}",
     },
     description: {
-      uz: "Milliy raqs va musiqa ostida tandir go'sht, palov va shirinliklarni tatib ko'ring.",
+      uz: "Milliy raqs va musiqa ostida tandir göşt, palov va şirinliklarni tatib köring.",
       en: "Enjoy tandoor-roasted lamb, plov and desserts while watching national dance and music.",
       ru: "Попробуйте тандыр-гушт, плов и десерты под национальные танцы и музыку.",
       ko: "전통 춤과 음악을 감상하며 화덕 양고기, 플로프와 디저트를 즐겨 보세요.",
@@ -231,7 +231,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "dinner",
     tier: "premium",
     title: {
-      uz: "{area} tomdagi restoranda kechki ovqat",
+      uz: "{area} tomdagi restoranda keçki ovqat",
       en: "Dinner at a rooftop restaurant {area}",
       ru: "Ужин в ресторане на крыше {area}",
       ko: "{area} 루프톱 레스토랑에서 저녁",
@@ -239,7 +239,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Abendessen in einem Dachrestaurant {area}",
     },
     description: {
-      uz: "Shahar manzarasi bilan shashlik assortisi, baliq taomlari va mahalliy vinoni tatib ko'ring.",
+      uz: "Şahar manzarasi bilan şaşlik assortisi, baliq taomlari va mahalliy vinoni tatib köring.",
       en: "With city views, try mixed shashlik, grilled fish and local Uzbek wine.",
       ru: "С видом на город попробуйте шашлычное ассорти, рыбу на гриле и местное вино.",
       ko: "도시 전망과 함께 모둠 샤슬릭, 생선구이와 우즈베키스탄 와인을 맛보세요.",
@@ -253,7 +253,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
     meal: "dinner",
     tier: "premium",
     title: {
-      uz: "{area} restoranda degustatsion kechki ovqat",
+      uz: "{area} restoranda degustatsion keçki ovqat",
       en: "Tasting dinner at a fine restaurant {area}",
       ru: "Дегустационный ужин в ресторане {area}",
       ko: "{area} 고급 레스토랑에서 코스 저녁",
@@ -261,7 +261,7 @@ export const MEAL_TEMPLATES: MealTemplate[] = [
       de: "Degustationsmenü in einem gehobenen Restaurant {area}",
     },
     description: {
-      uz: "Bir necha taomdan iborat menyuda viloyatlarning eng mashhur taomlarini tatib ko'ring.",
+      uz: "Bir neça taomdan iborat menyuda viloyatlarning eng maşhur taomlarini tatib köring.",
       en: "A multi-course menu showcasing signature dishes from Uzbekistan's regions.",
       ru: "Многоблюдное меню с фирменными блюдами разных регионов Узбекистана.",
       ko: "우즈베키스탄 각 지역의 대표 요리를 담은 코스 메뉴를 즐겨 보세요.",

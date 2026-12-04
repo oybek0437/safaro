@@ -9,6 +9,7 @@ import { LANGUAGE_NAMES, BCP47, useI18n } from "@/lib/i18n";
 import { getRecognitionCtor, useRecognitionSupported, useSpeaker, type Recognition } from "@/lib/speech";
 import { Button, Card, CardListSkeleton, PageTitle, SelectField, cx } from "./ui";
 import { useMounted } from "@/lib/store";
+import { toNewUzbek } from "@/lib/uzLatin";
 
 const MAX = 1000;
 
@@ -97,7 +98,9 @@ function TranslatorClient() {
     rec.onresult = (e) => {
       let transcript = "";
       for (let i = 0; i < e.results.length; i++) transcript += e.results[i][0].transcript;
-      setText((start + transcript).slice(0, MAX));
+      // Speech engines still output the old Uzbek alphabet
+      const heard = from === "uz" ? toNewUzbek(transcript) : transcript;
+      setText((start + heard).slice(0, MAX));
     };
     rec.onerror = (e) => {
       setMicError(e.error === "not-allowed" || e.error === "service-not-allowed" ? t("translate.micDenied") : t("translate.micError"));

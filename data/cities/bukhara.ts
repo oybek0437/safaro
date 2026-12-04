@@ -40,7 +40,7 @@ export const bukhara: City = {
       de: "in der Nähe des Kalon-Minaretts",
     },
     {
-      uz: "Eski shahar markazidagi",
+      uz: "Eski şahar markazidagi",
       en: "in the heart of the old town",
       ru: "в центре старого города",
       ko: "구시가지 중심의",
@@ -68,7 +68,7 @@ export const bukhara: City = {
         de: "Festung Ark",
       },
       description: {
-        uz: "Buxoro amirlarining asrlar davomida qarorgohi bo'lgan ulkan qal'a.",
+        uz: "Buxoro amirlarining asrlar davomida qarorgohi bölgan ulkan qal'a.",
         en: "The massive citadel that housed Bukhara's rulers for centuries.",
         ru: "Массивная цитадель, веками служившая резиденцией правителей Бухары.",
         ko: "수백 년 동안 부하라 통치자들의 거처였던 거대한 성채.",
@@ -80,7 +80,7 @@ export const bukhara: City = {
       price: { foreign: 4, local: 1 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Ark — Buxoro hukmdorlari ming yildan ortiq qarorgoh qilgan ulkan qal'a. Bu tepalikda qal'a ilk o'rta asrlardayoq mavjud bo'lgan, biroq bugun ko'rinib turgan devorlarning aksariyati keyingi asrlarda qurilgan. Oxirgi amir bu yerda 1920-yilgacha yashagan; o'sha yili Qizil Armiya shaharni egallab, ichki binolarning katta qismi vayron bo'lgan. Darvozaga olib boruvchi qiya yo'lakka, tiklangan juma masjidiga va taxt hovlisiga e'tibor bering. Bugun qal'a ichida bir nechta muzey ham ishlaydi. Maslahat: kunduzgi issiqdan oldin, ertalab keling.",
+        uz: "Ark — Buxoro hukmdorlari ming yildan ortiq qarorgoh qilgan ulkan qal'a. Bu tepalikda qal'a ilk örta asrlardayoq mavjud bölgan, biroq bugun körinib turgan devorlarning aksariyati keyingi asrlarda qurilgan. Oxirgi amir bu yerda 1920-yilgaça yaşagan; öşa yili Qizil Armiya şaharni egallab, içki binolarning katta qismi vayron bölgan. Darvozaga olib boruvçi qiya yölakka, tiklangan juma masjidiga va taxt hovlisiga e'tibor bering. Bugun qal'a içida bir neçta muzey ham işlaydi. Maslahat: kunduzgi issiqdan oldin, ertalab keling.",
         en: "The Ark is the massive fortress that served as the residence of Bukhara's rulers for over a thousand years. A citadel already stood on this mound in early medieval times, but the walls you see today mostly date from later centuries. The last emir lived here until 1920, when the Red Army captured the city and much of the interior was destroyed. Notice the sloping ramp leading up to the gate, the restored Friday mosque and the throne courtyard. Tip: come in the morning, before the midday heat.",
         ru: "Арк — массивная крепость, более тысячи лет служившая резиденцией правителей Бухары. Цитадель стояла на этом холме уже в раннем Средневековье, но нынешние стены в основном относятся к более поздним векам. Последний эмир жил здесь до 1920 года, когда Красная армия взяла город и большая часть построек внутри была разрушена. Обратите внимание на пологий пандус, ведущий к воротам, восстановленную пятничную мечеть и тронный двор. Сегодня внутри крепости работают музеи. Совет: приходите утром, до полуденной жары.",
         ko: "아르크는 천 년 넘게 부하라 통치자들의 거처였던 거대한 요새입니다. 이 언덕에는 이미 중세 초기부터 성채가 있었지만, 지금 보이는 성벽은 대부분 후대에 지어졌습니다. 마지막 에미르는 1920년까지 이곳에 살았는데, 그해 붉은 군대가 도시를 점령하면서 내부 건물 상당수가 파괴되었습니다. 정문으로 오르는 경사로와 복원된 금요 모스크, 왕좌의 뜰을 눈여겨보세요. 팁: 한낮의 더위를 피해 아침 일찍 방문하세요.",
@@ -99,7 +99,7 @@ export const bukhara: City = {
         de: "Po-i-Kalyan-Ensemble",
       },
       description: {
-        uz: "Minorai Kalon, Kalon masjidi va Mir Arab madrasasidan iborat Buxoroning bosh maydoni.",
+        uz: "Minorai Kalon, Kalon masjidi va Mir Arab madrasasidan iborat Buxoroning boş maydoni.",
         en: "Bukhara's iconic square with the Kalyan Minaret, Kalyan Mosque and Mir-i-Arab Madrasa.",
         ru: "Главная площадь Бухары с минаретом Калян, мечетью Калян и медресе Мири-Араб.",
         ko: "칼랸 미나레트, 칼랸 모스크, 미르이아랍 마드라사가 모인 부하라의 상징적인 광장.",
@@ -111,7 +111,7 @@ export const bukhara: City = {
       price: { foreign: 2, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Poi Kalon «buyukning poyi» degan ma'noni anglatadi: bu Buxoro ramzi bo'lgan Minorai Kalon atrofidagi majmua. Minora 1127-yilda qoraxoniy hukmdor Arslonxon davrida qurilgan, balandligi qariyb 46 metr. Rivoyatlarga ko'ra, hatto Chingizxon ham uni buzdirmagan. Qarshisida XVI asr boshida qayta qurilgan Kalon masjidi va moviy gumbazli Mir Arab madrasasi turibdi; madrasa hozir ham faoliyat yuritadi. Minoradagi naqshinkor g'isht belbog'lariga e'tibor bering. Minorani eski shaharning deyarli istalgan joyidan ko'rish mumkin. Maslahat: kechqurun, maydon yoritilganda yana keling.",
+        uz: "Poi Kalon «buyukning poyi» degan ma'noni anglatadi: bu Buxoro ramzi bölgan Minorai Kalon atrofidagi majmua. Minora 1127-yilda qoraxoniy hukmdor Arslonxon davrida qurilgan, balandligi qariyb 46 metr. Rivoyatlarga köra, hatto Çingizxon ham uni buzdirmagan. Qarşisida XVI asr boşida qayta qurilgan Kalon masjidi va moviy gumbazli Mir Arab madrasasi turibdi; madrasa hozir ham faoliyat yuritadi. Minoradagi naqşinkor ğişt belboğlariga e'tibor bering. Minorani eski şaharning deyarli istalgan joyidan köriş mumkin. Maslahat: keçqurun, maydon yoritilganda yana keling.",
         en: "Po-i-Kalyan, meaning 'foot of the great one', is the ensemble around the Kalyan Minaret, the symbol of Bukhara. The minaret was built in 1127 under the Karakhanid ruler Arslan Khan and rises about 46 metres. Tradition says that even Genghis Khan ordered it spared. Opposite stand the Kalyan Mosque, rebuilt in the early sixteenth century, and the Mir-i-Arab Madrasa with its turquoise domes, still a working religious school. Notice the bands of patterned brickwork on the minaret. Tip: return at dusk, when the square is lit.",
         ru: "Пои-Калян, «подножие великого», — ансамбль вокруг минарета Калян, символа Бухары. Минарет построен в 1127 году при караханидском правителе Арслан-хане, его высота около 46 метров. По преданию, его пощадил даже Чингисхан. Напротив стоят мечеть Калян, перестроенная в начале XVI века, и медресе Мири-Араб с бирюзовыми куполами, которое до сих пор действует как духовное училище. Обратите внимание на узорчатые пояса кирпичной кладки минарета. Его видно почти из любой точки старого города. Совет: вернитесь сюда в сумерках, когда площадь подсвечена.",
         ko: "포이칼랸은 '위대한 것의 발치'라는 뜻으로, 부하라의 상징인 칼랸 미나레트를 중심으로 한 건축 단지입니다. 미나레트는 1127년 카라한 왕조의 아르슬란 칸 시대에 세워졌으며 높이는 약 46미터입니다. 전설에 따르면 칭기즈 칸도 이 탑만은 남겨 두었다고 합니다. 맞은편에는 16세기 초에 재건된 칼랸 모스크와, 지금도 신학교로 운영되는 푸른 돔의 미르이아랍 마드라사가 서 있습니다. 미나레트의 무늬 벽돌 띠를 살펴보세요. 팁: 광장에 조명이 켜지는 해 질 녘에 다시 와 보세요.",
@@ -130,7 +130,7 @@ export const bukhara: City = {
         de: "Lyabi-Haus",
       },
       description: {
-        uz: "Madrasalar va qadimiy tut daraxtlari bilan o'ralgan, eski shaharning jonli hovuz bo'yi maydoni.",
+        uz: "Madrasalar va qadimiy tut daraxtlari bilan öralgan, eski şaharning jonli hovuz böyi maydoni.",
         en: "The old town's lively pool-side square, framed by madrasas and ancient mulberry trees.",
         ru: "Оживлённая площадь у водоёма в сердце старого города, среди медресе и старых шелковиц.",
         ko: "마드라사와 오래된 뽕나무로 둘러싸인 구시가지의 활기찬 연못 광장.",
@@ -142,7 +142,7 @@ export const bukhara: City = {
       price: { foreign: 0, local: 0 },
       interests: ["culture", "food", "history"],
       audio: {
-        uz: "Labi Hovuz «hovuz bo'yi» degani: bu bir paytlar eski Buxoroni suv bilan ta'minlagan hovuzlardan saqlanib qolgan biri atrofidagi soyali maydon. Hovuz 1620-yilda barpo etilgan; uni Ko'kaldosh madrasasi, Nodir Devonbegi xonaqohi va Nodir Devonbegi madrasasi o'rab turadi. Madrasa peshtoqiga e'tibor bering: unda ikki afsonaviy qush va inson yuzli quyosh tasvirlangan. Yaqinida eshagiga mingan Xo'ja Nasriddinning bronza haykali bor. Kechqurunlari bu yer ayniqsa gavjum va jonli bo'ladi. Maslahat: qadimiy tut daraxtlari soyasida choy ichib, hordiq chiqaring.",
+        uz: "Labi Hovuz «hovuz böyi» degani: bu bir paytlar eski Buxoroni suv bilan ta'minlagan hovuzlardan saqlanib qolgan biri atrofidagi soyali maydon. Hovuz 1620-yilda barpo etilgan; uni Kökaldoş madrasasi, Nodir Devonbegi xonaqohi va Nodir Devonbegi madrasasi örab turadi. Madrasa peştoqiga e'tibor bering: unda ikki afsonaviy quş va inson yuzli quyoş tasvirlangan. Yaqinida eşagiga mingan Xöja Nasriddinning bronza haykali bor. Keçqurunlari bu yer ayniqsa gavjum va jonli böladi. Maslahat: qadimiy tut daraxtlari soyasida çoy içib, hordiq çiqaring.",
         en: "Lyabi-Hauz, meaning 'by the pool', is the shaded square around one of the few surviving ponds that once supplied old Bukhara with water. The pool was laid out in 1620 and is framed by the Kukeldash Madrasa, the Nadir Divan-Begi Khanaka and the Nadir Divan-Begi Madrasa. Notice the madrasa's portal: it boldly shows two mythical birds and a sun with a human face. Nearby sits a bronze statue of Nasreddin Hodja on his donkey. Tip: stay for tea under the old mulberry trees.",
         ru: "Ляби-Хауз, «у водоёма», — тенистая площадь вокруг одного из немногих сохранившихся прудов, когда-то снабжавших старую Бухару водой. Водоём устроен в 1620 году; его обрамляют медресе Кукельдаш, а также ханака и медресе Надир-диван-беги. Присмотритесь к порталу медресе: на нём смело изображены две мифические птицы и солнце с человеческим лицом. Рядом стоит бронзовый памятник Ходже Насреддину верхом на ослике. По вечерам здесь особенно многолюдно и оживлённо. Совет: задержитесь и выпейте чаю под старыми тутовыми деревьями.",
         ko: "라비하우즈는 '연못가'라는 뜻으로, 옛 부하라에 물을 공급하던 연못 가운데 몇 안 남은 하나를 둘러싼 그늘진 광장입니다. 연못은 1620년에 조성되었고, 쿠켈다시 마드라사와 나디르 디반베기 하나카, 나디르 디반베기 마드라사가 그 주위를 감싸고 있습니다. 마드라사 정문에는 신화 속 새 두 마리와 사람 얼굴을 한 태양이 그려져 있으니 살펴보세요. 근처에는 당나귀를 탄 나스레딘 호자의 청동상도 있습니다. 팁: 오래된 뽕나무 그늘 아래에서 차 한잔을 즐겨 보세요.",
@@ -161,7 +161,7 @@ export const bukhara: City = {
         de: "Samaniden-Mausoleum",
       },
       description: {
-        uz: "Naqshinkor pishiq g'ishtdan qurilgan, X asrga oid nafis maqbara.",
+        uz: "Naqşinkor pişiq ğiştdan qurilgan, X asrga oid nafis maqbara.",
         en: "An exquisite tenth-century tomb built entirely of patterned baked brick.",
         ru: "Изящная гробница X века, целиком сложенная из узорного жжёного кирпича.",
         ko: "무늬를 넣은 구운 벽돌로만 지은 10세기의 정교한 영묘.",
@@ -173,7 +173,7 @@ export const bukhara: City = {
       price: { foreign: 2, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Somoniylar maqbarasi — Markaziy Osiyodagi islom me'morchiligining saqlanib qolgan eng qadimiy yodgorliklaridan biri. U X asr boshida Somoniylar sulolasining oilaviy maqbarasi sifatida qurilgan va an'anaga ko'ra Buxoroni poytaxt qilgan Ismoil Somoniy nomi bilan bog'lanadi. Gumbazli kichik kub butunlay pishiq g'ishtdan, xuddi to'qilgan savatdek murakkab naqsh bilan terilgan. Quyosh nuri siljigani sari g'isht bo'rtmalari qanday o'zgarishini kuzating. Maqbara shahar markazidagi soyali Somoniylar bog'ida joylashgan. Maslahat: yorug'lik eng iliq bo'ladigan payt, ya'ni kechga yaqin keling.",
+        uz: "Somoniylar maqbarasi — Markaziy Osiyodagi islom me'morçiligining saqlanib qolgan eng qadimiy yodgorliklaridan biri. U X asr boşida Somoniylar sulolasining oilaviy maqbarasi sifatida qurilgan va an'anaga köra Buxoroni poytaxt qilgan Ismoil Somoniy nomi bilan boğlanadi. Gumbazli kiçik kub butunlay pişiq ğiştdan, xuddi töqilgan savatdek murakkab naqş bilan terilgan. Quyoş nuri siljigani sari ğişt börtmalari qanday özgarişini kuzating. Maqbara şahar markazidagi soyali Somoniylar boğida joylaşgan. Maslahat: yoruğlik eng iliq böladigan payt, ya'ni keçga yaqin keling.",
         en: "The Samanid Mausoleum is one of the oldest surviving monuments of Islamic architecture in Central Asia. It was built in the early tenth century as the family tomb of the Samanid dynasty, and tradition links it to Ismail Samani, who made Bukhara his capital. The small domed cube is made entirely of baked brick, laid in intricate patterns that look almost like woven basketwork. Notice how the brick relief changes as the sunlight moves across it. Tip: visit in the late afternoon for the warmest light.",
         ru: "Мавзолей Саманидов — один из древнейших сохранившихся памятников исламской архитектуры в Центральной Азии. Он построен в начале X века как семейная усыпальница династии Саманидов и по традиции связывается с Исмаилом Самани, сделавшим Бухару своей столицей. Небольшой куб под куполом целиком сложен из жжёного кирпича, уложенного сложными узорами, похожими на плетёную корзину. Понаблюдайте, как меняется кирпичный рельеф по мере движения солнца. Мавзолей стоит в тенистом парке Саманидов. Совет: приходите ближе к вечеру, когда свет особенно тёплый.",
         ko: "사만 왕조 영묘는 중앙아시아에 남아 있는 이슬람 건축물 가운데 가장 오래된 것 중 하나입니다. 10세기 초 사만 왕조의 가족 묘로 지어졌으며, 전통적으로 부하라를 수도로 삼은 이스마일 사마니와 연결됩니다. 돔을 얹은 작은 정육면체 건물은 전부 구운 벽돌로 지어졌는데, 마치 바구니를 엮은 듯한 정교한 무늬로 쌓여 있습니다. 햇빛이 움직임에 따라 벽돌의 입체감이 어떻게 달라지는지 지켜보세요. 팁: 빛이 가장 따뜻한 늦은 오후에 방문하세요.",
@@ -184,7 +184,7 @@ export const bukhara: City = {
     {
       id: "bukhara-chor-minor",
       name: {
-        uz: "Chor Minor",
+        uz: "Çor Minor",
         en: "Chor Minor",
         ru: "Чор-Минор",
         ko: "초르 미노르",
@@ -192,7 +192,7 @@ export const bukhara: City = {
         de: "Chor Minor",
       },
       description: {
-        uz: "Moviy gumbazli to'rt minorasi bilan mashhur, tor ko'chalarga yashiringan o'ziga xos bino.",
+        uz: "Moviy gumbazli tört minorasi bilan maşhur, tor köçalarga yaşiringan öziga xos bino.",
         en: "A quirky gatehouse with four turquoise-domed towers, tucked away in quiet residential lanes.",
         ru: "Необычное здание с четырьмя башнями под бирюзовыми куполами, спрятанное в тихих жилых улочках.",
         ko: "조용한 주택가 골목에 숨은, 푸른 돔을 얹은 네 개의 탑이 있는 독특한 건물.",
@@ -204,7 +204,7 @@ export const bukhara: City = {
       price: { foreign: 1, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Chor Minor «to'rt minora» degani: bu Labi Hovuzning sharqidagi turar-joy ko'chalari orasiga yashiringan kichik va o'ziga xos bino. U 1807-yilda badavlat savdogar Xalifa Niyozqul tomonidan madrasa darvozaxonasi sifatida qurilgan; madrasaning o'zidan deyarli hech narsa qolmagan. To'rtta minorasi moviy gumbazlar bilan yopilgan va har biri biroz boshqacha bezatilgan. E'tibor bering: bu minoralar hech qachon haqiqiy azon minorasi bo'lmagan. Bino Buxoroning eng ko'p suratga olinadigan joylaridan biri. Maslahat: ichkaridagi esdalik do'koni odatda kichik haq evaziga tomga chiqishga ruxsat beradi.",
+        uz: "Çor Minor «tört minora» degani: bu Labi Hovuzning şarqidagi turar-joy köçalari orasiga yaşiringan kiçik va öziga xos bino. U 1807-yilda badavlat savdogar Xalifa Niyozqul tomonidan madrasa darvozaxonasi sifatida qurilgan; madrasaning özidan deyarli heç narsa qolmagan. Törtta minorasi moviy gumbazlar bilan yopilgan va har biri biroz boşqaça bezatilgan. E'tibor bering: bu minoralar heç qaçon haqiqiy azon minorasi bölmagan. Bino Buxoroning eng köp suratga olinadigan joylaridan biri. Maslahat: içkaridagi esdalik dökoni odatda kiçik haq evaziga tomga çiqişga ruxsat beradi.",
         en: "Chor Minor, meaning 'four minarets', is a small, playful building hidden among the residential lanes east of Lyabi-Hauz. It was built in 1807 by a wealthy merchant, Khalif Niyaz-kul, as the gatehouse of a madrasa that has since almost entirely disappeared. Its four towers are crowned with turquoise domes, and each one is decorated a little differently. Notice that the towers were never used as true minarets. Tip: the souvenir shop inside often lets visitors climb up to the roof for a small fee.",
         ru: "Чор-Минор, «четыре минарета», — небольшое необычное здание, спрятанное среди жилых улочек к востоку от Ляби-Хауза. Его построил в 1807 году богатый купец Халиф Ниязкул как привратное здание медресе, от которого сегодня почти ничего не осталось. Четыре башни увенчаны бирюзовыми куполами, и каждая из них украшена немного по-своему. Обратите внимание: башни никогда не служили настоящими минаретами. Это одно из самых фотографируемых мест Бухары. Совет: в сувенирной лавке внутри обычно за небольшую плату разрешают подняться на крышу.",
         ko: "초르 미노르는 '네 개의 미나레트'라는 뜻으로, 라비하우즈 동쪽 주택가 골목 사이에 숨어 있는 작고 독특한 건물입니다. 1807년 부유한 상인 할리프 니야즈쿨이 마드라사의 정문 건물로 세웠는데, 마드라사 본체는 지금 거의 남아 있지 않습니다. 네 개의 탑은 푸른 돔을 이고 있으며, 각각 장식이 조금씩 다릅니다. 이 탑들이 실제 미나레트로 쓰인 적은 없다는 점도 흥미롭습니다. 팁: 내부 기념품 가게에서 소액을 내면 보통 지붕에 올라가 볼 수 있습니다.",
@@ -223,7 +223,7 @@ export const bukhara: City = {
         de: "Palast Sitorai Mohi-Hosa",
       },
       description: {
-        uz: "Buxoroning so'nggi amiri qurdirgan, sharq va g'arb uslublari uyg'unlashgan yozgi saroy.",
+        uz: "Buxoroning sönggi amiri qurdirgan, şarq va ğarb uslublari uyğunlaşgan yozgi saroy.",
         en: "The last emir's summer palace, blending Eastern craftsmanship with Russian and European styles.",
         ru: "Летний дворец последнего эмира, сочетающий восточное мастерство с русским и европейским стилем.",
         ko: "동양의 장인 기술과 러시아·유럽 양식이 어우러진 마지막 에미르의 여름 궁전.",
@@ -235,7 +235,7 @@ export const bukhara: City = {
       price: { foreign: 4, local: 1 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Sitorai Mohi Xosa — taxminan «oy va yulduzlar saroyi» — Buxoroning so'nggi amiri Olimxonning yozgi qarorgohi bo'lgan. XX asr boshida, eski shahardan bir necha kilometr shimolda qurilgan bu saroyda rus va yevropa uslublari an'anaviy Buxoro hunarmandchiligi bilan uyg'unlashgan. Ko'zgular fonidagi nafis o'ymakor ganch bilan bezatilgan Oq zalga hamda kashtali so'zana va chinni buyumlar namoyish etilgan xonalarga e'tibor bering. Bog'da tovuslar sayr qiladi. Maslahat: markazdan taksida keling va bog' bilan birga taxminan ikki soat ajrating.",
+        uz: "Sitorai Mohi Xosa — taxminan «oy va yulduzlar saroyi» — Buxoroning sönggi amiri Olimxonning yozgi qarorgohi bölgan. XX asr boşida, eski şahardan bir neça kilometr şimolda qurilgan bu saroyda rus va yevropa uslublari an'anaviy Buxoro hunarmandçiligi bilan uyğunlaşgan. Közgular fonidagi nafis öymakor ganç bilan bezatilgan Oq zalga hamda kaştali sözana va çinni buyumlar namoyiş etilgan xonalarga e'tibor bering. Boğda tovuslar sayr qiladi. Maslahat: markazdan taksida keling va boğ bilan birga taxminan ikki soat ajrating.",
         en: "Sitorai Mohi-Hosa, roughly 'palace of moon and stars', was the summer residence of Alim Khan, the last emir of Bukhara. Built in the early twentieth century, a few kilometres north of the old town, it blends Russian and European styles with traditional Bukharan craftsmanship. Notice the White Hall, covered in delicate carved plaster set against mirrors, and the rooms displaying embroidered suzani and porcelain. Peacocks roam the gardens. Tip: take a taxi from the centre and allow about two hours, including the garden.",
         ru: "Ситораи Мохи-Хоса, примерно «дворец луны и звёзд», — летняя резиденция последнего бухарского эмира Алим-хана. Построенный в начале XX века в нескольких километрах к северу от старого города, дворец сочетает русский и европейский стили с традиционным бухарским мастерством. Обратите внимание на Белый зал с тончайшей резьбой по ганчу на фоне зеркал и на залы с вышитыми сюзане и фарфором. В саду гуляют павлины. Совет: доберитесь из центра на такси и заложите около двух часов вместе с садом.",
         ko: "시토라이 모히호사는 대략 '달과 별의 궁전'이라는 뜻으로, 부하라의 마지막 에미르 알림 칸의 여름 별궁이었습니다. 20세기 초 구시가지에서 몇 킬로미터 북쪽에 지어졌으며, 러시아와 유럽 양식에 부하라 전통 장인 기술이 어우러져 있습니다. 거울을 배경으로 섬세한 석고 조각이 가득한 '하얀 홀'과, 자수 수자니와 도자기를 전시한 방들을 눈여겨보세요. 정원에는 공작새들이 거닙니다. 팁: 시내에서 택시를 타고 가서 정원까지 포함해 두 시간 정도 여유를 두세요.",

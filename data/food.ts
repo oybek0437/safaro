@@ -12,7 +12,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "restaurant",
     areaIndex: 0,
     name: {
-      uz: "{area} an'anaviy choyxona",
+      uz: "{area} an'anaviy çoyxona",
       en: "Traditional teahouse {area}",
       ru: "Традиционная чайхана {area}",
       ko: "{area} 전통 찻집",
@@ -20,7 +20,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Traditionelles Teehaus {area}",
     },
     description: {
-      uz: "Qozonda damlangan palov, ko'k choy va so'rida dam olish — mahalliy hayotning asl ta'mi.",
+      uz: "Qozonda damlangan palov, kök çoy va sörida dam oliş — mahalliy hayotning asl ta'mi.",
       en: "Cauldron-cooked plov, green tea and low topchan platforms — a real taste of local life.",
       ru: "Плов из казана, зелёный чай и топчаны — настоящий вкус местной жизни.",
       ko: "가마솥에 지은 플로프와 녹차, 평상 자리에서 현지인의 일상을 맛보세요.",
@@ -35,7 +35,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "restaurant",
     areaIndex: 1,
     name: {
-      uz: "{area} osh markazi",
+      uz: "{area} oş markazi",
       en: "Plov centre {area}",
       ru: "Плов-центр {area}",
       ko: "{area} 플로프 전문점",
@@ -43,7 +43,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Plov-Zentrum {area}",
     },
     description: {
-      uz: "Katta qozonlarda pishgan palov tushgacha tortiladi, yonida achchiq-chuchuk va issiq non.",
+      uz: "Katta qozonlarda pişgan palov tuşgaça tortiladi, yonida aççiq-çuçuk va issiq non.",
       en: "Huge cauldrons of plov served until lunchtime, with tomato-onion salad and fresh bread.",
       ru: "Плов из огромных казанов до обеда, салат ачик-чучук и свежая лепёшка.",
       ko: "점심 무렵까지 큰 가마솥에서 퍼 주는 플로프와 토마토 양파 샐러드, 갓 구운 빵.",
@@ -58,7 +58,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "restaurant",
     areaIndex: 2,
     name: {
-      uz: "{area} oilaviy oshxona",
+      uz: "{area} oilaviy oşxona",
       en: "Family canteen {area}",
       ru: "Семейная столовая {area}",
       ko: "{area} 가정식 식당",
@@ -66,7 +66,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Familiengaststätte {area}",
     },
     description: {
-      uz: "Qo'lda cho'zilgan lag'mon, sho'rva va manti — arzon va to'yimli uy taomlari.",
+      uz: "Qölda çözilgan lağmon, şörva va manti — arzon va töyimli uy taomlari.",
       en: "Hand-pulled lagman, shurpa soup and manti — cheap, hearty home-style cooking.",
       ru: "Лагман ручной тяжки, шурпа и манты — недорогая и сытная домашняя кухня.",
       ko: "손으로 뽑은 라그만, 슈르파 수프, 만티 등 저렴하고 푸짐한 가정식.",
@@ -81,7 +81,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "restaurant",
     areaIndex: 3,
     name: {
-      uz: "{area} somsa va shashlik oshxonasi",
+      uz: "{area} somsa va şaşlik oşxonasi",
       en: "Samsa and shashlik grill {area}",
       ru: "Шашлычная с самсой {area}",
       ko: "{area} 삼사·샤슬릭 그릴집",
@@ -89,7 +89,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Samsa- und Schaschlik-Grill {area}",
     },
     description: {
-      uz: "Tandirda yopilgan somsa va cho'g'da pishgan shashlik, piyoz va non bilan.",
+      uz: "Tandirda yopilgan somsa va çöğda pişgan şaşlik, piyoz va non bilan.",
       en: "Tandoor-baked samsa and charcoal-grilled shashlik skewers, served with onions and bread.",
       ru: "Самса из тандыра и шашлык на углях с луком и лепёшкой.",
       ko: "탄두르에 구운 삼사와 숯불 샤슬릭 꼬치를 양파, 빵과 함께 즐겨요.",
@@ -104,7 +104,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "restaurant",
     areaIndex: 4,
     name: {
-      uz: "{area} bozor oshxonalari",
+      uz: "{area} bozor oşxonalari",
       en: "Bazaar food stalls {area}",
       ru: "Базарные закусочные {area}",
       ko: "{area} 시장 먹거리 노점",
@@ -112,7 +112,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Garküchen am Basar {area}",
     },
     description: {
-      uz: "Norin, qozon kabob, chuchvara va yangi mevalar — tez, arzon va xalqona.",
+      uz: "Norin, qozon kabob, çuçvara va yangi mevalar — tez, arzon va xalqona.",
       en: "Norin, kazan kebab, chuchvara dumplings and fresh fruit — quick, cheap and full of local life.",
       ru: "Нарын, казан-кабоб, чучвара и свежие фрукты — быстро, дёшево и по-местному.",
       ko: "나린, 카잔 케밥, 추츠바라 만두와 신선한 과일을 빠르고 저렴하게 맛보세요.",
@@ -137,7 +137,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Tandyr-Bäckerei {area}",
     },
     description: {
-      uz: "Tandirdan endigina uzilgan issiq non, qatlama patir va bir choynak ko'k choy.",
+      uz: "Tandirdan endigina uzilgan issiq non, qatlama patir va bir çoynak kök çoy.",
       en: "Hot bread straight from the clay oven, flaky patir and a pot of green tea.",
       ru: "Горячие лепёшки прямо из тандыра, слоёный патыр и чайник зелёного чая.",
       ko: "화덕에서 갓 꺼낸 따끈한 논과 바삭한 파티르, 녹차 한 주전자.",
@@ -152,7 +152,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "cafe",
     areaIndex: 1,
     name: {
-      uz: "{area} kichik qahvaxona",
+      uz: "{area} kiçik qahvaxona",
       en: "Small coffee spot {area}",
       ru: "Небольшая кофейня {area}",
       ko: "{area} 작은 커피숍",
@@ -160,7 +160,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Kleines Café {area}",
     },
     description: {
-      uz: "Arzon kapuchino, choy va pishiriqlar — sayr orasida qisqa dam olish uchun qulay.",
+      uz: "Arzon kapuçino, çoy va pişiriqlar — sayr orasida qisqa dam oliş uçun qulay.",
       en: "Affordable cappuccino, tea and pastries — a handy break between sightseeing stops.",
       ru: "Недорогой капучино, чай и выпечка — удобная передышка между экскурсиями.",
       ko: "저렴한 카푸치노와 차, 페이스트리로 관광 중 잠시 쉬어 가기 좋아요.",
@@ -175,7 +175,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "cafe",
     areaIndex: 2,
     name: {
-      uz: "{area} muzqaymoq va shirinliklar kafesi",
+      uz: "{area} muzqaymoq va şirinliklar kafesi",
       en: "Ice-cream and dessert café {area}",
       ru: "Кафе-мороженое {area}",
       ko: "{area} 아이스크림·디저트 카페",
@@ -198,7 +198,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "cafe",
     areaIndex: 3,
     name: {
-      uz: "{area} lavash va donar kafesi",
+      uz: "{area} lavaş va donar kafesi",
       en: "Lavash and doner snack bar {area}",
       ru: "Кафе с лавашом и донером {area}",
       ko: "{area} 라바시·케밥 스낵바",
@@ -206,7 +206,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Lavash- und Döner-Imbiss {area}",
     },
     description: {
-      uz: "Tez tayyorlanadigan lavash, donar va xot-dog — yo'l-yo'lakay arzon tamaddi.",
+      uz: "Tez tayyorlanadigan lavaş, donar va xot-dog — yöl-yölakay arzon tamaddi.",
       en: "Quick lavash wraps, doner and hot dogs — a cheap bite on the go.",
       ru: "Лаваш, донер и хот-доги на скорую руку — недорогой перекус на ходу.",
       ko: "빠르게 나오는 라바시 랩, 도네르 케밥, 핫도그로 간단하고 저렴하게.",
@@ -221,7 +221,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "cafe",
     areaIndex: 4,
     name: {
-      uz: "{area} sharbat va meva bari",
+      uz: "{area} şarbat va meva bari",
       en: "Juice and fruit bar {area}",
       ru: "Фреш-бар {area}",
       ko: "{area} 생과일주스 바",
@@ -229,7 +229,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Saft- und Obstbar {area}",
     },
     description: {
-      uz: "Yangi siqilgan anor, sabzi va apelsin sharbati hamda mavsumiy mevali smuzilar.",
+      uz: "Yangi siqilgan anor, sabzi va apelsin şarbati hamda mavsumiy mevali smuzilar.",
       en: "Freshly squeezed pomegranate, carrot and orange juice, plus seasonal fruit smoothies.",
       ru: "Свежевыжатый гранатовый, морковный и апельсиновый сок, сезонные фруктовые смузи.",
       ko: "갓 짜낸 석류·당근·오렌지 주스와 제철 과일 스무디.",
@@ -254,7 +254,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Usbekisches Gourmetrestaurant im restaurierten Innenhof {area}",
     },
     description: {
-      uz: "Qadimiy savdogar uyi hovlisida nafis tortilgan palov, qo'y go'shti taomlari va mahalliy vinolar.",
+      uz: "Qadimiy savdogar uyi hovlisida nafis tortilgan palov, qöy göşti taomlari va mahalliy vinolar.",
       en: "Elegantly plated plov, lamb specialities and local wines in a historic merchant courtyard.",
       ru: "Изысканная подача плова, блюда из баранины и местные вина в старинном купеческом дворе.",
       ko: "옛 상인 저택 안뜰에서 우아하게 담아낸 플로프, 양고기 요리와 현지 와인을 즐기세요.",
@@ -277,7 +277,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Dachterrassen-Restaurant {area}",
     },
     description: {
-      uz: "Quyosh botishini tomosha qilib, shashlik, salatlar va salqin ichimliklardan bahramand bo'ling.",
+      uz: "Quyoş botişini tomoşa qilib, şaşlik, salatlar va salqin içimliklardan bahramand böling.",
       en: "Watch the sunset over the city with grilled kebabs, fresh salads and cold drinks.",
       ru: "Закат над городом, шашлык на углях, свежие салаты и прохладные напитки.",
       ko: "도시 위로 지는 노을을 보며 숯불 케밥과 샐러드, 시원한 음료를 즐기세요.",
@@ -292,7 +292,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "restaurant",
     areaIndex: 2,
     name: {
-      uz: "{area} folklor shou dasturli restoran",
+      uz: "{area} folklor şou dasturli restoran",
       en: "Restaurant with folk music and dance show {area}",
       ru: "Ресторан с фольклорной программой {area}",
       ko: "{area} 민속 공연 레스토랑",
@@ -300,7 +300,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Restaurant mit Folkloreshow {area}",
     },
     description: {
-      uz: "Ko'p taomli kechki ziyofat davomida jonli milliy musiqa, raqslar va liboslar namoyishi.",
+      uz: "Köp taomli keçki ziyofat davomida jonli milliy musiqa, raqslar va liboslar namoyişi.",
       en: "Live folk music, dancers and a costume show accompany a multi-course Uzbek dinner.",
       ru: "Живая народная музыка, танцы и показ костюмов во время узбекского ужина из нескольких блюд.",
       ko: "여러 코스의 우즈베크 만찬과 함께 전통 음악, 춤, 의상 쇼가 펼쳐집니다.",
@@ -346,7 +346,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Restaurant mit Degustationsmenü {area}",
     },
     description: {
-      uz: "Oshpaz turli viloyatlar taomlaridan 6–8 taomli degustatsiya menyusi va vino yoki choy juftligini taklif etadi.",
+      uz: "Oşpaz turli viloyatlar taomlaridan 6–8 taomli degustatsiya menyusi va vino yoki çoy juftligini taklif etadi.",
       en: "A chef-led 6–8 course journey through regional Uzbek dishes, with wine or tea pairing.",
       ru: "Дегустационный сет из 6–8 блюд разных регионов Узбекистана с винным или чайным сопровождением.",
       ko: "우즈베키스탄 각 지역 요리로 구성한 6~8코스 테이스팅 메뉴와 와인 또는 차 페어링.",
@@ -371,7 +371,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Specialty-Coffee-Café {area}",
     },
     description: {
-      uz: "Yangi qovurilgan donlardan barista tayyorlagan filtr qahva, espresso va sariyog'li kruassanlar.",
+      uz: "Yangi qovurilgan donlardan barista tayyorlagan filtr qahva, espresso va sariyoğli kruassanlar.",
       en: "Expertly brewed pour-over and espresso from freshly roasted beans, with buttery croissants.",
       ru: "Пуровер и эспрессо из свежеобжаренного зерна от опытных бариста и сливочные круассаны.",
       ko: "갓 로스팅한 원두로 바리스타가 내린 핸드드립과 에스프레소, 버터 크루아상.",
@@ -394,7 +394,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Feine Konditorei {area}",
     },
     description: {
-      uz: "Fransuzcha pirojnoelar, mevali tortlar va yong'oqli milliy shirinliklar xushbo'y choy bilan.",
+      uz: "Fransuzça pirojnoelar, mevali tortlar va yonğoqli milliy şirinliklar xuşböy çoy bilan.",
       en: "French-style pastries, fruit tarts and nutty Uzbek sweets served with fragrant tea or coffee.",
       ru: "Французские пирожные, фруктовые тарты и узбекские сладости с орехами к ароматному чаю.",
       ko: "프랑스식 페이스트리, 과일 타르트, 견과류 우즈베크 디저트를 향긋한 차와 함께.",
@@ -409,7 +409,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "cafe",
     areaIndex: 2,
     name: {
-      uz: "{area} sharqona shirinliklar bilan choy saloni",
+      uz: "{area} şarqona şirinliklar bilan çoy saloni",
       en: "Tea salon with oriental sweets {area}",
       ru: "Чайный салон с восточными сладостями {area}",
       ko: "{area} 동양 디저트 티살롱",
@@ -417,7 +417,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Teesalon mit orientalischen Süßigkeiten {area}",
     },
     description: {
-      uz: "Saralangan ko'k va qora choylar navvot, holva va parvarda bilan tortiladi.",
+      uz: "Saralangan kök va qora çoylar navvot, holva va parvarda bilan tortiladi.",
       en: "Fine green and black teas served with navat crystal sugar, halva and parvarda candies.",
       ru: "Отборные зелёные и чёрные чаи с наватом, халвой и парвардой.",
       ko: "엄선한 녹차와 홍차를 나바트 설탕, 할바, 파르바르다 사탕과 함께.",
@@ -432,7 +432,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
     type: "cafe",
     areaIndex: 3,
     name: {
-      uz: "{area} bog'li ayvon kafesi",
+      uz: "{area} boğli ayvon kafesi",
       en: "Garden terrace café {area}",
       ru: "Кафе с садовой террасой {area}",
       ko: "{area} 정원 테라스 카페",
@@ -440,7 +440,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Gartenterrassen-Café {area}",
     },
     description: {
-      uz: "Tok va mevali daraxtlar soyasida uy limonadi, salatlar va kun bo'yi nonushta.",
+      uz: "Tok va mevali daraxtlar soyasida uy limonadi, salatlar va kun böyi nonuşta.",
       en: "Homemade lemonade, salads and all-day breakfast in the shade of vines and fruit trees.",
       ru: "Домашний лимонад, салаты и завтраки весь день в тени виноградника и фруктовых деревьев.",
       ko: "포도 넝쿨과 과일나무 그늘 아래서 즐기는 수제 레모네이드, 샐러드, 올데이 브런치.",
@@ -463,7 +463,7 @@ export const FOOD_TEMPLATES: FoodTemplate[] = [
       de: "Design-Café {area}",
     },
     description: {
-      uz: "Suzana va kulolchilik naqshlaridan ilhomlangan interyer, mualliflik ichimliklari va desertlar.",
+      uz: "Suzana va kulolçilik naqşlaridan ilhomlangan interyer, mualliflik içimliklari va desertlar.",
       en: "Interiors inspired by suzani and ceramics, with signature drinks and artful desserts.",
       ru: "Интерьер в мотивах сюзане и керамики, авторские напитки и красивые десерты.",
       ko: "수자니와 도자기에서 영감을 받은 인테리어, 시그니처 음료와 감각적인 디저트.",

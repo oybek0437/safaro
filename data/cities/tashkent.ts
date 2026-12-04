@@ -3,7 +3,7 @@ import type { City } from "../types";
 export const tashkent: City = {
   id: "tashkent",
   name: {
-    uz: "Toshkent",
+    uz: "Toşkent",
     en: "Tashkent",
     ru: "Ташкент",
     ko: "타슈켄트",
@@ -16,7 +16,7 @@ export const tashkent: City = {
   costFactor: 1.15,
   areas: [
     {
-      uz: "Chorsu bozori yaqinidagi",
+      uz: "Çorsu bozori yaqinidagi",
       en: "near Chorsu Bazaar",
       ru: "рядом с базаром Чорсу",
       ko: "초르수 시장 근처",
@@ -48,7 +48,7 @@ export const tashkent: City = {
       de: "im Stadtbezirk Yunusobod",
     },
     {
-      uz: "Sayilgoh ko'chasidagi",
+      uz: "Sayilgoh köçasidagi",
       en: "on Sayilgoh Street",
       ru: "на улице Сайилгох",
       ko: "사일고흐 거리의",
@@ -68,7 +68,7 @@ export const tashkent: City = {
         de: "Hazrati-Imam-Komplex",
       },
       description: {
-        uz: "Eski shahardagi muqaddas majmua, unda qadimiy Usmon Qur'oni saqlanadi.",
+        uz: "Eski şahardagi muqaddas majmua, unda qadimiy Usmon Qur'oni saqlanadi.",
         en: "The holy heart of the old city, home to the ancient Uthman Quran.",
         ru: "Святыня старого города, где хранится древний Коран Усмана.",
         ko: "고대 우스만 꾸란을 소장한 구시가지의 성스러운 중심지입니다.",
@@ -80,7 +80,7 @@ export const tashkent: City = {
       price: { foreign: 3, local: 1 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Hazrati Imom majmuasi eski Toshkentning ma'naviy markazi hisoblanadi. U X asrda yashagan olim va shoir Abu Bakr Qaffol Shoshiy maqbarasi atrofida shakllangan. Majmuaga XVI asrga oid Baroqxon madrasasi hamda 2007-yilda qurilgan, ikki baland minorali Hazrati Imom masjidi kiradi. Eng katta xazina Muyi Muborak madrasasidagi kutubxona-muzeyda saqlanadi: an'anaga ko'ra xalifa Usmon nomi bilan bog'liq qadimiy Qur'on. Masjidning naqshinkor yog'och ustunlariga e'tibor bering. Ichkariga kirishdan oldin yelka va tizzalarni yopadigan kiyim kiying.",
+        uz: "Hazrati Imom majmuasi eski Toşkentning ma'naviy markazi hisoblanadi. U X asrda yaşagan olim va şoir Abu Bakr Qaffol Şoşiy maqbarasi atrofida şakllangan. Majmuaga XVI asrga oid Baroqxon madrasasi hamda 2007-yilda qurilgan, ikki baland minorali Hazrati Imom masjidi kiradi. Eng katta xazina Muyi Muborak madrasasidagi kutubxona-muzeyda saqlanadi: an'anaga köra xalifa Usmon nomi bilan boğliq qadimiy Qur'on. Masjidning naqşinkor yoğoç ustunlariga e'tibor bering. Içkariga kirişdan oldin yelka va tizzalarni yopadigan kiyim kiying.",
         en: "Hazrati Imam is the spiritual heart of old Tashkent. The complex grew around the tomb of Abu Bakr Kaffal Shashi, a tenth-century scholar and poet, and includes the sixteenth-century Barak-Khan Madrasa and the Hazrati Imam Mosque, built in 2007 with two tall minarets. The real treasure lies in the library museum of the Muyi Muborak Madrasa: an ancient Quran traditionally linked to Caliph Uthman. Look closely at the carved wooden columns of the mosque. Before entering, dress modestly, covering your shoulders and knees.",
         ru: "Комплекс Хазрати Имам — духовное сердце старого Ташкента. Он сложился вокруг мавзолея Абу Бакра Каффаля Шаши, учёного и поэта X века. В ансамбль входят медресе Барак-хана XVI века и мечеть Хазрати Имам с двумя высокими минаретами, построенная в 2007 году. Главное сокровище хранится в библиотеке-музее медресе Муйи Муборак: древний Коран, который по преданию связывают с халифом Усманом. Обратите внимание на резные деревянные колонны мечети. Перед входом наденьте одежду, закрывающую плечи и колени.",
         ko: "하즈라티 이맘 단지는 타슈켄트 구시가지의 정신적 중심지입니다. 10세기 학자이자 시인인 아부 바크르 카팔 샤시의 영묘를 중심으로 형성되었으며, 16세기에 지어진 바락칸 마드라사와 2007년에 세워진 두 개의 높은 첨탑을 가진 하즈라티 이맘 모스크가 있습니다. 가장 귀한 보물은 무이 무바락 마드라사의 도서관 박물관에 있는 고대 꾸란으로, 전통적으로 칼리프 우스만과 연결됩니다. 모스크의 나무 기둥 조각도 눈여겨보세요. 어깨와 무릎을 가리는 옷을 입으세요.",
@@ -91,7 +91,7 @@ export const tashkent: City = {
     {
       id: "tashkent-chorsu-bazaar",
       name: {
-        uz: "Chorsu bozori",
+        uz: "Çorsu bozori",
         en: "Chorsu Bazaar",
         ru: "Базар Чорсу",
         ko: "초르수 시장",
@@ -111,7 +111,7 @@ export const tashkent: City = {
       price: { foreign: 0, local: 0 },
       interests: ["food", "culture"],
       audio: {
-        uz: "Chorsu bozori Toshkentning eng mashhur bozori bo'lib, asrlar davomida eski shahar markazida joylashgan. Nomi forschadan olingan bo'lib, to'rt suv, ya'ni chorraha ma'nosini beradi: bu yerda qadimda karvon yo'llari kesishgan. Bugun savdo sovet davrida qurilgan ulkan moviy gumbaz ostida qizg'in davom etadi. Doira shaklidagi zallardagi ziravorlar, quruq mevalar, yong'oqlar va qazi rastalariga, tashqarida esa issiq non sotuvchilarga e'tibor bering. Bozorga eng gavjum payt, ya'ni ertalab boring, xushmuomalalik bilan savdolashing va sumkangizni ehtiyot qiling.",
+        uz: "Çorsu bozori Toşkentning eng maşhur bozori bölib, asrlar davomida eski şahar markazida joylaşgan. Nomi forsçadan olingan bölib, tört suv, ya'ni çorraha ma'nosini beradi: bu yerda qadimda karvon yöllari kesişgan. Bugun savdo sovet davrida qurilgan ulkan moviy gumbaz ostida qizğin davom etadi. Doira şaklidagi zallardagi ziravorlar, quruq mevalar, yonğoqlar va qazi rastalariga, taşqarida esa issiq non sotuvçilarga e'tibor bering. Bozorga eng gavjum payt, ya'ni ertalab boring, xuşmuomalalik bilan savdolaşing va sumkangizni ehtiyot qiling.",
         en: "Chorsu Bazaar is Tashkent's most famous market and has stood in the old city for centuries. Its name comes from Persian and means 'four streams', in other words a crossroads, a reminder of the caravan routes that once met here. Today the trading happens under a huge turquoise dome built in Soviet times. Notice the circular halls of spices, dried fruits, nuts and horse-meat sausage, and the fresh round bread sold outside. Come in the morning when it is busiest, bargain politely, and keep an eye on your bag.",
         ru: "Чорсу — самый известный базар Ташкента, который веками находится в старом городе. Название пришло из персидского и означает «четыре потока», то есть перекрёсток: когда-то здесь сходились караванные пути. Сегодня торговля кипит под огромным бирюзовым куполом, построенным в советское время. Обратите внимание на круглые ряды со специями, сухофруктами, орехами и конской колбасой казы, а снаружи — на свежие круглые лепёшки. Приходите утром, когда здесь оживлённее всего и товар свежее, вежливо торгуйтесь и следите за сумкой.",
         ko: "초르수 시장은 수백 년 동안 구시가지를 지켜 온 타슈켄트에서 가장 유명한 시장입니다. 이름은 페르시아어로 '네 개의 물줄기', 즉 교차로를 뜻하며, 옛날 대상들의 길이 이곳에서 만났습니다. 오늘날에는 소련 시대에 지어진 거대한 청록색 돔 아래에서 활기찬 거래가 이어집니다. 둥근 홀에 늘어선 향신료, 말린 과일, 견과류, 말고기 소시지 카지와 밖에서 파는 갓 구운 둥근 빵을 눈여겨보세요. 가장 붐비는 아침에 방문하고, 정중하게 흥정하며 가방을 잘 챙기세요.",
@@ -122,7 +122,7 @@ export const tashkent: City = {
     {
       id: "tashkent-kukeldash-madrasa",
       name: {
-        uz: "Ko'kaldosh madrasasi",
+        uz: "Kökaldoş madrasasi",
         en: "Kukeldash Madrasa",
         ru: "Медресе Кукельдаш",
         ko: "쿠켈다시 마드라사",
@@ -130,7 +130,7 @@ export const tashkent: City = {
         de: "Kukeldasch-Medrese",
       },
       description: {
-        uz: "Chorsu bozori tepasida qad rostlagan XVI asrga oid ulkan madrasa.",
+        uz: "Çorsu bozori tepasida qad rostlagan XVI asrga oid ulkan madrasa.",
         en: "A grand sixteenth-century madrasa rising above Chorsu Bazaar.",
         ru: "Величественное медресе XVI века, возвышающееся над базаром Чорсу.",
         ko: "초르수 시장 위로 우뚝 솟은 16세기의 웅장한 마드라사입니다.",
@@ -142,7 +142,7 @@ export const tashkent: City = {
       price: { foreign: 1, local: 0.5 },
       interests: ["history", "culture"],
       audio: {
-        uz: "Ko'kaldosh madrasasi Toshkentdagi eng katta va mashhur madrasalardan biri bo'lib, Chorsu bozori tepasidagi tepalikda qad rostlagan. U XVI asrda Shayboniylar davrida Ko'kaldosh laqabli vazir tomonidan qurilgan. Asrlar davomida bino karvonsaroy, hatto qal'a vazifasini ham o'tagan, zilzilalarda bir necha bor shikastlanib, keyin qayta tiklangan. Moviy koshinlar bilan bezatilgan baland g'isht peshtoqqa va talabalar hujralari joylashgan sokin hovliga e'tibor bering. Madrasa hozir ham faoliyat yuritadi, shuning uchun odob bilan kiring va tashrifni bozor bilan birga rejalashtiring.",
+        uz: "Kökaldoş madrasasi Toşkentdagi eng katta va maşhur madrasalardan biri bölib, Çorsu bozori tepasidagi tepalikda qad rostlagan. U XVI asrda Şayboniylar davrida Kökaldoş laqabli vazir tomonidan qurilgan. Asrlar davomida bino karvonsaroy, hatto qal'a vazifasini ham ötagan, zilzilalarda bir neça bor şikastlanib, keyin qayta tiklangan. Moviy koşinlar bilan bezatilgan baland ğişt peştoqqa va talabalar hujralari joylaşgan sokin hovliga e'tibor bering. Madrasa hozir ham faoliyat yuritadi, şuning uçun odob bilan kiring va taşrifni bozor bilan birga rejalaştiring.",
         en: "Kukeldash Madrasa is one of Tashkent's largest and best-known madrasas, rising on a hill above Chorsu Bazaar. It was built in the sixteenth century, under the Shaybanid dynasty, by a vizier known as Kukeldash. Over the centuries it served as a caravanserai and even a fortress, and earthquakes damaged it several times before it was restored. Notice the tall brick portal with its blue tile decoration and the quiet courtyard lined with student cells. It is still a working madrasa, so visit respectfully and combine it with the bazaar.",
         ru: "Медресе Кукельдаш — одно из крупнейших и самых известных медресе Ташкента, оно возвышается на холме над базаром Чорсу. Его построили в XVI веке, при Шейбанидах, по заказу визиря по прозвищу Кукельдаш. За века здание служило караван-сараем и даже крепостью, несколько раз пострадало от землетрясений и было восстановлено. Обратите внимание на высокий кирпичный портал с голубой изразцовой отделкой и тихий двор с кельями студентов. Медресе действует до сих пор, поэтому ведите себя уважительно и совместите визит с прогулкой по базару.",
         ko: "쿠켈다시 마드라사는 타슈켄트에서 가장 크고 유명한 마드라사 중 하나로, 초르수 시장 위 언덕에 우뚝 서 있습니다. 16세기 샤이바니 왕조 시대에 쿠켈다시라는 별칭을 가진 재상이 세웠습니다. 수백 년 동안 대상 숙소와 요새로도 쓰였고, 여러 차례 지진으로 손상된 뒤 복원되었습니다. 푸른 타일로 장식된 높은 벽돌 정문과 학생들의 방이 둘러싼 고요한 안뜰을 눈여겨보세요. 지금도 운영되는 신학교이니 예의를 지키고, 시장과 함께 둘러보세요.",
@@ -161,7 +161,7 @@ export const tashkent: City = {
         de: "Amir-Timur-Platz und Museum",
       },
       description: {
-        uz: "Temur haykali va moviy gumbazli Temuriylar tarixi muzeyi joylashgan shahar markazi.",
+        uz: "Temur haykali va moviy gumbazli Temuriylar tarixi muzeyi joylaşgan şahar markazi.",
         en: "The city's central square with Timur's statue and the blue-domed Timurid History Museum.",
         ru: "Центральный сквер города с памятником Тимуру и музеем Темуридов под голубым куполом.",
         ko: "티무르 동상과 푸른 돔의 티무르 왕조 역사 박물관이 있는 도심 광장입니다.",
@@ -173,7 +173,7 @@ export const tashkent: City = {
       price: { foreign: 2, local: 0.5 },
       interests: ["history"],
       audio: {
-        uz: "Amir Temur xiyoboni zamonaviy Toshkentning yashil yuragi bo'lib, XIX asrda shaharning yangi qismi markazi sifatida barpo etilgan. O'rtada Amir Temurning ot ustidagi bronza haykali turibdi, u mustaqillikdan so'ng, 1993-yilda o'rnatilgan. Yaqinida 1996-yilda ochilgan Temuriylar tarixi davlat muzeyi joylashgan: u moviy qirrali gumbazi bilan ajralib turadi va Temuriylar sulolasi haqida hikoya qiladi. Xiyobonga qaragan sovet davri binosi O'zbekiston mehmonxonasiga ham e'tibor bering. Kechqurun yaqin atrofdagi gavjum Sayilgoh piyodalar ko'chasida sayr qiling.",
+        uz: "Amir Temur xiyoboni zamonaviy Toşkentning yaşil yuragi bölib, XIX asrda şaharning yangi qismi markazi sifatida barpo etilgan. Örtada Amir Temurning ot ustidagi bronza haykali turibdi, u mustaqillikdan söng, 1993-yilda örnatilgan. Yaqinida 1996-yilda oçilgan Temuriylar tarixi davlat muzeyi joylaşgan: u moviy qirrali gumbazi bilan ajralib turadi va Temuriylar sulolasi haqida hikoya qiladi. Xiyobonga qaragan sovet davri binosi Özbekiston mehmonxonasiga ham e'tibor bering. Keçqurun yaqin atrofdagi gavjum Sayilgoh piyodalar köçasida sayr qiling.",
         en: "Amir Timur Square is the green heart of modern Tashkent, laid out in the nineteenth century as the centre of the new part of the city. In the middle stands a bronze statue of Timur on horseback, unveiled in 1993, soon after independence. Nearby, the State Museum of Timurid History, opened in 1996, tells the story of the dynasty beneath a striking blue ribbed dome. Also notice the Soviet-era Hotel Uzbekistan overlooking the square. In the evening, stroll along nearby Sayilgoh Street, a lively pedestrian promenade.",
         ru: "Сквер Амира Темура — зелёное сердце современного Ташкента, заложенное в XIX веке как центр новой части города. В середине стоит бронзовая конная статуя Тимура, открытая в 1993 году, вскоре после обретения Узбекистаном независимости. Совсем рядом находится Государственный музей истории Темуридов, открытый в 1996 году: он рассказывает о династии и выделяется голубым ребристым куполом. Обратите внимание и на советское здание гостиницы «Узбекистан», обращённое к скверу. Вечером прогуляйтесь по оживлённой пешеходной улице Сайилгох неподалёку.",
         ko: "아미르 티무르 광장은 현대 타슈켄트의 푸른 심장으로, 19세기에 신시가지의 중심으로 조성되었습니다. 한가운데에는 독립 직후인 1993년에 세워진 말 탄 티무르의 청동상이 서 있습니다. 바로 옆 1996년에 문을 연 티무르 왕조 역사 국립박물관은 푸른 골이 진 돔이 인상적이며 왕조의 이야기를 들려줍니다. 광장을 내려다보는 소련 시대 건물인 우즈베키스탄 호텔도 눈여겨보세요. 저녁에는 가까운 활기찬 보행자 거리인 사일고흐 거리를 산책해 보세요.",
@@ -184,7 +184,7 @@ export const tashkent: City = {
     {
       id: "tashkent-metro-kosmonavtlar",
       name: {
-        uz: "Toshkent metrosi: Kosmonavtlar bekati",
+        uz: "Toşkent metrosi: Kosmonavtlar bekati",
         en: "Tashkent Metro: Kosmonavtlar Station",
         ru: "Ташкентское метро: станция «Космонавтлар»",
         ko: "타슈켄트 지하철 코스모나브틀라르 역",
@@ -192,7 +192,7 @@ export const tashkent: City = {
         de: "Metro Taschkent: Station Kosmonavtlar",
       },
       description: {
-        uz: "Koinotga bag'ishlangan, moviy devorli va kosmonavtlar portretlari bilan bezatilgan metro bekati.",
+        uz: "Koinotga bağişlangan, moviy devorli va kosmonavtlar portretlari bilan bezatilgan metro bekati.",
         en: "A space-themed metro station with deep blue walls and portraits of cosmonauts.",
         ru: "Станция метро в космической тематике с синими стенами и портретами космонавтов.",
         ko: "짙은 파란 벽과 우주비행사 초상화로 꾸며진 우주 테마 지하철역입니다.",
@@ -204,7 +204,7 @@ export const tashkent: City = {
       price: { foreign: 0.15, local: 0.15 },
       interests: ["culture", "adventure"],
       audio: {
-        uz: "Toshkent metropoliteni 1977-yilda Markaziy Osiyodagi birinchi metro sifatida ochilgan va 1966-yilgi vayronkor zilziladan so'ng zilzilaga chidamli qilib loyihalangan. Har bir bekat o'ziga xos bezatilgan, ammo Kosmonavtlar bekati ayniqsa sevimli. Koinotni o'zlashtirishga bag'ishlangan bu bekat to'q moviy devorlari hamda Yuriy Gagarin va O'zbekistonda tug'ilgan Vladimir Jonibekov kabi kosmonavtlarning dumaloq portretlari bilan bezatilgan. Moviy devorlar o'zingizni koinotda suzayotgandek his qildirishiga e'tibor bering. Yo'l haqi juda arzon, jeton yoki QR chipta bilan to'lang, suratga olishga ham endi ruxsat berilgan.",
+        uz: "Toşkent metropoliteni 1977-yilda Markaziy Osiyodagi birinçi metro sifatida oçilgan va 1966-yilgi vayronkor zilziladan söng zilzilaga çidamli qilib loyihalangan. Har bir bekat öziga xos bezatilgan, ammo Kosmonavtlar bekati ayniqsa sevimli. Koinotni özlaştirişga bağişlangan bu bekat töq moviy devorlari hamda Yuriy Gagarin va Özbekistonda tuğilgan Vladimir Jonibekov kabi kosmonavtlarning dumaloq portretlari bilan bezatilgan. Moviy devorlar özingizni koinotda suzayotgandek his qildirişiga e'tibor bering. Yöl haqi juda arzon, jeton yoki QR çipta bilan tölang, suratga olişga ham endi ruxsat berilgan.",
         en: "The Tashkent Metro opened in 1977 as the first underground railway in Central Asia, designed to withstand earthquakes after the destructive 1966 quake. Every station has its own decoration, but Kosmonavtlar is a favourite. Dedicated to space exploration, it shimmers with deep blue walls and round portraits of cosmonauts, including Yuri Gagarin and the Uzbek-born Vladimir Dzhanibekov. Notice how the blue walls make you feel as if you are floating in space. A ride costs very little; pay with a token or QR ticket. Photography is now allowed.",
         ru: "Ташкентский метрополитен открылся в 1977 году как первое метро в Центральной Азии и после разрушительного землетрясения 1966 года был спроектирован с учётом сейсмической опасности. Каждая станция оформлена по-своему, но «Космонавтлар» особенно любима. Посвящённая освоению космоса, она сияет тёмно-синими стенами с круглыми портретами космонавтов, среди которых Юрий Гагарин и уроженец Узбекистана Владимир Джанибеков. Обратите внимание, как синие стены создают ощущение невесомости. Поездка стоит совсем недорого: платите жетоном или QR-билетом, а фотографировать теперь разрешено.",
         ko: "타슈켄트 지하철은 1977년 중앙아시아 최초의 지하철로 개통되었으며, 1966년 대지진 이후 지진에 견디도록 설계되었습니다. 역마다 장식이 다르지만 코스모나브틀라르 역이 특히 인기입니다. 우주 탐험을 기념하는 이 역은 짙은 파란 벽과 유리 가가린, 우즈베키스탄 출신 블라디미르 자니베코프 등 우주비행사의 둥근 초상화로 빛납니다. 우주를 떠다니는 듯한 푸른 벽을 눈여겨보세요. 요금은 매우 저렴하며 토큰이나 QR 승차권으로 결제하고, 사진 촬영도 가능합니다.",
@@ -223,7 +223,7 @@ export const tashkent: City = {
         de: "Minor-Moschee",
       },
       description: {
-        uz: "Anhor kanali bo'yidagi oppoq marmar masjid, shaharning eng yangi ramzlaridan biri.",
+        uz: "Anhor kanali böyidagi oppoq marmar masjid, şaharning eng yangi ramzlaridan biri.",
         en: "A gleaming white marble mosque on the Ankhor canal, one of the city's newest landmarks.",
         ru: "Белоснежная мраморная мечеть на берегу канала Анхор, один из новых символов города.",
         ko: "안호르 운하 옆에 자리한 새하얀 대리석 모스크로, 도시의 새로운 명소입니다.",
@@ -235,7 +235,7 @@ export const tashkent: City = {
       price: { foreign: 0, local: 0 },
       interests: ["culture"],
       audio: {
-        uz: "Minor masjidi Toshkentning eng yangi diqqatga sazovor joylaridan biri bo'lib, Anhor kanali bo'yida oppoq bo'lib ko'zga tashlanadi. Masjid 2014-yilda ochilgan. Oq marmardan qurilgan bu bino osmonrang gumbazi va ikkita nafis minorasi bilan zamonaviy texnologiyalar hamda an'anaviy o'zbek me'morchiligini uyg'unlashtirgan. Quyosh nurida oq toshning qanday yarqirashiga va kechqurun suvda aks etishiga e'tibor bering. Sayyohlar masjidga namoz vaqtlaridan tashqari paytlarda bemalol kirishlari mumkin. Odob doirasidagi kiyim kiying, ayollarga esa ro'mol olib kelish tavsiya etiladi.",
+        uz: "Minor masjidi Toşkentning eng yangi diqqatga sazovor joylaridan biri bölib, Anhor kanali böyida oppoq bölib közga taşlanadi. Masjid 2014-yilda oçilgan. Oq marmardan qurilgan bu bino osmonrang gumbazi va ikkita nafis minorasi bilan zamonaviy texnologiyalar hamda an'anaviy özbek me'morçiligini uyğunlaştirgan. Quyoş nurida oq toşning qanday yarqiraşiga va keçqurun suvda aks etişiga e'tibor bering. Sayyohlar masjidga namoz vaqtlaridan taşqari paytlarda bemalol kirişlari mumkin. Odob doirasidagi kiyim kiying, ayollarga esa römol olib keliş tavsiya etiladi.",
         en: "Minor Mosque is one of Tashkent's newest landmarks, a gleaming white building on the bank of the Ankhor canal. It opened in 2014. Built of white marble, with a sky-blue dome and two slender minarets, it blends modern construction with traditional Uzbek architecture. Notice how the white stone glows in the sunshine and reflects in the water at dusk, when the mosque is especially photogenic. Visitors are welcome outside prayer times. Dress modestly, and women should bring a headscarf to cover their hair inside.",
         ru: "Мечеть Минор — одна из самых новых достопримечательностей Ташкента: белоснежное здание на берегу канала Анхор. Она открылась в 2014 году. Построенная из белого мрамора, с небесно-голубым куполом и двумя изящными минаретами, мечеть сочетает современные технологии и традиционную узбекскую архитектуру. Обратите внимание, как белый камень сияет на солнце, а в сумерках отражается в воде. Туристов охотно пускают внутрь вне времени намаза. Одевайтесь скромно, а женщинам стоит взять с собой платок, чтобы покрыть голову.",
         ko: "미노르 모스크는 타슈켄트의 가장 새로운 명소 중 하나로, 안호르 운하 강변에 자리한 새하얀 모스크입니다. 2014년에 문을 열었습니다. 흰 대리석으로 지어졌으며 하늘색 돔과 두 개의 날씬한 첨탑을 갖추어 현대 기술과 전통 우즈베크 건축을 조화롭게 담아냈습니다. 햇빛 아래 빛나는 흰 돌과 해 질 녘 물에 비치는 모습을 눈여겨보세요. 기도 시간 외에는 관광객도 방문할 수 있습니다. 단정한 옷차림을 하고, 여성은 머리를 가릴 스카프를 준비하세요.",

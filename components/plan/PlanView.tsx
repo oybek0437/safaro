@@ -13,7 +13,8 @@ import { PlanForm, type PlanFormValue } from "./PlanForm";
 import { PlanResultView } from "./PlanResultView";
 
 const STORAGE_KEY = "safaro.lastPlan";
-const STORAGE_VERSION = 1;
+// v2: Uzbek text switched to the new alphabet (Ö Ğ Ş Ç)
+const STORAGE_VERSION = 2;
 
 interface Saved {
   version: number;

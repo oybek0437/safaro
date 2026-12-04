@@ -24,7 +24,7 @@ export type MessageKey = Leaves<Messages>;
 
 /** Native language names, used in every selector. */
 export const LANGUAGE_NAMES: Record<Locale, string> = {
-  uz: "O'zbekcha",
+  uz: "Özbekça",
   en: "English",
   ru: "Русский",
   ko: "한국어",

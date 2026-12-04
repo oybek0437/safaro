@@ -30,7 +30,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-excuse-me",
     category: "greeting",
     text: {
-      uz: "Kechirasiz",
+      uz: "Keçirasiz",
       en: "Excuse me",
       ru: "Извините",
       ko: "실례합니다",
@@ -42,7 +42,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-speak-english",
     category: "greeting",
     text: {
-      uz: "Inglizcha gapirasizmi?",
+      uz: "Inglizça gapirasizmi?",
       en: "Do you speak English?",
       ru: "Вы говорите по-английски?",
       ko: "영어 하실 수 있어요?",
@@ -54,7 +54,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-how-much",
     category: "shopping",
     text: {
-      uz: "Qancha turadi?",
+      uz: "Qança turadi?",
       en: "How much does it cost?",
       ru: "Сколько это стоит?",
       ko: "이거 얼마예요?",
@@ -66,7 +66,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-discount",
     category: "shopping",
     text: {
-      uz: "Juda qimmat, chegirma qilib bera olasizmi?",
+      uz: "Juda qimmat, çegirma qilib bera olasizmi?",
       en: "Too expensive, can you give a discount?",
       ru: "Слишком дорого, можете сделать скидку?",
       ko: "너무 비싸요. 좀 깎아 주실 수 있어요?",
@@ -90,7 +90,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-city-centre",
     category: "directions",
     text: {
-      uz: "Shahar markaziga qanday borsam bo'ladi?",
+      uz: "Şahar markaziga qanday borsam böladi?",
       en: "How do I get to the city centre?",
       ru: "Как добраться до центра города?",
       ko: "시내 중심가에 어떻게 가요?",
@@ -102,7 +102,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-take-me-address",
     category: "transport",
     text: {
-      uz: "Iltimos, meni shu manzilga olib boring",
+      uz: "Iltimos, meni şu manzilga olib boring",
       en: "Please take me to this address",
       ru: "Отвезите меня, пожалуйста, по этому адресу",
       ko: "이 주소로 가 주세요",
@@ -114,7 +114,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-stop-here",
     category: "transport",
     text: {
-      uz: "Shu yerda to'xtating, iltimos",
+      uz: "Şu yerda töxtating, iltimos",
       en: "Please stop here",
       ru: "Остановите здесь, пожалуйста",
       ko: "여기서 세워 주세요",
@@ -138,7 +138,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-no-meat",
     category: "food",
     text: {
-      uz: "Men go'sht yemayman",
+      uz: "Men göşt yemayman",
       en: "I don't eat meat",
       ru: "Я не ем мясо",
       ko: "저는 고기를 안 먹어요",
@@ -162,7 +162,7 @@ export const PHRASES: Phrase[] = [
     id: "phrase-need-doctor",
     category: "emergency",
     text: {
-      uz: "Menga shifokor kerak",
+      uz: "Menga şifokor kerak",
       en: "I need a doctor",
       ru: "Мне нужен врач",
       ko: "의사가 필요해요",

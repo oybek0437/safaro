@@ -6,7 +6,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-old-town-walk",
     interests: ["history", "culture"],
     title: {
-      uz: "Gid bilan eski shahar sayri",
+      uz: "Gid bilan eski şahar sayri",
       en: "Guided old town walking tour",
       ru: "Пешеходная экскурсия по старому городу",
       ko: "가이드와 함께하는 구시가지 도보 투어",
@@ -14,7 +14,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Altstadtführung zu Fuß",
     },
     description: {
-      uz: "Litsenziyali gid bilan tor ko'chalar, masjid va madrasalar tarixini kashf eting.",
+      uz: "Litsenziyali gid bilan tor köçalar, masjid va madrasalar tarixini kaşf eting.",
       en: "Explore narrow lanes, mosques and madrasas with a licensed guide who brings history to life.",
       ru: "Прогуляйтесь по узким улочкам, мечетям и медресе с лицензированным гидом.",
       ko: "공인 가이드와 함께 좁은 골목, 모스크, 마드라사의 역사를 둘러보세요.",
@@ -35,7 +35,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Workshop für traditionelles Handwerk",
     },
     description: {
-      uz: "Usta rahbarligida kulolchilik, yog'och o'ymakorligi yoki so'zana tikishni sinab ko'ring.",
+      uz: "Usta rahbarligida kulolçilik, yoğoç öymakorligi yoki sözana tikişni sinab köring.",
       en: "Try ceramics, woodcarving or suzani embroidery under the guidance of a local master.",
       ru: "Попробуйте керамику, резьбу по дереву или вышивку сюзане под руководством мастера.",
       ko: "현지 장인의 지도로 도자기, 목조각 또는 수자니 자수를 직접 체험해 보세요.",
@@ -48,7 +48,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-plov-class",
     interests: ["food"],
     title: {
-      uz: "Palov tayyorlash bo'yicha mahorat darsi",
+      uz: "Palov tayyorlaş böyiça mahorat darsi",
       en: "Plov cooking master class",
       ru: "Мастер-класс по приготовлению плова",
       ko: "플로프 요리 마스터 클래스",
@@ -56,7 +56,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Plov-Kochkurs",
     },
     description: {
-      uz: "Oshpaz bilan qozonda haqiqiy palov pishiring, so'ng uni birga tatib ko'ring.",
+      uz: "Oşpaz bilan qozonda haqiqiy palov pişiring, söng uni birga tatib köring.",
       en: "Cook authentic plov in a cauldron with a local chef, then share the meal together.",
       ru: "Приготовьте настоящий плов в казане с местным поваром и попробуйте его вместе.",
       ko: "현지 요리사와 함께 가마솥에 정통 플로프를 만들고 함께 맛보세요.",
@@ -69,7 +69,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-bazaar-tasting",
     interests: ["food"],
     title: {
-      uz: "Bozorda tatib ko'rish sayri",
+      uz: "Bozorda tatib köriş sayri",
       en: "Bazaar tasting walk",
       ru: "Дегустационная прогулка по базару",
       ko: "바자르 시식 투어",
@@ -77,7 +77,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Verkostungsrundgang über den Basar",
     },
     description: {
-      uz: "Bozorda quritilgan mevalar, yong'oqlar, issiq non va mahalliy shirinliklarni tatib ko'ring.",
+      uz: "Bozorda quritilgan mevalar, yonğoqlar, issiq non va mahalliy şirinliklarni tatib köring.",
       en: "Sample dried fruits, nuts, fresh bread and local sweets among the lively bazaar stalls.",
       ru: "Попробуйте сухофрукты, орехи, свежие лепёшки и местные сладости на шумном базаре.",
       ko: "활기찬 바자르에서 말린 과일, 견과류, 갓 구운 빵과 현지 디저트를 맛보세요.",
@@ -90,7 +90,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-sunset-viewpoint",
     interests: ["nature"],
     title: {
-      uz: "Kuzatuv nuqtasida quyosh botishi",
+      uz: "Kuzatuv nuqtasida quyoş botişi",
       en: "Sunset at a viewpoint",
       ru: "Закат на смотровой площадке",
       ko: "전망대에서 보는 일몰",
@@ -98,7 +98,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Sonnenuntergang am Aussichtspunkt",
     },
     description: {
-      uz: "Baland nuqtadan shahar ustida quyosh botishini va gumbazlarning oltin rangini kuzating.",
+      uz: "Baland nuqtadan şahar ustida quyoş botişini va gumbazlarning oltin rangini kuzating.",
       en: "Watch the sun set over the rooftops and domes from a high vantage point.",
       ru: "Наблюдайте, как солнце садится над крышами и куполами, с высокой точки.",
       ko: "높은 곳에서 지붕과 돔 위로 지는 해를 감상하세요.",
@@ -111,7 +111,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-bike-ride",
     interests: ["adventure", "nature"],
     title: {
-      uz: "Shahar atrofida velosiped sayri",
+      uz: "Şahar atrofida velosiped sayri",
       en: "Bicycle ride around the outskirts",
       ru: "Велопрогулка по окрестностям",
       ko: "근교 자전거 라이딩",
@@ -119,7 +119,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Radtour durch die Umgebung",
     },
     description: {
-      uz: "Velosipedda qishloq yo'llari, bog'lar va dalalar bo'ylab sayr qiling.",
+      uz: "Velosipedda qişloq yöllari, boğlar va dalalar böylab sayr qiling.",
       en: "Pedal along village roads, orchards and fields to see everyday rural life.",
       ru: "Прокатитесь по сельским дорогам мимо садов и полей и увидьте повседневную жизнь.",
       ko: "시골길과 과수원, 들판을 따라 달리며 현지 일상을 만나 보세요.",
@@ -132,7 +132,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-evening-lights-walk",
     interests: ["history"],
     title: {
-      uz: "Kechki chiroqlar ostida eski shahar",
+      uz: "Keçki çiroqlar ostida eski şahar",
       en: "Evening walk through illuminated old town",
       ru: "Вечерняя прогулка по подсвеченному старому городу",
       ko: "조명이 빛나는 구시가지 야간 산책",
@@ -140,7 +140,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Abendspaziergang durch die beleuchtete Altstadt",
     },
     description: {
-      uz: "Kechqurun yoritilgan qadimiy binolar orasida salqin havoda sayr qiling.",
+      uz: "Keçqurun yoritilgan qadimiy binolar orasida salqin havoda sayr qiling.",
       en: "Stroll among floodlit historic buildings in the cool evening air.",
       ru: "Прогуляйтесь среди подсвеченных исторических зданий в вечерней прохладе.",
       ko: "선선한 저녁 공기 속에서 조명이 켜진 역사적 건물 사이를 거닐어 보세요.",
@@ -153,7 +153,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-local-museum",
     interests: ["history"],
     title: {
-      uz: "O'lkashunoslik muzeyiga tashrif",
+      uz: "Ölkaşunoslik muzeyiga taşrif",
       en: "Local history museum visit",
       ru: "Посещение краеведческого музея",
       ko: "지역 역사 박물관 관람",
@@ -161,7 +161,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Besuch des Heimatmuseums",
     },
     description: {
-      uz: "Qadimiy topilmalar, kiyimlar va hunarmandchilik buyumlari orqali mintaqa tarixi bilan tanishing.",
+      uz: "Qadimiy topilmalar, kiyimlar va hunarmandçilik buyumlari orqali mintaqa tarixi bilan tanişing.",
       en: "Discover the region's past through archaeological finds, costumes and traditional crafts.",
       ru: "Узнайте историю края через археологические находки, костюмы и предметы ремёсел.",
       ko: "고고학 유물, 전통 의상, 공예품을 통해 지역의 역사를 알아보세요.",
@@ -174,7 +174,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-hammam",
     interests: ["culture"],
     title: {
-      uz: "An'anaviy hammomda dam olish",
+      uz: "An'anaviy hammomda dam oliş",
       en: "Traditional hammam experience",
       ru: "Традиционный хаммам",
       ko: "전통 함맘 체험",
@@ -182,7 +182,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Traditionelles Hamam-Erlebnis",
     },
     description: {
-      uz: "Gumbazli hammomda bug', ishqalash va massaj bilan charchoqni chiqaring.",
+      uz: "Gumbazli hammomda buğ, işqalaş va massaj bilan çarçoqni çiqaring.",
       en: "Relax in a domed bathhouse with steam, a scrub and a traditional massage.",
       ru: "Расслабьтесь в купольной бане: пар, пилинг и традиционный массаж.",
       ko: "돔 지붕 목욕탕에서 증기욕, 때밀이, 전통 마사지로 피로를 풀어 보세요.",
@@ -195,7 +195,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-folk-music",
     interests: ["culture"],
     title: {
-      uz: "Xalq musiqasi kechasi",
+      uz: "Xalq musiqasi keçasi",
       en: "Folk music evening",
       ru: "Вечер народной музыки",
       ko: "민속 음악의 밤",
@@ -203,7 +203,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Volksmusikabend",
     },
     description: {
-      uz: "Doira, dutor va an'anaviy qo'shiqlar ijrosini jonli tinglang.",
+      uz: "Doira, dutor va an'anaviy qöşiqlar ijrosini jonli tinglang.",
       en: "Listen to live doira drums, dutar lute and traditional songs performed by local musicians.",
       ru: "Послушайте живое исполнение на дойре и дутаре и традиционные песни.",
       ko: "현지 음악가들이 연주하는 도이라 북, 두타르와 전통 노래를 라이브로 들어 보세요.",
@@ -216,7 +216,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-countryside-trip",
     interests: ["nature", "adventure"],
     title: {
-      uz: "Tog'larga bir kunlik sayohat",
+      uz: "Toğlarga bir kunlik sayohat",
       en: "Day trip to nearby mountains",
       ru: "Однодневная поездка в горы",
       ko: "근교 산악 지대 당일 여행",
@@ -224,7 +224,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Tagesausflug in die nahen Berge",
     },
     description: {
-      uz: "Yaqin tog' va qishloqlarga borib, toza havo, buloqlar va mahalliy mehmondo'stlikdan bahramand bo'ling.",
+      uz: "Yaqin toğ va qişloqlarga borib, toza havo, buloqlar va mahalliy mehmondöstlikdan bahramand böling.",
       en: "Escape to nearby hills and villages for fresh air, springs and rural hospitality.",
       ru: "Выезд в ближайшие горы и сёла: свежий воздух, родники и сельское гостеприимство.",
       ko: "근처 산과 마을로 떠나 맑은 공기, 샘물, 시골의 환대를 즐겨 보세요.",
@@ -237,7 +237,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-tea-ceremony",
     interests: ["food"],
     title: {
-      uz: "Choyxonada choy marosimi",
+      uz: "Çoyxonada çoy marosimi",
       en: "Tea ceremony at a teahouse",
       ru: "Чайная церемония в чайхане",
       ko: "찻집에서 즐기는 차 의식",
@@ -245,7 +245,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Teezeremonie in einem Teehaus",
     },
     description: {
-      uz: "So'rida o'tirib, ko'k choy, novvot va shirinliklar bilan choy odobini o'rganing.",
+      uz: "Sörida ötirib, kök çoy, novvot va şirinliklar bilan çoy odobini örganing.",
       en: "Sit on a raised topchan and learn tea etiquette with green tea and sweets.",
       ru: "Устройтесь на топчане и узнайте чайный этикет за зелёным чаем и сладостями.",
       ko: "평상에 앉아 녹차와 다과를 즐기며 현지 차 예절을 배워 보세요.",
@@ -266,7 +266,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Pferde- oder Kamelritt",
     },
     description: {
-      uz: "Imkoniyat bo'lgan joylarda tajribali yo'lboshchi bilan ot yoki tuyada sayr qiling.",
+      uz: "Imkoniyat bölgan joylarda tajribali yölboşçi bilan ot yoki tuyada sayr qiling.",
       en: "Where available, ride a horse or camel through open landscapes with an experienced handler.",
       ru: "Где есть возможность, прокатитесь на лошади или верблюде с опытным проводником.",
       ko: "가능한 지역에서는 숙련된 안내인과 함께 말이나 낙타를 타 보세요.",
@@ -279,7 +279,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-mahalla-photo-walk",
     interests: ["culture", "adventure"],
     title: {
-      uz: "Mahalla bo'ylab fotosayr",
+      uz: "Mahalla böylab fotosayr",
       en: "Photo walk through a mahalla",
       ru: "Фотопрогулка по махалле",
       ko: "마할라 골목 사진 산책",
@@ -287,7 +287,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Fotospaziergang durch eine Mahalla",
     },
     description: {
-      uz: "O'ymakor eshiklar, hovlilar va mahalla hayotini suratga olib, odamlar bilan suhbatlashing.",
+      uz: "Öymakor eşiklar, hovlilar va mahalla hayotini suratga olib, odamlar bilan suhbatlaşing.",
       en: "Capture carved doors, courtyards and neighbourhood life while chatting with friendly residents.",
       ru: "Снимайте резные двери, дворики и жизнь махалли, общаясь с приветливыми жителями.",
       ko: "조각된 대문과 안뜰, 동네 일상을 담으며 친절한 주민들과 이야기해 보세요.",
@@ -300,7 +300,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-puppet-theatre",
     interests: ["culture"],
     title: {
-      uz: "Qo'g'irchoq teatri yoki spektakl",
+      uz: "Qöğirçoq teatri yoki spektakl",
       en: "Puppet or theatre show",
       ru: "Кукольный театр или спектакль",
       ko: "인형극 또는 연극 관람",
@@ -308,7 +308,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Puppen- oder Theatervorstellung",
     },
     description: {
-      uz: "Xalq ertaklari va an'analariga asoslangan rang-barang tomoshadan zavqlaning.",
+      uz: "Xalq ertaklari va an'analariga asoslangan rang-barang tomoşadan zavqlaning.",
       en: "Enjoy a colourful show inspired by folk tales and local traditions.",
       ru: "Посмотрите красочное представление по мотивам народных сказок и традиций.",
       ko: "민담과 현지 전통을 바탕으로 한 다채로운 공연을 즐겨 보세요.",
@@ -321,7 +321,7 @@ export const ACTIVITIES: Activity[] = [
     id: "act-park-picnic",
     interests: ["nature", "food"],
     title: {
-      uz: "Shahar bog'ida piknik",
+      uz: "Şahar boğida piknik",
       en: "Picnic in a city park",
       ru: "Пикник в городском парке",
       ko: "도심 공원에서 피크닉",
@@ -329,7 +329,7 @@ export const ACTIVITIES: Activity[] = [
       de: "Picknick in einem Stadtpark",
     },
     description: {
-      uz: "Bozordan non, meva va shirinliklar olib, soya daraxtlar ostida dam oling.",
+      uz: "Bozordan non, meva va şirinliklar olib, soya daraxtlar ostida dam oling.",
       en: "Pack bread, fruit and sweets from the bazaar and relax under shady trees.",
       ru: "Возьмите на базаре лепёшки, фрукты и сладости и отдохните в тени деревьев.",
       ko: "바자르에서 빵과 과일, 간식을 사서 그늘진 나무 아래에서 쉬어 보세요.",

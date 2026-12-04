@@ -8,12 +8,14 @@ import { MEAL_TEMPLATES } from "@/data/meals";
 import { FOOD_TEMPLATES } from "@/data/food";
 import { STAY_TEMPLATES } from "@/data/stay";
 import { PHRASES } from "@/data/phrases";
+import { toNewUzbek } from "@/lib/uzLatin";
 import {
   LOCALES,
   type Activity,
   type City,
   type Interest,
   type L10n,
+  type Locale,
   type Place,
   type Tier,
 } from "@/data/types";
@@ -147,8 +149,8 @@ function mapsQuery(name: L10n, city: City) {
   return `${name.en}, ${city.name.en}, Uzbekistan`;
 }
 
-function normalize(s: string) {
-  return s
+function normalize(s: string, lang: Locale) {
+  return (lang === "uz" ? toNewUzbek(s) : s)
     .toLowerCase()
     .replace(/[.,!?¿¡'’ʼ"«»]/g, "")
     .replace(/\s+/g, " ")
@@ -174,8 +176,8 @@ export const mockProvider: AIProvider = {
 
   async translate({ text, from, to }) {
     await fakeLatency();
-    const wanted = normalize(text);
-    const hit = PHRASES.find((p) => normalize(p.text[from]) === wanted);
+    const wanted = normalize(text, from);
+    const hit = PHRASES.find((p) => normalize(p.text[from], from) === wanted);
     if (hit) return { status: "ok", text: hit.text[to], source: "phrasebook" };
     return { status: "unavailable" };
   },
