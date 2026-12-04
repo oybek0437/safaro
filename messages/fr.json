@@ -181,5 +181,202 @@
     "translate": "La traduction a échoué. Veuillez réessayer.",
     "page": "Un problème est survenu. Veuillez recharger la page.",
     "notFound": "Cette page n'existe pas."
+  },
+  "site": {
+    "planMyTrip": "Planifier mon voyage",
+    "discoverCentralAsia": "Discover Central Asia",
+    "comingSoon": "Bientôt disponible",
+    "exploreOnMap": "Voir sur la carte",
+    "openMap": "Ouvrir la carte",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "planEmpty": "Choisissez vos options à gauche et appuyez sur « Créer l’itinéraire » — votre programme jour par jour s’affichera ici.",
+    "nav": {
+      "label": "Sections du site",
+      "landmarks": "Sites à voir",
+      "dishes": "Cuisine",
+      "foodStreets": "Rues gourmandes",
+      "modern": "Ouzbékistan moderne",
+      "centralAsia": "Asie centrale",
+      "hotels": "Hôtels",
+      "people": "Personnalités",
+      "regions": "Où aller",
+      "top10": "Top 10"
+    },
+    "hero": {
+      "label": "Lieux célèbres d’Ouzbékistan",
+      "kicker": "Discover Uzbekistan",
+      "prev": "Photo précédente",
+      "next": "Photo suivante",
+      "pause": "Mettre le diaporama en pause",
+      "play": "Lancer le diaporama",
+      "slide": "Photo {n}"
+    },
+    "planner": {
+      "kicker": "Planificateur gratuit",
+      "subtitle": "Choisissez une ville et un nombre de jours — obtenez un itinéraire jour par jour et un budget.",
+      "cta": "Créer mon programme",
+      "note": "Sans inscription"
+    },
+    "landmarks": {
+      "kicker": "La Grande Route de la soie",
+      "title": "Sites historiques célèbres",
+      "subtitle": "Les monuments millénaires de Samarcande, Boukhara, Khiva et Chakhrisabz — chacun avec son histoire."
+    },
+    "dishes": {
+      "kicker": "Cuisine ouzbèke",
+      "title": "Les plats à goûter absolument",
+      "subtitle": "Du plov aux samsa — les saveurs préférées de l’Ouzbékistan, terre d’hospitalité.",
+      "cta": "Où manger"
+    },
+    "foodStreets": {
+      "kicker": "Rues gourmandes",
+      "title": "Bazars et rues gourmandes",
+      "subtitle": "Le vrai goût de l’Ouzbékistan — bazars animés, plov dans d’immenses kazans et maisons de thé."
+    },
+    "modern": {
+      "kicker": "Le nouvel Ouzbékistan",
+      "title": "L’Ouzbékistan moderne",
+      "subtitle": "Gratte-ciel, stations de métro dignes de palais et vie trépidante du nouveau Tachkent."
+    },
+    "ca": {
+      "kicker": "Asie centrale",
+      "subtitle": "Kazakhstan, Kirghizistan, Tadjikistan et Turkménistan — bientôt sur Safaro.",
+      "comingSoonText": "Itinéraires, cartes et conseils pour {country} arrivent bientôt. En attendant, découvrez l’Ouzbékistan !",
+      "ok": "Compris"
+    },
+    "tools": {
+      "kicker": "Outils de voyage",
+      "title": "Tout ce qu’il vous faut en route",
+      "subtitle": "Planificateur, carte, traducteur, restaurants et hébergements — tout est gratuit."
+    },
+    "footer": {
+      "slogan": "Découvrez l’Ouzbékistan avec nous",
+      "about": "Safaro est une plateforme qui simplifie la préparation de vos voyages en Ouzbékistan et en Asie centrale.",
+      "explore": "Explorer",
+      "tools": "Outils"
+    },
+    "credits": {
+      "title": "Crédits photo",
+      "subtitle": "Les photos de ce site proviennent de Wikimedia Commons sous licences libres. Merci à leurs auteurs !"
+    }
+  },
+  "explore": {
+    "allCities": "Toutes les villes",
+    "seeAll": "Tout voir",
+    "checkNote": "Les noms ont été vérifiés dans des sources publiques en ligne. Vérifiez horaires et adresse avant de partir.",
+    "places": {
+      "title": "Tous les sites historiques",
+      "subtitle": "Les monuments les plus célèbres de six villes — photos, prix d'entrée, carte et audioguide."
+    },
+    "people": {
+      "kicker": "Figures de l'histoire",
+      "title": "Personnalités célèbres",
+      "subtitle": "Savants, poètes et souverains qui ont vécu sur cette terre — et où trouver leurs statues et mémoriaux.",
+      "monuments": "Statues et mémoriaux"
+    },
+    "cuisine": {
+      "title": "Cuisine ouzbèke et street food",
+      "subtitle": "Plats célèbres, bazars et adresses street food dans chaque ville, et restaurants réputés.",
+      "dishesTitle": "Plats ouzbeks célèbres",
+      "dishesSubtitle": "Du plov au soumalak — les plats préférés de la table ouzbèke.",
+      "streetTitle": "Street food par ville",
+      "streetSubtitle": "Bazars, centres de plov et saveurs locales — choisissez une ville.",
+      "restKicker": "Restaurants",
+      "restTitle": "Restaurants ouzbeks réputés",
+      "restSubtitle": "Des restaurants de cuisine ouzbèke appréciés des voyageurs comme des habitants."
+    },
+    "hotels": {
+      "kicker": "Hébergement",
+      "title": "Hôtels célèbres",
+      "subtitle": "Grandes enseignes, hôtels dans des bâtiments historiques et adresses boutique — ville par ville.",
+      "note": "Vérifiez prix et disponibilités sur le site de l'hôtel ou d'une plateforme de réservation.",
+      "stars": "{n} étoiles",
+      "kinds": {
+        "international": "Enseigne internationale",
+        "boutique": "Boutique",
+        "historic": "Bâtiment historique",
+        "classic": "Classique"
+      }
+    }
+  },
+  "guide": {
+    "title": "Où aller",
+    "pickActivity": "Que voulez-vous faire ?",
+    "days": "{n} jours",
+    "bestTime": "Meilleure période",
+    "goodFor": "Idéal pour",
+    "mustSee": "À ne pas manquer",
+    "gettingThere": "Comment y aller",
+    "tip": "Conseil",
+    "planHere": "Planifier un voyage ici",
+    "sightsOnMap": "Sites sur la carte",
+    "glanceKicker": "En un coup d'œil",
+    "glanceTitle": "Où aller selon vos envies",
+    "glanceSubtitle": "Comparez les points forts de chaque région dans un seul tableau.",
+    "region": "Région",
+    "excellent": "Excellent",
+    "good": "Bien",
+    "resultsFor": "{n} régions pour « {activity} »",
+    "allRegions": "{n} régions d'Ouzbékistan",
+    "finderKicker": "Trouver son voyage",
+    "finderSubtitle": "Choisissez ce que vous aimez : nous vous montrons les régions idéales.",
+    "allRegionsCta": "Toutes les régions",
+    "activities": {
+      "history": "Histoire",
+      "food": "Gastronomie",
+      "mountains": "Montagnes",
+      "desert": "Désert et yourtes",
+      "crafts": "Artisanat",
+      "pilgrimage": "Pèlerinage",
+      "nature": "Nature",
+      "city": "Vie urbaine",
+      "photo": "Photo",
+      "shopping": "Shopping"
+    },
+    "seasons": {
+      "spring": "printemps",
+      "summer": "été",
+      "autumn": "automne",
+      "winter": "hiver"
+    }
+  },
+  "top10": {
+    "kicker": "Top 10",
+    "title": "Le meilleur de l'Ouzbékistan",
+    "subtitle": "Activités, sites, plats, hôtels et bazars — les dix incontournables.",
+    "more": "En savoir plus",
+    "lists": {
+      "activities": {
+        "title": "Top 10 des choses à faire",
+        "subtitle": "Les expériences à vivre absolument en Ouzbékistan.",
+        "short": "À faire"
+      },
+      "places": {
+        "title": "Top 10 des lieux à visiter",
+        "subtitle": "Les lieux les plus célèbres et les plus beaux du pays.",
+        "short": "Lieux"
+      },
+      "dishes": {
+        "title": "Top 10 des plats à goûter",
+        "subtitle": "Les plats préférés de la table ouzbèke.",
+        "short": "Plats"
+      },
+      "hotels": {
+        "title": "Top 10 des meilleurs hôtels",
+        "subtitle": "Les hôtels les plus réputés pour un séjour confortable.",
+        "short": "Meilleurs hôtels"
+      },
+      "budget": {
+        "title": "Top 10 des hébergements pas chers",
+        "subtitle": "Auberges et maisons d'hôtes réputées à petit prix.",
+        "short": "Petit budget"
+      },
+      "markets": {
+        "title": "Top 10 des bazars",
+        "subtitle": "Bazars colorés, coupoles marchandes et étals d'artisans.",
+        "short": "Bazars"
+      }
+    }
   }
 }

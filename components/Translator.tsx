@@ -136,6 +136,8 @@ function TranslatorClient() {
     <div className="space-y-4">
       <PageTitle title={t("translate.title")} subtitle={t("translate.subtitle")} icon={<Languages size={22} />} />
 
+      <div className="space-y-4 lg:grid lg:grid-cols-[minmax(0,1fr)_420px] lg:items-start lg:gap-8 lg:space-y-0">
+      <div className="space-y-4">
       <Card className="space-y-4">
         <div className="grid grid-cols-[1fr_auto_1fr] items-end gap-2">
           <SelectField<Locale> id="tr-from" label={t("translate.from")} value={from} onChange={setFrom} options={langOptions} />
@@ -262,7 +264,9 @@ function TranslatorClient() {
         </div>
       </section>
 
-      <section aria-labelledby="tr-phrases" className="space-y-3">
+      </div>
+
+      <section aria-labelledby="tr-phrases" className="space-y-3 lg:sticky lg:top-28">
         <div>
           <h2 id="tr-phrases" className="text-lg font-extrabold text-ink">
             {t("translate.phrases")}
@@ -274,7 +278,7 @@ function TranslatorClient() {
             </p>
           )}
         </div>
-        <ul className="grid gap-2 sm:grid-cols-2">
+        <ul className="grid gap-2 sm:grid-cols-2 lg:max-h-[calc(100dvh-16rem)] lg:grid-cols-1 lg:overflow-y-auto lg:pr-1">
           {PHRASES.map((p) => (
             <li key={p.id}>
               <button
@@ -292,6 +296,7 @@ function TranslatorClient() {
           ))}
         </ul>
       </section>
+      </div>
     </div>
   );
 }

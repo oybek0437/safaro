@@ -188,15 +188,15 @@ export function MockBadge({ text }: { text: string }) {
 
 export function PageTitle({ title, subtitle, icon }: { title: string; subtitle?: string; icon?: React.ReactNode }) {
   return (
-    <div className="mb-4 flex items-start gap-3">
+    <div className="mb-4 flex items-start gap-3 md:mb-8 md:gap-4">
       {icon && (
         <span aria-hidden="true" className="mt-0.5 flex size-11 shrink-0 items-center justify-center rounded-2xl bg-brand text-brand-fg">
           {icon}
         </span>
       )}
       <div>
-        <h1 className="text-2xl font-extrabold tracking-tight text-ink">{title}</h1>
-        {subtitle && <p className="mt-0.5 text-sm text-muted">{subtitle}</p>}
+        <h1 className="text-2xl font-extrabold tracking-tight text-ink md:text-4xl">{title}</h1>
+        {subtitle && <p className="mt-0.5 text-sm text-muted md:mt-1.5 md:text-lg">{subtitle}</p>}
       </div>
     </div>
   );

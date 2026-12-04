@@ -22,6 +22,18 @@
 | **Ovqat** | Şahar, daraja va tur böyiça 5 ta tavsiya. |
 | **Yaşaş** | Mehmonxona yoki mehmon uyi böyiça 5 ta tavsiya, narxi bir tun uçun. |
 
+Sayt kompyuter ekraniga möljallangan qism ham bor:
+
+| Sahifa | Nima bor |
+| --- | --- |
+| `/` | Bosh sahifa: katta slayd-şou, "Nima qilmoqçisiz?" tanlovi, Top 10, maşhur joylar, taomlar, bozorlar, zamonaviy Özbekiston, maşhur şaxslar, Markaziy Osiyo |
+| `/regions` | Qayerga boriş: 11 hudud, faoliyat böyiça filtr, xarita va "hudud × faoliyat" jadvali |
+| `/top10` | Top 10 röyxatlar: qilinadigan işlar, joylar, taomlar, mehmonxonalar, arzon yaşaş joylari, bozorlar |
+| `/places`, `/cuisine`, `/hotels`, `/people` | Barça tarixiy joylar, taomlar va restoranlar, mehmonxonalar, maşhur şaxslar va ularning haykallari |
+| `/central-asia` | Qozoğiston, Qirğiziston, Tojikiston, Turkmaniston — tez kunda |
+
+Hudud qöllanmasi mamlakatga boğlanmagan şablon (`data/guide.types.ts`). Yangi davlat qöşiş uçun `data/guides/<id>.ts` faylini yozib, `data/guides/index.ts` ga qöşiş kifoya. Rasmlar Wikimedia Commons'dan erkin litsenziya bilan olingan, mualliflar `/credits` sahifasida.
+
 Qöşimça imkoniyatlar:
 - 6 interfeys tili: uz, en, ru, ko, fr, de;
 - qoronği rejim;
@@ -122,6 +134,18 @@ Tarjimon AI ulangunça "AI tarjimon tez orada ulanadi" xabarini körsatadi, tayy
 | **Translator** | 6 languages, voice input (Web Speech API), a "Listen" button and 14 ready travel phrases. |
 | **Food** | 5 suggestions filtered by city, level and type. |
 | **Stay** | 5 hotel or guesthouse suggestions, priced per night. |
+
+There is also a desktop-first website:
+
+| Page | What's there |
+| --- | --- |
+| `/` | Home: full-screen slideshow, "What do you want to do?" finder, Top 10, landmarks, dishes, bazaars, modern Uzbekistan, famous people, Central Asia |
+| `/regions` | Where to go: 11 regions, activity filter, map and a region × activity table |
+| `/top10` | Top 10 lists: things to do, places, dishes, hotels, budget stays, bazaars |
+| `/places`, `/cuisine`, `/hotels`, `/people` | All sights, dishes & restaurants, hotels, famous people and where their monuments are |
+| `/central-asia` | Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan — coming soon |
+
+The regional guide is a country-agnostic template (`data/guide.types.ts`). To add a country, write `data/guides/<id>.ts` and register it in `data/guides/index.ts`. Photos come from Wikimedia Commons under free licences; authors are listed at `/credits`.
 
 Also included:
 - 6 interface languages: uz, en, ru, ko, fr, de;

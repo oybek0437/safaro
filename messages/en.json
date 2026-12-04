@@ -181,5 +181,202 @@
     "translate": "Translation failed. Please try again.",
     "page": "Something went wrong. Please try reloading the page.",
     "notFound": "This page doesn't exist."
+  },
+  "site": {
+    "planMyTrip": "Plan my trip",
+    "discoverCentralAsia": "Discover Central Asia",
+    "comingSoon": "Coming soon",
+    "exploreOnMap": "Explore on map",
+    "openMap": "Open the map",
+    "prev": "Previous",
+    "next": "Next",
+    "planEmpty": "Choose your options on the left and press “Create route” — your day-by-day plan will appear here.",
+    "nav": {
+      "label": "Site sections",
+      "landmarks": "Landmarks",
+      "dishes": "Cuisine",
+      "foodStreets": "Food streets",
+      "modern": "Modern Uzbekistan",
+      "centralAsia": "Central Asia",
+      "hotels": "Hotels",
+      "people": "Famous people",
+      "regions": "Where to go",
+      "top10": "Top 10"
+    },
+    "hero": {
+      "label": "Famous places of Uzbekistan",
+      "kicker": "Discover Uzbekistan",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "pause": "Pause slideshow",
+      "play": "Play slideshow",
+      "slide": "Photo {n}"
+    },
+    "planner": {
+      "kicker": "Free planner",
+      "subtitle": "Pick a city and the number of days — get a day-by-day route and budget.",
+      "cta": "Build my plan",
+      "note": "No sign-up needed"
+    },
+    "landmarks": {
+      "kicker": "The Great Silk Road",
+      "title": "Famous historic sights",
+      "subtitle": "Thousand-year-old monuments of Samarkand, Bukhara, Khiva and Shahrisabz — each with its own story."
+    },
+    "dishes": {
+      "kicker": "Uzbek cuisine",
+      "title": "Dishes you must try",
+      "subtitle": "From plov to samsa — the best-loved flavours of hospitable Uzbekistan.",
+      "cta": "Where to eat"
+    },
+    "foodStreets": {
+      "kicker": "Food streets",
+      "title": "Bazaars & food streets",
+      "subtitle": "The real taste of Uzbekistan — bustling bazaars, plov in giant kazans and teahouses."
+    },
+    "modern": {
+      "kicker": "New Uzbekistan",
+      "title": "Modern Uzbekistan",
+      "subtitle": "Skyscrapers, palace-like metro stations and the vibrant life of new Tashkent."
+    },
+    "ca": {
+      "kicker": "Central Asia",
+      "subtitle": "Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan — coming soon to Safaro.",
+      "comingSoonText": "Routes, maps and tips for {country} are coming soon. Meanwhile, discover Uzbekistan!",
+      "ok": "Got it"
+    },
+    "tools": {
+      "kicker": "Travel tools",
+      "title": "Everything you need on the road",
+      "subtitle": "Planner, map, translator, food and places to stay — all free."
+    },
+    "footer": {
+      "slogan": "Discover Uzbekistan with us",
+      "about": "Safaro is a platform that makes planning trips to Uzbekistan and Central Asia easy.",
+      "explore": "Explore",
+      "tools": "Tools"
+    },
+    "credits": {
+      "title": "Photo credits",
+      "subtitle": "Photos on this site come from Wikimedia Commons under free licences. Thank you to the authors!"
+    }
+  },
+  "explore": {
+    "allCities": "All cities",
+    "seeAll": "See all",
+    "checkNote": "Names were checked against public online sources. Confirm opening hours and address before you go.",
+    "places": {
+      "title": "All historic sights",
+      "subtitle": "The most famous monuments of six cities — with photos, entry prices, map and audio guide."
+    },
+    "people": {
+      "kicker": "Figures of history",
+      "title": "Famous people",
+      "subtitle": "Great scholars, poets and rulers who lived in this land — and where to find their statues and memorials.",
+      "monuments": "Statues & memorials"
+    },
+    "cuisine": {
+      "title": "Uzbek cuisine & street food",
+      "subtitle": "Famous dishes, bazaars and street-food spots in every city, and well-known restaurants.",
+      "dishesTitle": "Famous Uzbek dishes",
+      "dishesSubtitle": "From plov to sumalak — the best-loved dishes of the Uzbek table.",
+      "streetTitle": "Street food by city",
+      "streetSubtitle": "Bazaars, plov centres and local flavours — pick a city.",
+      "restKicker": "Restaurants",
+      "restTitle": "Famous Uzbek restaurants",
+      "restSubtitle": "Well-known restaurants serving Uzbek cuisine, loved by travellers and locals."
+    },
+    "hotels": {
+      "kicker": "Stay",
+      "title": "Famous hotels",
+      "subtitle": "International brands, hotels in historic buildings and boutique stays — city by city.",
+      "note": "Check prices and availability on the hotel's or a booking website.",
+      "stars": "{n} stars",
+      "kinds": {
+        "international": "International brand",
+        "boutique": "Boutique",
+        "historic": "Historic building",
+        "classic": "Classic"
+      }
+    }
+  },
+  "guide": {
+    "title": "Where to go",
+    "pickActivity": "What do you want to do?",
+    "days": "{n} days",
+    "bestTime": "Best time",
+    "goodFor": "Great for",
+    "mustSee": "Must see",
+    "gettingThere": "Getting there",
+    "tip": "Tip",
+    "planHere": "Plan a trip here",
+    "sightsOnMap": "Sights on the map",
+    "glanceKicker": "At a glance",
+    "glanceTitle": "Where to go for each activity",
+    "glanceSubtitle": "Compare what every region is best at in one table.",
+    "region": "Region",
+    "excellent": "Excellent",
+    "good": "Good",
+    "resultsFor": "{n} regions for {activity}",
+    "allRegions": "{n} regions of Uzbekistan",
+    "finderKicker": "Trip finder",
+    "finderSubtitle": "Pick what you love — we'll show the regions that suit you best.",
+    "allRegionsCta": "All regions",
+    "activities": {
+      "history": "History",
+      "food": "Food",
+      "mountains": "Mountains",
+      "desert": "Desert & yurts",
+      "crafts": "Crafts",
+      "pilgrimage": "Pilgrimage",
+      "nature": "Nature",
+      "city": "City life",
+      "photo": "Photography",
+      "shopping": "Shopping"
+    },
+    "seasons": {
+      "spring": "spring",
+      "summer": "summer",
+      "autumn": "autumn",
+      "winter": "winter"
+    }
+  },
+  "top10": {
+    "kicker": "Top 10",
+    "title": "The best of Uzbekistan",
+    "subtitle": "Things to do, places, dishes, hotels and bazaars — the very best ten.",
+    "more": "Learn more",
+    "lists": {
+      "activities": {
+        "title": "Top 10 things to do",
+        "subtitle": "Experiences you simply must have in Uzbekistan.",
+        "short": "Things to do"
+      },
+      "places": {
+        "title": "Top 10 places to visit",
+        "subtitle": "Uzbekistan's most famous and most beautiful places.",
+        "short": "Places"
+      },
+      "dishes": {
+        "title": "Top 10 dishes to try",
+        "subtitle": "The best-loved dishes of the Uzbek table.",
+        "short": "Dishes"
+      },
+      "hotels": {
+        "title": "Top 10 best hotels",
+        "subtitle": "The best-known hotels for a comfortable stay.",
+        "short": "Best hotels"
+      },
+      "budget": {
+        "title": "Top 10 budget stays",
+        "subtitle": "Well-known hostels and guesthouses that are easy on the wallet.",
+        "short": "Budget stays"
+      },
+      "markets": {
+        "title": "Top 10 bazaars & markets",
+        "subtitle": "Colourful bazaars, trading domes and craft stalls.",
+        "short": "Bazaars"
+      }
+    }
   }
 }

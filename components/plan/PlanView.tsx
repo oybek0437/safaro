@@ -68,6 +68,8 @@ function PlanViewClient() {
   const { t, locale } = useI18n();
   const params = useSearchParams();
   const cityParam = params.get("city");
+  const daysParam = Number(params.get("days"));
+  const validDays = Number.isInteger(daysParam) && daysParam >= 1 && daysParam <= 7 ? daysParam : null;
 
   const [saved] = useState<Saved | null>(loadSaved);
   const [form, setForm] = useState<PlanFormValue>(() => {
@@ -79,7 +81,11 @@ function PlanViewClient() {
       audioLang: locale,
       interests: ["history", "culture"],
     };
-    return isCityId(cityParam) ? { ...base, cityId: cityParam } : base;
+    return {
+      ...base,
+      ...(isCityId(cityParam) ? { cityId: cityParam } : {}),
+      ...(validDays ? { days: validDays } : {}),
+    };
   });
   // If we arrived from the map with another city, don't show the old plan.
   const [result, setResult] = useState<PlanResult | null>(() =>
@@ -115,7 +121,11 @@ function PlanViewClient() {
   return (
     <div className="space-y-5">
       <PageTitle title={t("plan.title")} subtitle={t("plan.subtitle")} icon={<Route size={22} />} />
-      <PlanForm value={form} onChange={updateForm} onSubmit={submit} loading={loading} />
+      <div className="space-y-5 lg:grid lg:grid-cols-[400px_minmax(0,1fr)] lg:items-start lg:gap-8 lg:space-y-0">
+      <div className="lg:sticky lg:top-28">
+        <PlanForm value={form} onChange={updateForm} onSubmit={submit} loading={loading} />
+      </div>
+      <div>
       <p role="status" className="sr-only">
         {loading ? t("plan.generating") : result ? t("plan.ready") : ""}
       </p>
@@ -123,6 +133,14 @@ function PlanViewClient() {
         {loading && <CardListSkeleton count={4} />}
         {!loading && error && <ErrorBox message={t("errors.plan")} onRetry={submit} />}
         {!loading && !error && result && <PlanResultView key={result.generatedAt} result={result} />}
+        {!loading && !error && !result && (
+          <div className="hidden min-h-80 flex-col items-center justify-center gap-3 rounded-3xl border border-dashed border-line p-10 text-center text-muted lg:flex">
+            <Route size={40} className="text-gold" aria-hidden="true" />
+            <p className="max-w-sm text-lg font-semibold">{t("site.planEmpty")}</p>
+          </div>
+        )}
+      </div>
+      </div>
       </div>
     </div>
   );

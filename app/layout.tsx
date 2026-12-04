@@ -5,6 +5,8 @@ import { Providers } from "@/components/Providers";
 import { Header } from "@/components/Header";
 import { BottomNav } from "@/components/BottomNav";
 import { FooterNote } from "@/components/FooterNote";
+import { SiteFooter } from "@/components/SiteFooter";
+import { ToolDock } from "@/components/ToolDock";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
 const manrope = Manrope({
@@ -19,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s · Safaro",
   },
   description:
-    "Safaro: travel planner for Uzbekistan — routes, map, translator, food and stays.",
+    "Discover Uzbekistan with Safaro: historic Silk Road cities, Uzbek cuisine, food streets, modern Tashkent and a free trip planner.",
   applicationName: "Safaro",
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, title: "Safaro", statusBarStyle: "default" },
@@ -44,12 +46,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full bg-bg font-sans text-fg">
         <Providers>
           <Header />
-          <main
-            id="main"
-            className="mx-auto w-full max-w-3xl px-4 pt-4 pb-[calc(8.5rem+env(safe-area-inset-bottom))]"
-          >
+          <main id="main" className="min-h-[60vh]">
             {children}
           </main>
+          <SiteFooter />
+          <ToolDock />
           <FooterNote />
           <BottomNav />
         </Providers>

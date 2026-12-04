@@ -181,5 +181,202 @@
     "translate": "Tarjima qilib bölmadi. Qayta urinib köring.",
     "page": "Nimadir notöğri ketdi. Sahifani qayta yuklab köring.",
     "notFound": "Bunday sahifa topilmadi."
+  },
+  "site": {
+    "planMyTrip": "Sayohatimni rejalaştir",
+    "discoverCentralAsia": "Discover Central Asia",
+    "comingSoon": "Tez kunda",
+    "exploreOnMap": "Xaritada köriş",
+    "openMap": "Xaritani oçiş",
+    "prev": "Oldingi",
+    "next": "Keyingi",
+    "planEmpty": "Çapdagi parametrlarni tanlang va «Marşrut yaratiş» tugmasini bosing — kunma-kun reja şu yerda paydo böladi.",
+    "nav": {
+      "label": "Sayt bölimlari",
+      "landmarks": "Tarixiy joylar",
+      "dishes": "Taomlar",
+      "foodStreets": "Food street",
+      "modern": "Zamonaviy Özbekiston",
+      "centralAsia": "Markaziy Osiyo",
+      "hotels": "Mehmonxonalar",
+      "people": "Maşhur şaxslar",
+      "regions": "Qayerga boriş",
+      "top10": "Top 10"
+    },
+    "hero": {
+      "label": "Özbekistonning maşhur joylari",
+      "kicker": "Discover Uzbekistan",
+      "prev": "Oldingi rasm",
+      "next": "Keyingi rasm",
+      "pause": "Slaydni töxtatiş",
+      "play": "Slaydni davom ettiriş",
+      "slide": "{n}-rasm"
+    },
+    "planner": {
+      "kicker": "Bepul reja",
+      "subtitle": "Şahar va kunlarni tanlang — kunma-kun marşrut va byudjet tayyor.",
+      "cta": "Rejani tuziş",
+      "note": "Röyxatdan ötiş şart emas"
+    },
+    "landmarks": {
+      "kicker": "Buyuk Ipak yöli",
+      "title": "Maşhur tarixiy joylar",
+      "subtitle": "Samarqand, Buxoro, Xiva va Şahrisabzning ming yillik obidalari — har biri alohida tarix."
+    },
+    "dishes": {
+      "kicker": "Özbek oşxonasi",
+      "title": "Albatta tatib köring",
+      "subtitle": "Palovdan somsagaça — mehmondöst Özbekistonning eng sevimli taomlari.",
+      "cta": "Qayerda ovqatlaniş mumkin"
+    },
+    "foodStreets": {
+      "kicker": "Food street",
+      "title": "Bozorlar va food street'lar",
+      "subtitle": "Haqiqiy Özbekiston ta'mi — gavjum bozorlar, qozonda pişayotgan palov va çoyxonalarda."
+    },
+    "modern": {
+      "kicker": "Yangi Özbekiston",
+      "title": "Zamonaviy Özbekiston",
+      "subtitle": "Osmonöpar binolar, saroydek metro bekatlari va yangi Toşkentning jonli hayoti."
+    },
+    "ca": {
+      "kicker": "Markaziy Osiyo",
+      "subtitle": "Qozoğiston, Qirğiziston, Tojikiston va Turkmaniston — tez orada Safaro'da.",
+      "comingSoonText": "{country} böyiça marşrutlar, xarita va maslahatlar tez kunda qöşiladi. Hozirça Özbekistonni kaşf eting!",
+      "ok": "Tuşunarli"
+    },
+    "tools": {
+      "kicker": "Sayohat vositalari",
+      "title": "Sayohatda kerak böladigan hamma narsa",
+      "subtitle": "Reja, xarita, tarjimon, ovqat va yaşaş joylari — barçasi bepul."
+    },
+    "footer": {
+      "slogan": "Özbekistonni biz bilan kaşf eting",
+      "about": "Safaro — Özbekiston va Markaziy Osiyo böyiça sayohatlarni oson rejalaştiriş uçun platforma.",
+      "explore": "Kaşf etiş",
+      "tools": "Vositalar"
+    },
+    "credits": {
+      "title": "Rasm mualliflari",
+      "subtitle": "Saytdagi suratlar Wikimedia Commons'dan erkin litsenziyalar asosida olingan. Mualliflarga rahmat!"
+    }
+  },
+  "explore": {
+    "allCities": "Barça şaharlar",
+    "seeAll": "Barçasini köriş",
+    "checkNote": "Nomlar internetdagi oçiq manbalar asosida tekşirilgan. Iş vaqti va manzilni boriştan oldin aniqlang.",
+    "places": {
+      "title": "Barça tarixiy joylar",
+      "subtitle": "Olti şaharning eng maşhur obidalari — rasm, kiriş narxi, xarita va audio gid bilan."
+    },
+    "people": {
+      "kicker": "Tarix siymolari",
+      "title": "Maşhur şaxslar",
+      "subtitle": "Bu zaminda yaşagan buyuk allomalar, şoirlar va hukmdorlar — ularning haykallari va yodgorliklari qayerda.",
+      "monuments": "Haykal va yodgorliklar"
+    },
+    "cuisine": {
+      "title": "Özbek taomlari va street food",
+      "subtitle": "Maşhur taomlar, har bir şaharning bozor va street food joylari hamda taniqli restoranlar.",
+      "dishesTitle": "Maşhur özbek taomlari",
+      "dishesSubtitle": "Palovdan sumalakgaça — Özbekiston dasturxonining eng sevimli taomlari.",
+      "streetTitle": "Şaharlar böyiça street food",
+      "streetSubtitle": "Bozorlar, palov markazlari va mahalliy ta'mlar — şahar tanlang.",
+      "restKicker": "Restoranlar",
+      "restTitle": "Maşhur özbek restoranlari",
+      "restSubtitle": "Turistlar va mahalliy aholi sevgan, özbek taomlari bilan taniqli restoranlar."
+    },
+    "hotels": {
+      "kicker": "Yaşaş",
+      "title": "Maşhur mehmonxonalar",
+      "subtitle": "Xalqaro brendlar, tarixiy binolardagi va butik mehmonxonalar — şaharlar böyiça.",
+      "note": "Narx va bandlikni mehmonxona yoki bron qiliş saytlarida tekşiring.",
+      "stars": "{n} yulduz",
+      "kinds": {
+        "international": "Xalqaro brend",
+        "boutique": "Butik",
+        "historic": "Tarixiy bino",
+        "classic": "Klassik"
+      }
+    }
+  },
+  "guide": {
+    "title": "Qayerga boriş kerak?",
+    "pickActivity": "Nima qilmoqçisiz?",
+    "days": "{n} kun",
+    "bestTime": "Eng yaxşi vaqt",
+    "goodFor": "Nimaga mos",
+    "mustSee": "Albatta köring",
+    "gettingThere": "Qanday boriş mumkin",
+    "tip": "Maslahat",
+    "planHere": "Şu yerga reja tuziş",
+    "sightsOnMap": "Joylarni xaritada köriş",
+    "glanceKicker": "Bir qaraşda",
+    "glanceTitle": "Qaysi faoliyat uçun qayerga boriş kerak",
+    "glanceSubtitle": "Har bir hudud nimasi bilan kuçli ekanini bir jadvalda solişting.",
+    "region": "Hudud",
+    "excellent": "Juda mos",
+    "good": "Mos",
+    "resultsFor": "{activity} uçun {n} ta hudud",
+    "allRegions": "Özbekistonning {n} ta hududi",
+    "finderKicker": "Sayohat tanlaş",
+    "finderSubtitle": "Qiziqişingizni tanlang — sizga eng mos hududlarni körsatamiz.",
+    "allRegionsCta": "Barça hududlar",
+    "activities": {
+      "history": "Tarix",
+      "food": "Taomlar",
+      "mountains": "Toğlar",
+      "desert": "Çöl va ötov",
+      "crafts": "Hunarmandçilik",
+      "pilgrimage": "Ziyorat",
+      "nature": "Tabiat",
+      "city": "Şahar hayoti",
+      "photo": "Fotosuratlar",
+      "shopping": "Xarid"
+    },
+    "seasons": {
+      "spring": "bahor",
+      "summer": "yoz",
+      "autumn": "kuz",
+      "winter": "qiş"
+    }
+  },
+  "top10": {
+    "kicker": "Top 10",
+    "title": "Özbekistonning eng yaxşilari",
+    "subtitle": "Qilinadigan işlar, joylar, taomlar, mehmonxonalar va bozorlar — eng zör önlik.",
+    "more": "Batafsil",
+    "lists": {
+      "activities": {
+        "title": "10 ta albatta qilinadigan iş",
+        "subtitle": "Özbekistonda albatta sinab köriş kerak bölgan taassurotlar.",
+        "short": "Qilinadigan işlar"
+      },
+      "places": {
+        "title": "Boriş kerak bölgan 10 ta joy",
+        "subtitle": "Özbekistonning eng maşhur va eng gözal joylari.",
+        "short": "Joylar"
+      },
+      "dishes": {
+        "title": "Tatib köriş kerak bölgan 10 ta taom",
+        "subtitle": "Özbek dasturxonining eng sevimli taomlari.",
+        "short": "Taomlar"
+      },
+      "hotels": {
+        "title": "10 ta eng yaxşi mehmonxona",
+        "subtitle": "Dam oliş va qulay yaşaş uçun eng taniqli mehmonxonalar.",
+        "short": "Eng yaxşi mehmonxonalar"
+      },
+      "budget": {
+        "title": "10 ta arzon yaşaş joyi",
+        "subtitle": "Byudjetga mos taniqli hostel va mehmon uylari.",
+        "short": "Arzon mehmonxonalar"
+      },
+      "markets": {
+        "title": "10 ta eng yaxşi bozor",
+        "subtitle": "Rangbarang bozorlar, savdo gumbazlari va hunarmandlar rastalari.",
+        "short": "Bozorlar"
+      }
+    }
   }
 }

@@ -181,5 +181,202 @@
     "translate": "번역하지 못했어요. 다시 시도해 주세요.",
     "page": "문제가 발생했어요. 페이지를 새로고침해 주세요.",
     "notFound": "페이지를 찾을 수 없어요."
+  },
+  "site": {
+    "planMyTrip": "여행 계획하기",
+    "discoverCentralAsia": "Discover Central Asia",
+    "comingSoon": "곧 공개",
+    "exploreOnMap": "지도에서 보기",
+    "openMap": "지도 열기",
+    "prev": "이전",
+    "next": "다음",
+    "planEmpty": "왼쪽에서 옵션을 고르고 「경로 만들기」를 누르세요 — 일자별 일정이 여기에 표시돼요.",
+    "nav": {
+      "label": "사이트 메뉴",
+      "landmarks": "명소",
+      "dishes": "음식",
+      "foodStreets": "먹자골목",
+      "modern": "현대 우즈베키스탄",
+      "centralAsia": "중앙아시아",
+      "hotels": "호텔",
+      "people": "인물",
+      "regions": "어디로 갈까",
+      "top10": "TOP 10"
+    },
+    "hero": {
+      "label": "우즈베키스탄의 유명 명소",
+      "kicker": "Discover Uzbekistan",
+      "prev": "이전 사진",
+      "next": "다음 사진",
+      "pause": "슬라이드쇼 일시정지",
+      "play": "슬라이드쇼 재생",
+      "slide": "사진 {n}"
+    },
+    "planner": {
+      "kicker": "무료 플래너",
+      "subtitle": "도시와 일수를 고르면 일자별 경로와 예산이 준비돼요.",
+      "cta": "일정 만들기",
+      "note": "회원가입 필요 없어요"
+    },
+    "landmarks": {
+      "kicker": "실크로드",
+      "title": "유명한 역사 명소",
+      "subtitle": "사마르칸트, 부하라, 히바, 샤흐리사브즈의 천년 유적 — 저마다의 이야기가 있어요."
+    },
+    "dishes": {
+      "kicker": "우즈베크 요리",
+      "title": "꼭 먹어봐야 할 음식",
+      "subtitle": "플로프부터 삼사까지 — 손님을 반기는 우즈베키스탄의 사랑받는 맛이에요.",
+      "cta": "어디서 먹을까요"
+    },
+    "foodStreets": {
+      "kicker": "먹자골목",
+      "title": "바자르와 먹자골목",
+      "subtitle": "진짜 우즈베키스탄의 맛 — 북적이는 바자르, 거대한 카잔 속 플로프, 그리고 찻집."
+    },
+    "modern": {
+      "kicker": "새로운 우즈베키스탄",
+      "title": "현대 우즈베키스탄",
+      "subtitle": "고층 빌딩, 궁전 같은 지하철역, 그리고 새로운 타슈켄트의 활기찬 일상."
+    },
+    "ca": {
+      "kicker": "중앙아시아",
+      "subtitle": "카자흐스탄, 키르기스스탄, 타지키스탄, 투르크메니스탄 — 곧 Safaro에서 만나요.",
+      "comingSoonText": "{country} 경로, 지도, 여행 팁이 곧 추가돼요. 그동안 우즈베키스탄을 둘러보세요!",
+      "ok": "알겠어요"
+    },
+    "tools": {
+      "kicker": "여행 도구",
+      "title": "여행에 필요한 모든 것",
+      "subtitle": "플래너, 지도, 번역기, 음식, 숙소 — 모두 무료예요."
+    },
+    "footer": {
+      "slogan": "우리와 함께 우즈베키스탄을 발견하세요",
+      "about": "Safaro는 우즈베키스탄과 중앙아시아 여행을 쉽게 계획할 수 있는 플랫폼이에요.",
+      "explore": "둘러보기",
+      "tools": "도구"
+    },
+    "credits": {
+      "title": "사진 출처",
+      "subtitle": "이 사이트의 사진은 Wikimedia Commons에서 자유 라이선스로 가져왔어요. 작가분들께 감사드려요!"
+    }
+  },
+  "explore": {
+    "allCities": "모든 도시",
+    "seeAll": "전체 보기",
+    "checkNote": "이름은 공개된 온라인 자료로 확인했어요. 방문 전 영업시간과 주소를 꼭 확인하세요.",
+    "places": {
+      "title": "모든 역사 명소",
+      "subtitle": "여섯 도시의 대표 유적 — 사진, 입장료, 지도와 오디오 가이드까지."
+    },
+    "people": {
+      "kicker": "역사 속 인물",
+      "title": "유명 인물",
+      "subtitle": "이 땅에 살았던 위대한 학자, 시인, 군주들 — 그리고 그들의 동상과 기념물 위치.",
+      "monuments": "동상과 기념물"
+    },
+    "cuisine": {
+      "title": "우즈베크 음식과 길거리 음식",
+      "subtitle": "대표 음식, 도시별 시장과 길거리 음식, 그리고 유명 레스토랑.",
+      "dishesTitle": "대표 우즈베크 음식",
+      "dishesSubtitle": "플로프부터 수말락까지 — 우즈베크 식탁의 인기 메뉴.",
+      "streetTitle": "도시별 길거리 음식",
+      "streetSubtitle": "시장, 플로프 센터, 현지의 맛 — 도시를 골라 보세요.",
+      "restKicker": "레스토랑",
+      "restTitle": "유명 우즈베크 레스토랑",
+      "restSubtitle": "여행자와 현지인 모두에게 사랑받는 우즈베크 요리 레스토랑."
+    },
+    "hotels": {
+      "kicker": "숙소",
+      "title": "유명 호텔",
+      "subtitle": "국제 브랜드, 역사적 건물 속 호텔, 부티크 숙소 — 도시별로.",
+      "note": "가격과 예약 가능 여부는 호텔이나 예약 사이트에서 확인하세요.",
+      "stars": "{n}성급",
+      "kinds": {
+        "international": "국제 브랜드",
+        "boutique": "부티크",
+        "historic": "역사적 건물",
+        "classic": "클래식"
+      }
+    }
+  },
+  "guide": {
+    "title": "어디로 갈까요",
+    "pickActivity": "무엇을 하고 싶으세요?",
+    "days": "{n}일",
+    "bestTime": "추천 시기",
+    "goodFor": "이런 여행에 좋아요",
+    "mustSee": "꼭 볼 곳",
+    "gettingThere": "가는 방법",
+    "tip": "팁",
+    "planHere": "이곳 여행 계획하기",
+    "sightsOnMap": "지도에서 명소 보기",
+    "glanceKicker": "한눈에 보기",
+    "glanceTitle": "활동별 추천 지역",
+    "glanceSubtitle": "지역마다 무엇이 좋은지 한 표로 비교해 보세요.",
+    "region": "지역",
+    "excellent": "매우 좋음",
+    "good": "좋음",
+    "resultsFor": "{activity} 추천 지역 {n}곳",
+    "allRegions": "우즈베키스탄 {n}개 지역",
+    "finderKicker": "여행 찾기",
+    "finderSubtitle": "좋아하는 것을 고르면 가장 잘 맞는 지역을 보여 드려요.",
+    "allRegionsCta": "모든 지역",
+    "activities": {
+      "history": "역사",
+      "food": "음식",
+      "mountains": "산",
+      "desert": "사막과 유르트",
+      "crafts": "공예",
+      "pilgrimage": "성지 순례",
+      "nature": "자연",
+      "city": "도시 생활",
+      "photo": "사진",
+      "shopping": "쇼핑"
+    },
+    "seasons": {
+      "spring": "봄",
+      "summer": "여름",
+      "autumn": "가을",
+      "winter": "겨울"
+    }
+  },
+  "top10": {
+    "kicker": "TOP 10",
+    "title": "우즈베키스탄 베스트",
+    "subtitle": "할 일, 명소, 음식, 호텔, 시장 — 꼭 알아야 할 베스트 10.",
+    "more": "자세히 보기",
+    "lists": {
+      "activities": {
+        "title": "꼭 해봐야 할 10가지",
+        "subtitle": "우즈베키스탄에서 꼭 경험해야 할 것들.",
+        "short": "할 일"
+      },
+      "places": {
+        "title": "꼭 가봐야 할 명소 10곳",
+        "subtitle": "우즈베키스탄에서 가장 유명하고 아름다운 곳.",
+        "short": "명소"
+      },
+      "dishes": {
+        "title": "꼭 먹어봐야 할 음식 10가지",
+        "subtitle": "우즈베크 식탁에서 가장 사랑받는 음식.",
+        "short": "음식"
+      },
+      "hotels": {
+        "title": "최고의 호텔 10곳",
+        "subtitle": "편안한 휴식을 위한 가장 유명한 호텔.",
+        "short": "최고의 호텔"
+      },
+      "budget": {
+        "title": "저렴한 숙소 10곳",
+        "subtitle": "부담 없는 유명 호스텔과 게스트하우스.",
+        "short": "저렴한 숙소"
+      },
+      "markets": {
+        "title": "최고의 시장 10곳",
+        "subtitle": "활기찬 바자르, 상점 돔, 공예품 거리.",
+        "short": "시장"
+      }
+    }
   }
 }

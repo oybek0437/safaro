@@ -181,5 +181,202 @@
     "translate": "Übersetzung fehlgeschlagen. Bitte versuche es erneut.",
     "page": "Etwas ist schiefgelaufen. Bitte lade die Seite neu.",
     "notFound": "Diese Seite gibt es nicht."
+  },
+  "site": {
+    "planMyTrip": "Reise planen",
+    "discoverCentralAsia": "Discover Central Asia",
+    "comingSoon": "Demnächst",
+    "exploreOnMap": "Auf der Karte ansehen",
+    "openMap": "Karte öffnen",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "planEmpty": "Wähle links deine Optionen und tippe auf „Route erstellen“ — hier erscheint dann dein Plan für jeden Tag.",
+    "nav": {
+      "label": "Bereiche der Website",
+      "landmarks": "Sehenswürdigkeiten",
+      "dishes": "Küche",
+      "foodStreets": "Food-Straßen",
+      "modern": "Modernes Usbekistan",
+      "centralAsia": "Zentralasien",
+      "hotels": "Hotels",
+      "people": "Persönlichkeiten",
+      "regions": "Wohin reisen",
+      "top10": "Top 10"
+    },
+    "hero": {
+      "label": "Berühmte Orte Usbekistans",
+      "kicker": "Discover Uzbekistan",
+      "prev": "Vorheriges Foto",
+      "next": "Nächstes Foto",
+      "pause": "Diashow pausieren",
+      "play": "Diashow abspielen",
+      "slide": "Foto {n}"
+    },
+    "planner": {
+      "kicker": "Kostenloser Planer",
+      "subtitle": "Wähle eine Stadt und die Anzahl der Tage — und erhalte Tagesroute und Budget.",
+      "cta": "Plan erstellen",
+      "note": "Ohne Anmeldung"
+    },
+    "landmarks": {
+      "kicker": "Die Große Seidenstraße",
+      "title": "Berühmte historische Stätten",
+      "subtitle": "Jahrtausendealte Monumente in Samarkand, Buchara, Chiwa und Schahrisabs — jedes mit seiner eigenen Geschichte."
+    },
+    "dishes": {
+      "kicker": "Usbekische Küche",
+      "title": "Gerichte, die du probieren musst",
+      "subtitle": "Von Plov bis Samsa — die beliebtesten Aromen des gastfreundlichen Usbekistans.",
+      "cta": "Wo essen?"
+    },
+    "foodStreets": {
+      "kicker": "Food-Straßen",
+      "title": "Basare & Food-Straßen",
+      "subtitle": "Der echte Geschmack Usbekistans — lebhafte Basare, Plov aus riesigen Kasans und Teehäuser."
+    },
+    "modern": {
+      "kicker": "Neues Usbekistan",
+      "title": "Modernes Usbekistan",
+      "subtitle": "Wolkenkratzer, palastartige Metrostationen und das pulsierende Leben im neuen Taschkent."
+    },
+    "ca": {
+      "kicker": "Zentralasien",
+      "subtitle": "Kasachstan, Kirgisistan, Tadschikistan und Turkmenistan — bald auf Safaro.",
+      "comingSoonText": "Routen, Karten und Tipps für {country} kommen bald. Entdecke bis dahin Usbekistan!",
+      "ok": "Verstanden"
+    },
+    "tools": {
+      "kicker": "Reise-Tools",
+      "title": "Alles, was du unterwegs brauchst",
+      "subtitle": "Planer, Karte, Übersetzer, Essen und Unterkünfte — alles kostenlos."
+    },
+    "footer": {
+      "slogan": "Entdecke Usbekistan mit uns",
+      "about": "Safaro ist eine Plattform, mit der du Reisen nach Usbekistan und Zentralasien ganz einfach planst.",
+      "explore": "Entdecken",
+      "tools": "Tools"
+    },
+    "credits": {
+      "title": "Bildnachweise",
+      "subtitle": "Die Fotos auf dieser Website stammen von Wikimedia Commons unter freien Lizenzen. Danke an die Fotografen!"
+    }
+  },
+  "explore": {
+    "allCities": "Alle Städte",
+    "seeAll": "Alle ansehen",
+    "checkNote": "Die Namen wurden anhand öffentlicher Online-Quellen geprüft. Prüfe Öffnungszeiten und Adresse vor dem Besuch.",
+    "places": {
+      "title": "Alle historischen Sehenswürdigkeiten",
+      "subtitle": "Die berühmtesten Bauwerke von sechs Städten — mit Fotos, Eintrittspreisen, Karte und Audioguide."
+    },
+    "people": {
+      "kicker": "Gestalten der Geschichte",
+      "title": "Berühmte Persönlichkeiten",
+      "subtitle": "Große Gelehrte, Dichter und Herrscher dieses Landes — und wo ihre Denkmäler stehen.",
+      "monuments": "Denkmäler & Gedenkstätten"
+    },
+    "cuisine": {
+      "title": "Usbekische Küche & Streetfood",
+      "subtitle": "Berühmte Gerichte, Basare und Streetfood-Spots in jeder Stadt sowie bekannte Restaurants.",
+      "dishesTitle": "Berühmte usbekische Gerichte",
+      "dishesSubtitle": "Von Plov bis Sumalak — die beliebtesten Gerichte der usbekischen Tafel.",
+      "streetTitle": "Streetfood nach Stadt",
+      "streetSubtitle": "Basare, Plov-Zentren und lokale Aromen — wähle eine Stadt.",
+      "restKicker": "Restaurants",
+      "restTitle": "Bekannte usbekische Restaurants",
+      "restSubtitle": "Bekannte Restaurants mit usbekischer Küche, beliebt bei Reisenden und Einheimischen."
+    },
+    "hotels": {
+      "kicker": "Unterkunft",
+      "title": "Bekannte Hotels",
+      "subtitle": "Internationale Marken, Hotels in historischen Gebäuden und Boutique-Hotels — nach Städten.",
+      "note": "Prüfe Preise und Verfügbarkeit auf der Hotel- oder einer Buchungsseite.",
+      "stars": "{n} Sterne",
+      "kinds": {
+        "international": "Internationale Marke",
+        "boutique": "Boutique",
+        "historic": "Historisches Gebäude",
+        "classic": "Klassisch"
+      }
+    }
+  },
+  "guide": {
+    "title": "Wohin reisen",
+    "pickActivity": "Was möchtest du erleben?",
+    "days": "{n} Tage",
+    "bestTime": "Beste Reisezeit",
+    "goodFor": "Ideal für",
+    "mustSee": "Unbedingt sehen",
+    "gettingThere": "Anreise",
+    "tip": "Tipp",
+    "planHere": "Reise hierher planen",
+    "sightsOnMap": "Sehenswürdigkeiten auf der Karte",
+    "glanceKicker": "Auf einen Blick",
+    "glanceTitle": "Wohin für welches Erlebnis",
+    "glanceSubtitle": "Vergleiche die Stärken jeder Region in einer Tabelle.",
+    "region": "Region",
+    "excellent": "Hervorragend",
+    "good": "Gut",
+    "resultsFor": "{n} Regionen für „{activity}“",
+    "allRegions": "{n} Regionen Usbekistans",
+    "finderKicker": "Reise finden",
+    "finderSubtitle": "Wähle, was du liebst – wir zeigen dir die passenden Regionen.",
+    "allRegionsCta": "Alle Regionen",
+    "activities": {
+      "history": "Geschichte",
+      "food": "Essen",
+      "mountains": "Berge",
+      "desert": "Wüste & Jurten",
+      "crafts": "Handwerk",
+      "pilgrimage": "Pilgerreise",
+      "nature": "Natur",
+      "city": "Stadtleben",
+      "photo": "Fotografie",
+      "shopping": "Shopping"
+    },
+    "seasons": {
+      "spring": "Frühling",
+      "summer": "Sommer",
+      "autumn": "Herbst",
+      "winter": "Winter"
+    }
+  },
+  "top10": {
+    "kicker": "Top 10",
+    "title": "Das Beste aus Usbekistan",
+    "subtitle": "Erlebnisse, Orte, Gerichte, Hotels und Basare – die zehn besten.",
+    "more": "Mehr erfahren",
+    "lists": {
+      "activities": {
+        "title": "Top 10 Erlebnisse",
+        "subtitle": "Was du in Usbekistan unbedingt erleben solltest.",
+        "short": "Erlebnisse"
+      },
+      "places": {
+        "title": "Top 10 Orte",
+        "subtitle": "Die berühmtesten und schönsten Orte Usbekistans.",
+        "short": "Orte"
+      },
+      "dishes": {
+        "title": "Top 10 Gerichte zum Probieren",
+        "subtitle": "Die beliebtesten Gerichte der usbekischen Tafel.",
+        "short": "Gerichte"
+      },
+      "hotels": {
+        "title": "Top 10 Hotels",
+        "subtitle": "Die bekanntesten Hotels für einen komfortablen Aufenthalt.",
+        "short": "Beste Hotels"
+      },
+      "budget": {
+        "title": "Top 10 günstige Unterkünfte",
+        "subtitle": "Bekannte Hostels und Gästehäuser für kleines Budget.",
+        "short": "Günstig übernachten"
+      },
+      "markets": {
+        "title": "Top 10 Basare & Märkte",
+        "subtitle": "Bunte Basare, Handelskuppeln und Handwerkerstände.",
+        "short": "Basare"
+      }
+    }
   }
 }

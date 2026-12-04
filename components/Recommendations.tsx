@@ -51,7 +51,8 @@ export function Recommendations({ kind }: { kind: Kind }) {
         icon={kind === "food" ? <UtensilsCrossed size={22} /> : <BedDouble size={22} />}
       />
 
-      <Card className="space-y-4">
+      <div className="space-y-4 lg:grid lg:grid-cols-[340px_minmax(0,1fr)] lg:items-start lg:gap-8 lg:space-y-0">
+      <Card className="space-y-4 lg:sticky lg:top-28">
         <SelectField<CityId>
           id={`${kind}-city`}
           label={t("plan.city")}
@@ -94,6 +95,7 @@ export function Recommendations({ kind }: { kind: Kind }) {
         )}
       </Card>
 
+      <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-lg font-extrabold text-ink">{t(`${ns}.results`)}</h2>
         {ai.isMock && <MockBadge text={t("common.sampleData")} />}
@@ -106,7 +108,7 @@ export function Recommendations({ kind }: { kind: Kind }) {
         {loading && <CardListSkeleton count={5} />}
         {!loading && result?.error && <ErrorBox message={t("errors.list")} onRetry={() => setAttempt((a) => a + 1)} />}
         {!loading && result?.items && (
-          <ol className="space-y-3">
+          <ol className="grid gap-3 xl:grid-cols-2">
             {result.items.map((r, i) => (
               <li key={r.id}>
                 <Card as="article" className="flex gap-3">
@@ -139,6 +141,8 @@ export function Recommendations({ kind }: { kind: Kind }) {
             ))}
           </ol>
         )}
+      </div>
+      </div>
       </div>
     </div>
   );

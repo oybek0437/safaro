@@ -151,3 +151,29 @@ dialog::backdrop {
   background: rgb(0 20 40 / 0.55);
   backdrop-filter: blur(2px);
 }
+
+/* Slow zoom on hero photos */
+@keyframes kenburns {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.12); }
+}
+.kenburns {
+  animation: kenburns 9s ease-out both;
+}
+@keyframes heroProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.hero-progress {
+  transform-origin: left;
+  animation: heroProgress var(--hero-interval, 7s) linear both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kenburns, .hero-progress { animation: none; }
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
