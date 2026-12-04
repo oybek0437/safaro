@@ -1,0 +1,173 @@
+import type { Phrase } from "./types";
+
+/** Practical travel phrases, shown and spoken aloud to locals. */
+export const PHRASES: Phrase[] = [
+  {
+    id: "phrase-hello",
+    category: "greeting",
+    text: {
+      uz: "Assalomu alaykum",
+      en: "Hello",
+      ru: "Здравствуйте",
+      ko: "안녕하세요",
+      fr: "Bonjour",
+      de: "Guten Tag",
+    },
+  },
+  {
+    id: "phrase-thank-you",
+    category: "greeting",
+    text: {
+      uz: "Rahmat",
+      en: "Thank you",
+      ru: "Спасибо",
+      ko: "감사합니다",
+      fr: "Merci",
+      de: "Danke",
+    },
+  },
+  {
+    id: "phrase-excuse-me",
+    category: "greeting",
+    text: {
+      uz: "Kechirasiz",
+      en: "Excuse me",
+      ru: "Извините",
+      ko: "실례합니다",
+      fr: "Excusez-moi",
+      de: "Entschuldigung",
+    },
+  },
+  {
+    id: "phrase-speak-english",
+    category: "greeting",
+    text: {
+      uz: "Inglizcha gapirasizmi?",
+      en: "Do you speak English?",
+      ru: "Вы говорите по-английски?",
+      ko: "영어 하실 수 있어요?",
+      fr: "Vous parlez anglais ?",
+      de: "Sprechen Sie Englisch?",
+    },
+  },
+  {
+    id: "phrase-how-much",
+    category: "shopping",
+    text: {
+      uz: "Qancha turadi?",
+      en: "How much does it cost?",
+      ru: "Сколько это стоит?",
+      ko: "이거 얼마예요?",
+      fr: "Combien ça coûte ?",
+      de: "Wie viel kostet das?",
+    },
+  },
+  {
+    id: "phrase-discount",
+    category: "shopping",
+    text: {
+      uz: "Juda qimmat, chegirma qilib bera olasizmi?",
+      en: "Too expensive, can you give a discount?",
+      ru: "Слишком дорого, можете сделать скидку?",
+      ko: "너무 비싸요. 좀 깎아 주실 수 있어요?",
+      fr: "C'est trop cher, vous pouvez me faire une réduction ?",
+      de: "Das ist zu teuer. Können Sie mir einen Rabatt geben?",
+    },
+  },
+  {
+    id: "phrase-toilet",
+    category: "directions",
+    text: {
+      uz: "Hojatxona qayerda?",
+      en: "Where is the toilet?",
+      ru: "Где туалет?",
+      ko: "화장실이 어디예요?",
+      fr: "Où sont les toilettes ?",
+      de: "Wo ist die Toilette?",
+    },
+  },
+  {
+    id: "phrase-city-centre",
+    category: "directions",
+    text: {
+      uz: "Shahar markaziga qanday borsam bo'ladi?",
+      en: "How do I get to the city centre?",
+      ru: "Как добраться до центра города?",
+      ko: "시내 중심가에 어떻게 가요?",
+      fr: "Comment aller au centre-ville ?",
+      de: "Wie komme ich ins Stadtzentrum?",
+    },
+  },
+  {
+    id: "phrase-take-me-address",
+    category: "transport",
+    text: {
+      uz: "Iltimos, meni shu manzilga olib boring",
+      en: "Please take me to this address",
+      ru: "Отвезите меня, пожалуйста, по этому адресу",
+      ko: "이 주소로 가 주세요",
+      fr: "Emmenez-moi à cette adresse, s'il vous plaît",
+      de: "Bitte bringen Sie mich zu dieser Adresse",
+    },
+  },
+  {
+    id: "phrase-stop-here",
+    category: "transport",
+    text: {
+      uz: "Shu yerda to'xtating, iltimos",
+      en: "Please stop here",
+      ru: "Остановите здесь, пожалуйста",
+      ko: "여기서 세워 주세요",
+      fr: "Arrêtez-vous ici, s'il vous plaît",
+      de: "Bitte halten Sie hier an",
+    },
+  },
+  {
+    id: "phrase-bill",
+    category: "food",
+    text: {
+      uz: "Hisobni olib keling, iltimos",
+      en: "The bill, please",
+      ru: "Счёт, пожалуйста",
+      ko: "계산서 주세요",
+      fr: "L'addition, s'il vous plaît",
+      de: "Die Rechnung, bitte",
+    },
+  },
+  {
+    id: "phrase-no-meat",
+    category: "food",
+    text: {
+      uz: "Men go'sht yemayman",
+      en: "I don't eat meat",
+      ru: "Я не ем мясо",
+      ko: "저는 고기를 안 먹어요",
+      fr: "Je ne mange pas de viande",
+      de: "Ich esse kein Fleisch",
+    },
+  },
+  {
+    id: "phrase-delicious",
+    category: "food",
+    text: {
+      uz: "Mazali ekan!",
+      en: "Delicious!",
+      ru: "Очень вкусно!",
+      ko: "맛있어요!",
+      fr: "C'est délicieux !",
+      de: "Sehr lecker!",
+    },
+  },
+  {
+    id: "phrase-need-doctor",
+    category: "emergency",
+    text: {
+      uz: "Menga shifokor kerak",
+      en: "I need a doctor",
+      ru: "Мне нужен врач",
+      ko: "의사가 필요해요",
+      fr: "J'ai besoin d'un médecin",
+      de: "Ich brauche einen Arzt",
+    },
+  },
+];

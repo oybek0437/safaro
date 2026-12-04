@@ -57,3 +57,68 @@ export interface City {
   /** Exactly 6 places */
   places: Place[];
 }
+
+export type Tier = "economy" | "premium";
+export type FoodType = "restaurant" | "cafe";
+export type StayType = "hotel" | "guesthouse";
+
+/**
+ * Food / stay recommendations are built from templates + a city's `areas`
+ * so we never invent real business names. `name` contains the placeholder
+ * "{area}", which is replaced with city.areas[areaIndex] in the same language.
+ */
+export interface FoodTemplate {
+  id: string;
+  tier: Tier;
+  type: FoodType;
+  /** 0–4: which of the city's 5 areas to use */
+  areaIndex: number;
+  name: L10n;
+  description: L10n;
+  /** Average price per person in USD at costFactor 1 */
+  priceUSD: number;
+}
+
+export interface StayTemplate {
+  id: string;
+  tier: Tier;
+  type: StayType;
+  areaIndex: number;
+  name: L10n;
+  description: L10n;
+  /** Price per night (room for 2) in USD at costFactor 1 */
+  priceUSD: number;
+}
+
+/** Generic activity usable in any city (no city name inside the text). */
+export interface Activity {
+  id: string;
+  interests: Interest[];
+  title: L10n;
+  description: L10n;
+  price: { economy: number; premium: number };
+}
+
+/** Lunch / dinner stop template; title contains "{area}". */
+export interface MealTemplate {
+  id: string;
+  meal: "lunch" | "dinner";
+  tier: Tier;
+  title: L10n;
+  description: L10n;
+  priceUSD: number;
+}
+
+export type PhraseCategory =
+  | "greeting"
+  | "shopping"
+  | "directions"
+  | "food"
+  | "emergency"
+  | "transport";
+
+export interface Phrase {
+  id: string;
+  category: PhraseCategory;
+  text: L10n;
+}
